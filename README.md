@@ -1,7 +1,10 @@
 # Is Bigger Always Better?
 **Predicting concert revenue and sellout risk through historical box office data**
+
 **Nezi' Le Chinchilla | University of San Diego | Fall 2026**  
+
 BUAN / ECON 381, Dr. Levkoff  
+
 Accountancy & Business Analytics | Knauss School of Business
 
 How can concert promoters leverage historical box office performance to inform venue selection, forecast concert revenue, and assess sellout risk 90 days before an event?

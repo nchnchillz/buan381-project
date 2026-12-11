@@ -1,0 +1,27 @@
+# Data redistribution permission is NOT yet established.
+# Delete the next line only after it is confirmed in writing.
+raw/
+
+# Archived versions
+archive/
+
+# Generated and temporary files
+out/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.tmp
+*~
+
+# R workspace and history
+.RData
+*.RData
+.Rhistory
+.Rapp.history
+.Rproj.user/
+
+# Operating system metadata
+.DS_Store
+__MACOSX/
+Thumbs.db

@@ -1,0 +1,46 @@
+model,split,metric,value
+Linear,train,RMSE,1289746.2930367903
+Linear,cv,RMSE,1339575.082901171
+Linear,holdout,RMSE,1052148.8329511667
+Quadratic,train,RMSE,1225118.7259927446
+Quadratic,cv,RMSE,1281489.368638797
+Quadratic,holdout,RMSE,986013.6406082698
+Cubic,train,RMSE,1155434.2860676872
+Cubic,cv,RMSE,1209954.773450719
+Cubic,holdout,RMSE,969119.4461101425
+Quartic,train,RMSE,1110150.8386176268
+Quartic,cv,RMSE,1159769.9253822765
+Quartic,holdout,RMSE,928318.9446440602
+Natural spline,train,RMSE,1193952.9802956732
+Natural spline,cv,RMSE,1247393.1503234715
+Natural spline,holdout,RMSE,981687.6631718926
+Multiple linear,train,RMSE,1176348.3034317037
+Multiple linear,cv,RMSE,1255529.7477822837
+Multiple linear,holdout,RMSE,882966.2059323975
+KNN,train,RMSE,900899.9076651813
+KNN,cv,RMSE,1087470.8210372508
+KNN,holdout,RMSE,722023.7281844213
+Linear probability,train,AUC,0.6909773640786969
+Linear probability,train,accuracy,0.672
+Linear probability,cv,AUC,0.6402933502573867
+Linear probability,cv,accuracy,0.632
+Linear probability,holdout,AUC,0.6604214340198321
+Linear probability,holdout,accuracy,0.6542056074766355
+Logit,train,AUC,0.6919646005218252
+Logit,train,accuracy,0.672
+Logit,cv,AUC,0.6448240603624569
+Logit,cv,accuracy,0.638
+Logit,holdout,AUC,0.6641399694889398
+Logit,holdout,accuracy,0.6635514018691588
+Probit,train,AUC,0.6918411959664339
+Probit,train,accuracy,0.668
+Probit,cv,AUC,0.6448416895846555
+Probit,cv,accuracy,0.632
+Probit,holdout,AUC,0.6644260106788712
+Probit,holdout,accuracy,0.6635514018691588
+Classification tree,train,AUC,0.7105722445525703
+Classification tree,train,accuracy,0.688
+Classification tree,cv,AUC,0.6148896410690361
+Classification tree,cv,accuracy,0.628
+Classification tree,holdout,AUC,0.6496472158657514
+Classification tree,holdout,accuracy,0.6915887850467289

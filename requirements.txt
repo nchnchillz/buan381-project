@@ -1,0 +1,6 @@
+# Verified on 2026-12-09 with Python 3.13.18 (cleaning and Python replication).
+# The package versions used in the original Google Colab run were not recorded.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1

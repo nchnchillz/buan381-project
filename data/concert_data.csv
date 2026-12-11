@@ -1,0 +1,715 @@
+date,artist,venue,city,state,cutoff_date,artist_history_end,venue_history_end,revenue,sold_out,venue_size,artist_price,artist_sellout_rate,genre,region,weekend
+2024-04-26,Billy Joel,Madison Square Garden,New York,New York,2024-01-27,2024-01-11,2024-01-11,4822778,1,18427,235.77,1.0,Rock,Northeast,Fri/Sat
+2024-05-09,Billy Joel,Madison Square Garden,New York,New York,2024-02-09,2024-01-11,2024-01-11,5003402,1,18427,235.77,1.0,Rock,Northeast,Sun-Thu
+2024-06-08,Billy Joel,Madison Square Garden,New York,New York,2024-03-10,2024-01-11,2024-01-11,5002374,1,18427,235.77,1.0,Rock,Northeast,Fri/Sat
+2024-06-08,Janet Jackson,Forum,Inglewood,California,2024-03-10,2024-03-10,2024-03-02,2027678,1,13889,135.68,0.0,Hip-hop/R&B,West,Fri/Sat
+2024-06-09,Janet Jackson,Honda Center,Anaheim,California,2024-03-11,2024-03-10,2024-02-02,1359308,1,11379,135.68,0.0,Hip-hop/R&B,West,Sun-Thu
+2024-06-09,Stevie Nicks,Mohegan Sun Arena,Uncasville,Connecticut,2024-03-11,2024-03-03,2024-02-10,2003145,1,7426,179.03,1.0,Unknown,Northeast,Sun-Thu
+2024-06-11,Janet Jackson,Golden 1 Center,Sacramento,California,2024-03-13,2024-03-10,2024-03-05,1194877,1,16462,135.68,0.0,Hip-hop/R&B,West,Sun-Thu
+2024-06-12,Janet Jackson,Chase Center,San Francisco,California,2024-03-14,2024-03-10,2024-03-12,1670007,1,15732,135.68,0.0,Hip-hop/R&B,West,Sun-Thu
+2024-06-16,Janet Jackson,Ball Arena,Denver,Colorado,2024-03-18,2024-03-10,2024-03-03,1387106,1,12731,135.68,0.0,Hip-hop/R&B,West,Sun-Thu
+2024-06-18,Janet Jackson,Xcel Energy Center,Saint Paul,Minnesota,2024-03-20,2024-03-10,2024-03-15,617622,0,14871,135.68,0.0,Hip-hop/R&B,Midwest,Sun-Thu
+2024-06-19,Janet Jackson,United Center,Chicago,Illinois,2024-03-21,2024-03-10,2024-02-08,1920519,1,18661,135.68,0.0,Hip-hop/R&B,Midwest,Sun-Thu
+2024-06-23,Janet Jackson,Gainbridge Fieldhouse,Indianapolis,Indiana,2024-03-25,2024-03-10,2024-03-15,706188,0,12166,135.68,0.0,Hip-hop/R&B,Midwest,Sun-Thu
+2024-06-23,Red Hot Chili Peppers,Hard Rock Live,Hollywood,California,2024-03-25,2024-03-02,2024-03-12,1839612,1,6472,152.54,1.0,Rock,West,Sun-Thu
+2024-06-26,Janet Jackson,Wells Fargo Center,Philadelphia,Pennsylvania,2024-03-28,2024-03-10,2024-01-25,1291299,1,12037,135.68,0.0,Hip-hop/R&B,Northeast,Sun-Thu
+2024-06-28,Janet Jackson,TD Garden,Boston,Massachusetts,2024-03-30,2024-03-10,2024-03-02,1141077,0,16220,135.68,0.0,Hip-hop/R&B,Northeast,Fri/Sat
+2024-07-09,Janet Jackson,Prudential Center,Newark,New Jersey,2024-04-10,2024-03-10,2024-03-31,1299161,1,12960,135.68,0.0,Hip-hop/R&B,Northeast,Sun-Thu
+2024-07-10,Janet Jackson,Barclays Center,New York,New York,2024-04-11,2024-03-10,2024-04-11,1605403,1,15165,135.68,0.0,Hip-hop/R&B,Northeast,Sun-Thu
+2024-07-12,Janet Jackson,Capital One Arena,Washington,Washington,2024-04-13,2024-03-10,2024-04-09,1672448,1,18422,135.68,0.0,Hip-hop/R&B,West,Fri/Sat
+2024-07-13,Janet Jackson,CFG Bank Arena,Baltimore,Maryland,2024-04-14,2024-03-10,2024-04-02,917943,1,12021,135.68,0.0,Hip-hop/R&B,South,Fri/Sat
+2024-07-18,Chris Stapleton,Huntington Center,Toledo,Ohio,2024-04-19,2024-04-06,2024-02-06,1208571,1,7003,128.93,1.0,Country/Folk,Midwest,Sun-Thu
+2024-07-19,Chris Stapleton,Schottenstein Center,Columbus,Ohio,2024-04-20,2024-04-06,2024-04-12,1683612,1,13103,128.93,1.0,Country/Folk,Midwest,Fri/Sat
+2024-07-19,Olivia Rodrigo,Wells Fargo Center,Philadelphia,Pennsylvania,2024-04-20,2024-04-09,2024-04-19,2438608,1,17451,159.19,1.0,Unknown,Northeast,Fri/Sat
+2024-07-20,Janet Jackson,Kia Center,Orlando,Florida,2024-04-21,2024-03-10,2024-04-19,1046580,1,16156,135.68,0.0,Hip-hop/R&B,South,Fri/Sat
+2024-07-20,Olivia Rodrigo,Capital One Arena,Washington,Washington,2024-04-21,2024-04-09,2024-04-09,2437106,1,18422,159.19,1.0,Unknown,West,Fri/Sat
+2024-07-21,Janet Jackson,State Farm Arena,Atlanta,Georgia,2024-04-22,2024-03-10,2024-04-01,1423782,1,13331,135.68,0.0,Hip-hop/R&B,South,Sun-Thu
+2024-07-21,Zach Bryan,Kia Center,Orlando,Florida,2024-04-22,2024-03-31,2024-04-19,3624783,1,16156,203.92,1.0,Country/Folk,South,Sun-Thu
+2024-07-22,Zach Bryan,Amerant Bank Arena,Sunrise,Florida,2024-04-23,2024-03-31,2024-02-16,3438455,1,7554,203.92,1.0,Country/Folk,South,Sun-Thu
+2024-07-23,Olivia Rodrigo,State Farm Arena,Atlanta,Georgia,2024-04-24,2024-04-09,2024-04-01,2184978,1,13331,159.19,1.0,Unknown,South,Sun-Thu
+2024-07-24,Kenny Chesney,Talking Stick Resort Amphitheatre,Phoenix,Arizona,2024-04-25,2024-04-20,2024-03-02,1016900,1,18365,175.74,1.0,Country/Folk,West,Sun-Thu
+2024-07-24,Olivia Rodrigo,Rupp Arena,Lexington,Kentucky,2024-04-25,2024-04-09,2024-04-12,2492691,1,19087,159.19,1.0,Unknown,South,Sun-Thu
+2024-07-25,Billy Joel,Madison Square Garden,New York,New York,2024-04-26,2024-04-26,2024-04-26,5045640,1,18547,249.86,1.0,Rock,Northeast,Sun-Thu
+2024-07-25,Janet Jackson,Dickies Arena,Fort Worth,Texas,2024-04-26,2024-03-10,2024-04-13,1185307,1,11774,135.68,0.0,Hip-hop/R&B,South,Sun-Thu
+2024-07-26,Janet Jackson,Paycom Center,Oklahoma City,Oklahoma,2024-04-27,2024-03-10,2024-03-16,843117,0,12000,135.68,0.0,Hip-hop/R&B,South,Fri/Sat
+2024-07-26,Olivia Rodrigo,T-Mobile Center,Kansas City,Missouri,2024-04-27,2024-04-09,2024-03-26,2158193,1,14124,159.19,1.0,Unknown,Midwest,Fri/Sat
+2024-07-27,Janet Jackson,Moody Center,Austin,Texas,2024-04-28,2024-03-10,2024-04-27,946162,1,13784,135.68,0.0,Hip-hop/R&B,South,Fri/Sat
+2024-07-27,Olivia Rodrigo,Paycom Center,Oklahoma City,Oklahoma,2024-04-28,2024-04-09,2024-03-16,1844088,1,12000,159.19,1.0,Unknown,South,Fri/Sat
+2024-07-27,Zach Bryan,NRG Stadium,Houston,Texas,2024-04-28,2024-03-31,2024-04-28,7681497,1,40154,203.92,1.0,Country/Folk,South,Fri/Sat
+2024-07-30,Aventura,UTEP Don Haskins Center,El Paso,Texas,2024-05-01,2024-05-01,2024-05-01,1193756,1,6407,163.9,1.0,Latin,South,Sun-Thu
+2024-07-30,Janet Jackson,Footprint Center,Phoenix,Arizona,2024-05-01,2024-03-10,2024-03-19,1021118,1,15258,135.68,0.0,Hip-hop/R&B,West,Sun-Thu
+2024-07-30,Olivia Rodrigo,Ball Arena,Denver,Colorado,2024-05-01,2024-04-09,2024-04-04,2141197,1,15511,159.19,1.0,Unknown,West,Sun-Thu
+2024-07-31,Olivia Rodrigo,Delta Center,Salt Lake City,Utah,2024-05-02,2024-04-09,2024-04-28,1895622,1,14223,159.19,1.0,Unknown,West,Sun-Thu
+2024-08-01,Aventura,Paycom Center,Oklahoma City,Oklahoma,2024-05-03,2024-05-02,2024-03-16,1226747,1,12000,165.9,1.0,Latin,South,Sun-Thu
+2024-08-03,Aventura,Payne Arena,Hidalgo,Texas,2024-05-05,2024-05-05,2024-01-26,1008790,1,5717,164.52,1.0,Latin,South,Fri/Sat
+2024-08-10,Olivia Rodrigo,Moda Center,Portland,Oregon,2024-05-12,2024-04-09,2024-05-10,2021720,1,16656,159.19,1.0,Unknown,West,Fri/Sat
+2024-08-13,Foo Fighters,Toyota Pavilion,Concord,New Hampshire,2024-05-15,2024-05-09,2024-05-09,1725698,1,11546,93.97,1.0,Rock,Northeast,Sun-Thu
+2024-08-14,Zach Bryan,Raymond James Stadium,Tampa,Florida,2024-05-16,2024-05-14,2024-04-20,10387226,1,60529,202.28,1.0,Country/Folk,South,Sun-Thu
+2024-08-17,Zach Bryan,AT&T Stadium,Arlington,Virginia,2024-05-19,2024-05-18,2024-05-11,11019428,1,54710,201.9,1.0,Country/Folk,South,Fri/Sat
+2024-08-21,Chris Stapleton,Legacy Arena,Birmingham,Alabama,2024-05-23,2024-05-10,2024-04-15,1557980,1,13220,120.0,1.0,Country/Folk,South,Sun-Thu
+2024-08-22,Chris Stapleton,Simmons Bank Arena,North Little Rock,Arkansas,2024-05-24,2024-05-10,2024-04-18,1594807,1,14479,120.0,1.0,Country/Folk,South,Sun-Thu
+2024-08-22,Twenty One Pilots,Climate Pledge Arena,Seattle,Washington,2024-05-24,2024-05-24,2024-05-10,1841915,1,16328,39.5,1.0,Unknown,West,Sun-Thu
+2024-08-24,Chris Stapleton,Minute Maid Park,Houston,Texas,2024-05-26,2024-05-10,2024-05-26,4731811,1,28178,120.0,1.0,Country/Folk,South,Fri/Sat
+2024-08-24,Sexyy Red,State Farm Arena,Atlanta,Georgia,2024-05-26,2024-04-27,2024-04-01,567900,0,13331,59.65,0.0,Unknown,South,Fri/Sat
+2024-08-24,Zach Bryan,U.S. Bank Stadium,Minneapolis,Minnesota,2024-05-26,2024-05-18,2024-05-04,10075662,1,50420,201.9,1.0,Country/Folk,Midwest,Fri/Sat
+2024-08-26,Pearl Jam,Ruoff Music Center,Noblesville,Indiana,2024-05-28,2024-05-22,2024-05-28,2282757,1,26164,168.73,1.0,Rock,Midwest,Sun-Thu
+2024-08-29,Avril Lavigne,Freedom Mortgage Pavilion,Camden,New Jersey,2024-05-31,2024-05-30,2024-05-12,936503,1,13551,58.24,0.25,Unknown,Northeast,Sun-Thu
+2024-08-30,Sexyy Red,Dickies Arena,Fort Worth,Texas,2024-06-01,2024-04-27,2024-05-19,751058,0,14736,59.65,0.0,Unknown,South,Fri/Sat
+2024-08-30,Twenty One Pilots,Footprint Center,Phoenix,Arizona,2024-06-01,2024-05-24,2024-05-21,1745658,1,15258,39.5,1.0,Unknown,West,Fri/Sat
+2024-08-31,Air Supply,H-E-B Center,Cedar Park,Texas,2024-06-02,2024-03-23,2024-05-03,209767,0,6615,68.38,0.5,Rock,South,Fri/Sat
+2024-08-31,Avril Lavigne,Jiffy Lube Live,Bristow,Oklahoma,2024-06-02,2024-06-02,2024-06-02,1034418,1,21722,59.72,0.1667,Unknown,South,Fri/Sat
+2024-08-31,Twenty One Pilots,MGM Grand Garden,Las Vegas,Nevada,2024-06-02,2024-05-24,2024-06-01,1498983,1,12465,39.5,1.0,Unknown,West,Fri/Sat
+2024-09-01,Avril Lavigne,PNC Music Pavilion,Charlotte,North Carolina,2024-06-03,2024-06-02,2024-05-09,898729,1,18839,59.72,0.1667,Unknown,South,Sun-Thu
+2024-09-01,Sexyy Red,H-E-B Center,Cedar Park,Texas,2024-06-03,2024-04-27,2024-05-03,517716,0,6615,59.65,0.0,Unknown,South,Sun-Thu
+2024-09-03,Avril Lavigne,Ameris Bank Amphitheatre,Alpharetta,Georgia,2024-06-05,2024-06-02,2024-06-01,540892,1,12067,59.72,0.1667,Unknown,South,Sun-Thu
+2024-09-03,Twenty One Pilots,Moody Center,Austin,Texas,2024-06-05,2024-05-24,2024-05-24,1337467,1,13784,39.5,1.0,Unknown,South,Sun-Thu
+2024-09-04,Hozier,Hayden Homes Amphitheater,Bend,Oregon,2024-06-06,2024-05-31,2024-05-28,603450,1,4898,53.57,1.0,Unknown,West,Sun-Thu
+2024-09-04,Nicki Minaj,Wells Fargo Center,Philadelphia,Pennsylvania,2024-06-06,2024-05-13,2024-06-03,1126526,1,17451,155.36,1.0,Unknown,Northeast,Sun-Thu
+2024-09-06,Avril Lavigne,Blossom Music Center,Cuyahoga Falls,Ohio,2024-06-08,2024-06-02,2024-06-06,793792,1,21228,59.72,0.1667,Unknown,Midwest,Fri/Sat
+2024-09-06,Nicki Minaj,PPG Paints Arena,Pittsburgh,Pennsylvania,2024-06-08,2024-05-13,2024-03-09,873548,0,17927,155.36,1.0,Unknown,Northeast,Fri/Sat
+2024-09-07,Avril Lavigne,Pine Knob Music Theatre,Clarkston,Michigan,2024-06-09,2024-06-02,2024-05-31,847498,0,14933,59.72,0.1667,Unknown,Midwest,Fri/Sat
+2024-09-07,Hozier,RV Inn Style Resorts Amphitheater,Ridgefield,Connecticut,2024-06-09,2024-06-08,2024-05-28,770833,1,15950,64.87,1.0,Unknown,Northeast,Fri/Sat
+2024-09-07,Nicki Minaj,Madison Square Garden,New York,New York,2024-06-09,2024-05-13,2024-06-08,1587182,0,18604,155.36,1.0,Unknown,Northeast,Fri/Sat
+2024-09-09,Hozier,Golden 1 Center,Sacramento,California,2024-06-11,2024-06-08,2024-06-11,884803,1,16462,64.87,1.0,Unknown,West,Sun-Thu
+2024-09-09,Nicki Minaj,Capital One Arena,Washington,Washington,2024-06-11,2024-05-13,2024-06-08,1188358,1,18422,155.36,1.0,Unknown,West,Sun-Thu
+2024-09-10,Avril Lavigne,Huntington Bank Pavilion,Chicago,Illinois,2024-06-12,2024-06-02,2024-06-11,765953,1,7287,59.72,0.1667,Unknown,Midwest,Sun-Thu
+2024-09-10,Hozier,Shoreline Amphitheatre,Mountain View,California,2024-06-12,2024-06-08,2024-05-28,995709,1,22000,64.87,1.0,Unknown,West,Sun-Thu
+2024-09-10,Sexyy Red,Van Andel Arena,Grand Rapids,Michigan,2024-06-12,2024-04-27,2024-05-29,443008,0,10584,59.65,0.0,Unknown,Midwest,Sun-Thu
+2024-09-10,Twenty One Pilots,Gas South Arena,Duluth,Minnesota,2024-06-12,2024-05-24,2024-05-28,1377961,1,11075,39.5,1.0,Unknown,Midwest,Sun-Thu
+2024-09-11,Twenty One Pilots,Kia Center,Orlando,Florida,2024-06-13,2024-05-24,2024-06-05,1761229,0,16156,39.5,1.0,Unknown,South,Sun-Thu
+2024-09-12,Nicki Minaj,KeyBank Center,Buffalo,New York,2024-06-14,2024-05-13,2024-03-10,867922,1,18264,155.36,1.0,Unknown,Northeast,Sun-Thu
+2024-09-12,Pearl Jam,CFG Bank Arena,Baltimore,Maryland,2024-06-14,2024-05-30,2024-06-01,2464348,1,12341,177.1,1.0,Rock,South,Sun-Thu
+2024-09-13,Black Pumas,The Sylvee,Madison,Wisconsin,2024-06-15,2024-02-08,2024-02-23,97150,0,2411,65.95,0.5,Hip-hop/R&B,Midwest,Fri/Sat
+2024-09-13,Grupo Firme,Save Mart Center,Fresno,California,2024-06-15,2024-06-15,2024-04-13,1203898,0,9955,166.47,0.0,Latin,West,Fri/Sat
+2024-09-13,Sexyy Red,Enterprise Center,St. Louis,Missouri,2024-06-15,2024-04-27,2024-03-23,1150389,0,13451,59.65,0.0,Unknown,Midwest,Fri/Sat
+2024-09-13,Twenty One Pilots,PNC Arena,Raleigh,North Carolina,2024-06-15,2024-05-24,2024-06-12,1626798,1,14389,39.5,1.0,Unknown,South,Fri/Sat
+2024-09-14,Cody Johnson,Brookshire Grocery Arena,Bossier City,Louisiana,2024-06-16,2024-04-27,2024-04-26,815515,1,11851,64.39,0.8125,Country/Folk,South,Fri/Sat
+2024-09-14,Gloria Trevi,Crypto.com Arena,Los Angeles,California,2024-06-16,2024-03-16,2024-04-17,573861,1,15996,90.92,0.8571,Latin,West,Fri/Sat
+2024-09-14,Hozier,North Island Credit Union Amphitheatre,Chula Vista,California,2024-06-16,2024-06-08,2024-06-06,928946,1,17928,64.87,1.0,Unknown,West,Fri/Sat
+2024-09-14,Sexyy Red,Nationwide Arena,Columbus,Ohio,2024-06-16,2024-04-27,2024-06-13,930042,0,14830,59.65,0.0,Unknown,Midwest,Fri/Sat
+2024-09-14,Twenty One Pilots,Wells Fargo Center,Philadelphia,Pennsylvania,2024-06-16,2024-05-24,2024-06-03,1971703,1,17451,39.5,1.0,Unknown,Northeast,Fri/Sat
+2024-09-15,Fuerza Regida,T-Mobile Arena,Las Vegas,Nevada,2024-06-17,2024-05-23,2024-04-19,2202878,1,17421,137.25,0.5,Latin,West,Sun-Thu
+2024-09-15,Nicki Minaj,Legacy Arena,Birmingham,Alabama,2024-06-17,2024-05-13,2024-04-15,803407,0,13220,155.36,1.0,Unknown,South,Sun-Thu
+2024-09-15,Sexyy Red,Petersen Events Center,Pittsburgh,Pennsylvania,2024-06-17,2024-04-27,2024-03-19,508219,0,5399,59.65,0.0,Unknown,Northeast,Sun-Thu
+2024-09-15,Twenty One Pilots,CFG Bank Arena,Baltimore,Maryland,2024-06-17,2024-05-24,2024-06-01,1367570,1,12341,39.5,1.0,Unknown,South,Sun-Thu
+2024-09-17,Judas Priest,Michigan Lottery Amphitheater,Sterling Heights,Michigan,2024-06-19,2024-05-19,2024-06-13,226126,0,7076,84.48,0.6667,Rock,Midwest,Sun-Thu
+2024-09-17,Nicki Minaj,American Airlines Center,Dallas,Texas,2024-06-19,2024-05-13,2024-06-13,850128,0,16148,155.36,1.0,Unknown,South,Sun-Thu
+2024-09-17,Sexyy Red,Barclays Center,New York,New York,2024-06-19,2024-04-27,2024-06-01,756919,0,15196,59.65,0.0,Unknown,Northeast,Sun-Thu
+2024-09-17,Teddy Swims,The Sylvee,Madison,Wisconsin,2024-06-19,2024-04-04,2024-02-23,175923,1,2411,43.34,1.0,Unknown,Midwest,Sun-Thu
+2024-09-17,Twenty One Pilots,Prudential Center,Newark,New Jersey,2024-06-19,2024-05-24,2024-06-15,1295928,0,16866,39.5,1.0,Unknown,Northeast,Sun-Thu
+2024-09-18,Nicki Minaj,Frost Bank Center,San Antonio,Texas,2024-06-20,2024-05-13,2024-06-19,923003,0,14030,155.36,1.0,Unknown,South,Sun-Thu
+2024-09-18,Twenty One Pilots,Barclays Center,New York,New York,2024-06-20,2024-05-24,2024-06-01,1114750,0,15196,39.5,1.0,Unknown,Northeast,Sun-Thu
+2024-09-19,Fuerza Regida,Dickies Arena,Fort Worth,Texas,2024-06-21,2024-05-23,2024-06-04,1429332,1,14736,137.25,0.5,Latin,South,Sun-Thu
+2024-09-21,Alanis Morissette,Daily's Place Amphitheater,Jacksonville,Florida,2024-06-23,2024-06-23,2024-06-15,762713,1,4869,114.43,0.5,Unknown,South,Fri/Sat
+2024-09-21,Nicki Minaj,Crypto.com Arena,Los Angeles,California,2024-06-23,2024-05-13,2024-06-21,1476648,0,15996,155.36,1.0,Unknown,West,Fri/Sat
+2024-09-22,Hozier,Isleta Amphitheater,Albuquerque,New Mexico,2024-06-24,2024-06-08,2024-06-07,663405,1,15343,64.87,1.0,Unknown,West,Sun-Thu
+2024-09-22,Judas Priest,Denny Sanford Premier Center,Sioux Falls,South Dakota,2024-06-24,2024-05-19,2024-01-31,142169,0,6743,84.48,0.6667,Rock,Midwest,Sun-Thu
+2024-09-22,Nicki Minaj,Forum,Inglewood,California,2024-06-24,2024-05-13,2024-06-21,1093642,0,14779,155.36,1.0,Unknown,West,Sun-Thu
+2024-09-23,Nicki Minaj,Chase Center,San Francisco,California,2024-06-25,2024-05-13,2024-06-23,984757,0,15732,155.36,1.0,Unknown,West,Sun-Thu
+2024-09-24,Hozier,Frost Bank Center,San Antonio,Texas,2024-06-26,2024-06-08,2024-06-24,877546,1,16632,64.87,1.0,Unknown,South,Sun-Thu
+2024-09-25,Hozier,Cynthia Woods Mitchell Pavilion,Woodlands,Texas,2024-06-27,2024-06-08,2024-06-13,897625,1,16029,64.87,1.0,Unknown,South,Sun-Thu
+2024-09-25,Sexyy Red,Amalie Arena,Tampa,Florida,2024-06-27,2024-04-27,2024-06-18,629699,0,17186,59.65,0.0,Unknown,South,Sun-Thu
+2024-09-26,Hozier,Paycom Center,Oklahoma City,Oklahoma,2024-06-28,2024-06-08,2024-05-14,819164,1,12000,64.87,1.0,Unknown,South,Sun-Thu
+2024-09-26,Nicki Minaj,Viejas Arena,San Diego,California,2024-06-28,2024-05-13,2024-04-05,770140,0,8455,155.36,1.0,Unknown,West,Sun-Thu
+2024-09-28,Nicki Minaj,MGM Grand Garden,Las Vegas,Nevada,2024-06-30,2024-05-13,2024-06-22,886430,0,12465,155.36,1.0,Unknown,West,Fri/Sat
+2024-09-28,Twenty One Pilots,Rocket Mortgage FieldHouse,Cleveland,Ohio,2024-06-30,2024-05-24,2024-06-25,1527731,1,9688,39.5,1.0,Unknown,Midwest,Fri/Sat
+2024-09-29,Twenty One Pilots,Little Caesars Arena,Detroit,Michigan,2024-07-01,2024-05-24,2024-06-14,1667210,1,15841,39.5,1.0,Unknown,Midwest,Sun-Thu
+2024-09-30,Sexyy Red,Legacy Arena,Birmingham,Alabama,2024-07-02,2024-04-27,2024-04-15,382968,0,13220,59.65,0.0,Unknown,South,Sun-Thu
+2024-10-01,Benson Boone,Everwise Amphitheater,Indianapolis,Indiana,2024-07-03,2024-04-04,2024-06-16,316014,0,5761,42.58,1.0,Unknown,Midwest,Sun-Thu
+2024-10-01,Nicki Minaj,T-Mobile Center,Kansas City,Missouri,2024-07-03,2024-05-13,2024-03-26,823364,0,14124,155.36,1.0,Unknown,Midwest,Sun-Thu
+2024-10-02,Nicki Minaj,Enterprise Center,St. Louis,Missouri,2024-07-04,2024-05-13,2024-03-23,895972,0,13451,155.36,1.0,Unknown,Midwest,Sun-Thu
+2024-10-03,A Boogie Wit Da Hoodie,Arizona Financial Theatre,Phoenix,Arizona,2024-07-05,2024-06-24,2024-06-04,253565,0,4796,76.3,0.6667,Hip-hop/R&B,West,Sun-Thu
+2024-10-03,Boyz II Men,Hard Rock Event Center,Tampa,Florida,2024-07-05,2024-02-09,2024-05-05,171635,0,1729,63.25,0.0,Hip-hop/R&B,South,Sun-Thu
+2024-10-04,A Boogie Wit Da Hoodie,Petco Park,San Diego,California,2024-07-06,2024-06-24,2024-05-03,166221,0,39105,76.3,0.6667,Hip-hop/R&B,West,Fri/Sat
+2024-10-04,Nicki Minaj,VyStar Arena,Jacksonville,Florida,2024-07-06,2024-05-13,2024-03-14,969819,0,11652,155.36,1.0,Unknown,South,Fri/Sat
+2024-10-05,Laura Pausini,UBS Arena,New York,New York,2024-07-07,2024-04-06,2024-06-14,1342854,1,13887,116.23,0.5,Latin,Northeast,Fri/Sat
+2024-10-05,Luke Bryan,Paycom Center,Oklahoma City,Oklahoma,2024-07-07,2024-01-06,2024-05-14,645431,0,12000,137.2,0.0,Country/Folk,South,Fri/Sat
+2024-10-05,Nicki Minaj,Amalie Arena,Tampa,Florida,2024-07-07,2024-05-13,2024-06-18,1251715,1,17186,155.36,1.0,Unknown,South,Fri/Sat
+2024-10-06,Nicki Minaj,Kaseya Center,Miami,Florida,2024-07-08,2024-05-13,2024-06-21,1482409,1,17396,155.36,1.0,Unknown,South,Sun-Thu
+2024-10-07,A Boogie Wit Da Hoodie,713 Music Hall,Houston,Texas,2024-07-09,2024-06-24,2024-05-31,117500,0,5165,76.3,0.6667,Hip-hop/R&B,South,Sun-Thu
+2024-10-07,Justin Timberlake,Barclays Center,New York,New York,2024-07-09,2024-07-09,2024-06-01,2056024,1,15196,221.01,1.0,Unknown,Northeast,Sun-Thu
+2024-10-08,Twenty One Pilots,Gainbridge Fieldhouse,Indianapolis,Indiana,2024-07-10,2024-05-24,2024-07-08,1341233,1,12304,39.5,1.0,Unknown,Midwest,Sun-Thu
+2024-10-09,André 3000,Paramount Theatre,Seattle,Washington,2024-07-11,2024-02-22,2024-02-11,106316,0,2845,110.55,1.0,Unknown,West,Sun-Thu
+2024-10-09,Maggie Rogers,Moody Center,Austin,Texas,2024-07-11,2024-06-20,2024-06-13,403323,1,13784,72.31,0.6667,Unknown,South,Sun-Thu
+2024-10-09,Nicki Minaj,Colonial Life Arena,Columbia,South Carolina,2024-07-11,2024-05-13,2024-03-16,836962,0,7959,155.36,1.0,Unknown,South,Sun-Thu
+2024-10-09,Travis Scott,MetLife Stadium,East Rutherford,New Jersey,2024-07-11,2024-01-31,2024-06-08,8676707,1,46325,144.04,0.3333,Hip-hop/R&B,Northeast,Sun-Thu
+2024-10-10,Twenty One Pilots,Enterprise Center,St. Louis,Missouri,2024-07-12,2024-05-24,2024-03-23,1452154,1,13451,39.5,1.0,Unknown,Midwest,Sun-Thu
+2024-10-11,Cody Johnson,Xcel Energy Center,Saint Paul,Minnesota,2024-07-13,2024-06-29,2024-07-13,938875,1,14871,65.06,0.8235,Country/Folk,Midwest,Fri/Sat
+2024-10-11,Justin Timberlake,Wells Fargo Center,Philadelphia,Pennsylvania,2024-07-13,2024-07-09,2024-06-26,2298547,1,17451,221.01,1.0,Unknown,Northeast,Fri/Sat
+2024-10-11,Lil Wayne,MVP Arena,Albany,New York,2024-07-13,2024-03-30,2024-06-12,717384,0,11042,119.22,0.5,Hip-hop/R&B,Northeast,Fri/Sat
+2024-10-11,Nicki Minaj,UBS Arena,New York,New York,2024-07-13,2024-05-13,2024-06-14,1927771,1,13887,155.36,1.0,Unknown,Northeast,Fri/Sat
+2024-10-12,Cody Johnson,T-Mobile Center,Kansas City,Missouri,2024-07-14,2024-06-29,2024-03-26,898645,1,14124,65.06,0.8235,Country/Folk,Midwest,Fri/Sat
+2024-10-12,Lil Wayne,Mohegan Sun Arena,Uncasville,Connecticut,2024-07-14,2024-03-30,2024-06-09,633360,1,8650,119.22,0.5,Hip-hop/R&B,Northeast,Fri/Sat
+2024-10-12,Twenty One Pilots,Target Center,Minneapolis,Minnesota,2024-07-14,2024-05-24,2024-06-11,1631254,1,13554,39.5,1.0,Unknown,Midwest,Fri/Sat
+2024-10-13,Justin Timberlake,Capital One Arena,Washington,Washington,2024-07-15,2024-07-09,2024-07-12,2412862,0,18422,221.01,1.0,Unknown,West,Sun-Thu
+2024-10-15,Judas Priest,YouTube Theater,Inglewood,California,2024-07-17,2024-05-19,2024-03-23,528468,1,5602,84.48,0.6667,Rock,West,Sun-Thu
+2024-10-15,Justin Timberlake,Prudential Center,Newark,New Jersey,2024-07-17,2024-07-09,2024-07-15,1850769,1,16866,221.01,1.0,Unknown,Northeast,Sun-Thu
+2024-10-16,Benson Boone,Orion Amphitheater,Huntsville,Alabama,2024-07-18,2024-04-04,2024-05-09,511582,1,7747,42.58,1.0,Unknown,South,Sun-Thu
+2024-10-16,Lil Wayne,KFC Yum! Center,Louisville,Kentucky,2024-07-18,2024-03-30,2024-04-22,791503,1,15362,119.22,0.5,Hip-hop/R&B,South,Sun-Thu
+2024-10-17,Maggie Rogers,TD Garden,Boston,Massachusetts,2024-07-19,2024-06-20,2024-06-28,998985,1,16220,72.31,0.6667,Unknown,Northeast,Sun-Thu
+2024-10-19,Fuerza Regida,Capital One Arena,Washington,Washington,2024-07-21,2024-07-06,2024-07-20,1320620,0,18422,139.7,0.75,Latin,West,Fri/Sat
+2024-10-19,Gunna,The Anthem,Washington,Washington,2024-07-21,2024-06-11,2024-06-14,378900,1,6000,77.9,0.5,Hip-hop/R&B,West,Fri/Sat
+2024-10-19,Ice Cube,Footprint Center,Phoenix,Arizona,2024-07-21,2024-04-19,2024-07-12,838317,1,15258,75.56,1.0,Hip-hop/R&B,West,Fri/Sat
+2024-10-21,André 3000,The Salt Shed,Chicago,Illinois,2024-07-23,2024-02-22,2024-02-23,110414,0,3300,110.55,1.0,Unknown,Midwest,Sun-Thu
+2024-10-21,Justin Timberlake,KeyBank Center,Buffalo,New York,2024-07-23,2024-07-09,2024-03-10,1797810,1,18264,221.01,1.0,Unknown,Northeast,Sun-Thu
+2024-10-22,Gunna,MGM Music Hall,Boston,Massachusetts,2024-07-24,2024-06-11,2024-06-25,246825,0,9989,77.9,0.5,Hip-hop/R&B,Northeast,Sun-Thu
+2024-10-23,A Boogie Wit Da Hoodie,Yuengling Center,Tampa,Florida,2024-07-25,2024-06-24,2024-01-13,258081,1,8000,76.3,0.6667,Hip-hop/R&B,South,Sun-Thu
+2024-10-24,Grupo Firme,Paycom Center,Oklahoma City,Oklahoma,2024-07-26,2024-06-29,2024-07-26,553451,0,12000,141.4,0.5,Latin,South,Sun-Thu
+2024-10-25,Billy Joel & Sting,Alamodome,San Antonio,Texas,2024-07-27,2024-02-24,2024-05-11,8128652,1,46244,242.37,1.0,Rock,South,Fri/Sat
+2024-10-29,Maggie Rogers,Climate Pledge Arena,Seattle,Washington,2024-07-31,2024-06-20,2024-07-26,585214,0,16328,72.31,0.6667,Unknown,West,Sun-Thu
+2024-11-01,Maggie Rogers,Chase Center,San Francisco,California,2024-08-03,2024-06-20,2024-07-09,758989,0,16377,72.31,0.6667,Unknown,West,Fri/Sat
+2024-11-01,Tinashe,The Anthem,Washington,Washington,2024-08-03,2024-02-07,2024-07-30,152874,1,6000,35.0,1.0,Hip-hop/R&B,West,Fri/Sat
+2024-11-02,Creed,Paycom Center,Oklahoma City,Oklahoma,2024-08-04,2024-08-03,2024-08-01,1230186,1,13616,71.08,1.0,Rock,South,Fri/Sat
+2024-11-03,Creed,Simmons Bank Arena,North Little Rock,Arkansas,2024-08-05,2024-08-03,2024-04-18,1019293,1,14479,71.08,1.0,Rock,South,Sun-Thu
+2024-11-06,Creed,T-Mobile Center,Kansas City,Missouri,2024-08-08,2024-08-07,2024-07-30,1102581,1,14124,74.96,1.0,Rock,Midwest,Sun-Thu
+2024-11-06,Tinashe,MGM Music Hall,Boston,Massachusetts,2024-08-08,2024-02-07,2024-08-04,56412,0,9989,35.0,1.0,Hip-hop/R&B,Northeast,Sun-Thu
+2024-11-08,Creed,Bridgestone Arena,Nashville,Tennessee,2024-08-10,2024-08-10,2024-07-31,1370709,1,26390,72.4,1.0,Rock,South,Fri/Sat
+2024-11-08,Justin Timberlake,Amerant Bank Arena,Sunrise,Florida,2024-08-10,2024-07-09,2024-07-25,1598519,1,16346,221.01,1.0,Unknown,South,Fri/Sat
+2024-11-08,Mariah Carey,Hollywood Bowl,Los Angeles,California,2024-08-10,2024-08-10,2024-05-31,2643487,1,11414,185.73,0.8889,Other,West,Fri/Sat
+2024-11-08,P!nk,BOK Center,Tulsa,Oklahoma,2024-08-10,2024-08-10,2024-06-06,2692250,1,12494,141.34,1.0,Unknown,South,Fri/Sat
+2024-11-09,Billy Joel & Sting,Allegiant Stadium,Las Vegas,Nevada,2024-08-11,2024-02-24,2024-05-11,11425704,1,44347,242.37,1.0,Rock,West,Fri/Sat
+2024-11-09,Cody Johnson,Globe Life Field,Arlington,Virginia,2024-08-11,2024-06-29,2024-07-28,3595000,0,27938,65.06,0.8235,Country/Folk,South,Fri/Sat
+2024-11-09,Creed,Mississippi Coast Coliseum,Biloxi,Mississippi,2024-08-11,2024-08-10,2024-04-04,1049834,1,8876,72.4,1.0,Rock,South,Fri/Sat
+2024-11-09,Justin Timberlake,Kia Center,Orlando,Florida,2024-08-11,2024-07-09,2024-07-30,2406752,1,17357,221.01,1.0,Unknown,South,Fri/Sat
+2024-11-13,Creed,Dickies Arena,Fort Worth,Texas,2024-08-15,2024-08-14,2024-07-28,1059547,1,14736,73.57,1.0,Rock,South,Sun-Thu
+2024-11-13,Mariah Carey,Acrisure Arena,Palm Springs,California,2024-08-15,2024-08-10,2024-06-04,1236482,1,9998,185.73,0.8889,Other,West,Sun-Thu
+2024-11-14,Justin Timberlake,Spectrum Center,Charlotte,North Carolina,2024-08-16,2024-07-09,2024-05-15,2402166,1,16336,221.01,1.0,Unknown,South,Sun-Thu
+2024-11-14,P!nk,State Farm Arena,Atlanta,Georgia,2024-08-16,2024-08-10,2024-08-10,3083197,1,13829,141.34,1.0,Unknown,South,Sun-Thu
+2024-11-15,Cody Johnson,Wells Fargo Center,Philadelphia,Pennsylvania,2024-08-17,2024-08-16,2024-08-14,925315,0,18318,65.19,0.7778,Country/Folk,Northeast,Fri/Sat
+2024-11-15,Creed,Moody Center,Austin,Texas,2024-08-17,2024-08-16,2024-08-17,1185682,1,13784,73.3,1.0,Rock,South,Fri/Sat
+2024-11-15,Mariah Carey,Footprint Center,Phoenix,Arizona,2024-08-17,2024-08-10,2024-08-04,1542686,1,15258,185.73,0.8889,Other,West,Fri/Sat
+2024-11-16,Cody Johnson,Bryce Jordan Center,University Park,Florida,2024-08-18,2024-08-16,2024-03-12,710750,1,16893,65.19,0.7778,Country/Folk,South,Fri/Sat
+2024-11-16,Creed,Brookshire Grocery Arena,Bossier City,Louisiana,2024-08-18,2024-08-16,2024-04-26,1100967,1,11851,73.3,1.0,Rock,South,Fri/Sat
+2024-11-16,Justin Timberlake,State Farm Arena,Atlanta,Georgia,2024-08-18,2024-07-09,2024-08-10,2110749,1,13829,221.01,1.0,Unknown,South,Fri/Sat
+2024-11-16,P!nk,Legacy Arena,Birmingham,Alabama,2024-08-18,2024-08-18,2024-08-09,2736227,1,13220,146.77,1.0,Unknown,South,Fri/Sat
+2024-11-17,Buju Banton,Barclays Center,New York,New York,2024-08-19,2024-07-14,2024-08-17,1705970,1,15196,152.14,1.0,Other,Northeast,Sun-Thu
+2024-11-17,Mariah Carey,Moody Center,Austin,Texas,2024-08-19,2024-08-10,2024-08-17,1278445,1,13784,185.73,0.8889,Other,South,Sun-Thu
+2024-11-18,P!nk,Camping World Stadium,Orlando,Florida,2024-08-20,2024-08-18,2024-06-03,5480021,1,43512,146.77,1.0,Unknown,South,Sun-Thu
+2024-11-19,Creed,Van Andel Arena,Grand Rapids,Michigan,2024-08-21,2024-08-21,2024-05-29,962575,1,10584,74.61,1.0,Rock,Midwest,Sun-Thu
+2024-11-19,Justin Timberlake,Thompson-Boling Arena,Knoxville,Tennessee,2024-08-21,2024-07-09,2024-02-18,1888271,1,15133,221.01,1.0,Unknown,South,Sun-Thu
+2024-11-19,Mariah Carey,Toyota Center,Houston,Texas,2024-08-21,2024-08-10,2024-07-20,1228734,1,13180,185.73,0.8889,Other,South,Sun-Thu
+2024-11-20,Chayanne,Barclays Center,New York,New York,2024-08-22,2024-08-21,2024-08-17,1093422,0,15196,131.55,1.0,Latin,Northeast,Sun-Thu
+2024-11-20,Creed,Little Caesars Arena,Detroit,Michigan,2024-08-22,2024-08-21,2024-08-15,1016784,1,17654,74.61,1.0,Rock,Midwest,Sun-Thu
+2024-11-20,Justin Timberlake,KFC Yum! Center,Louisville,Kentucky,2024-08-22,2024-07-09,2024-04-22,1509612,0,15362,221.01,1.0,Unknown,South,Sun-Thu
+2024-11-20,P!nk,Colonial Life Arena,Columbia,South Carolina,2024-08-22,2024-08-21,2024-03-16,2486816,1,7959,160.94,1.0,Unknown,South,Sun-Thu
+2024-11-21,Mariah Carey,American Airlines Center,Dallas,Texas,2024-08-23,2024-08-10,2024-08-14,1532151,1,16608,185.73,0.8889,Other,South,Sun-Thu
+2024-11-22,Chayanne,Prudential Center,Newark,New Jersey,2024-08-24,2024-08-23,2024-08-09,1716785,1,16866,124.83,0.5,Latin,Northeast,Fri/Sat
+2024-11-23,Creed,CFG Bank Arena,Baltimore,Maryland,2024-08-25,2024-08-24,2024-08-01,928707,1,12341,73.66,1.0,Rock,South,Fri/Sat
+2024-11-23,Mariah Carey,State Farm Arena,Atlanta,Georgia,2024-08-25,2024-08-10,2024-08-24,1361746,1,13829,185.73,0.8889,Other,South,Fri/Sat
+2024-11-25,Justin Timberlake,Smoothie King Center,New Orleans,Louisiana,2024-08-27,2024-07-09,2024-06-10,1311060,1,13889,221.01,1.0,Unknown,South,Sun-Thu
+2024-11-25,Mariah Carey,Bridgestone Arena,Nashville,Tennessee,2024-08-27,2024-08-10,2024-08-27,1089453,1,26390,185.73,0.8889,Other,South,Sun-Thu
+2024-11-27,Mariah Carey,Allstate Arena,Rosemont,Illinois,2024-08-29,2024-08-10,2024-07-25,1408387,1,13888,185.73,0.8889,Other,Midwest,Sun-Thu
+2024-11-29,Creed,Madison Square Garden,New York,New York,2024-08-31,2024-08-31,2024-08-30,1766240,1,18604,72.89,1.0,Rock,Northeast,Fri/Sat
+2024-11-29,Mariah Carey,Enterprise Center,St. Louis,Missouri,2024-08-31,2024-08-10,2024-08-16,912668,1,13770,185.73,0.8889,Other,Midwest,Fri/Sat
+2024-12-01,Mariah Carey,Capital One Arena,Washington,Washington,2024-09-02,2024-08-10,2024-08-17,1545625,1,18422,185.73,0.8889,Other,West,Sun-Thu
+2024-12-03,Jhené Aiko,UBS Arena,New York,New York,2024-09-04,2024-06-29,2024-08-03,924656,1,13887,131.59,1.0,Hip-hop/R&B,Northeast,Sun-Thu
+2024-12-03,John Legend,YouTube Theater,Inglewood,California,2024-09-04,2024-08-25,2024-08-27,350581,0,5602,132.75,0.25,Pop,West,Sun-Thu
+2024-12-03,Mariah Carey,Wells Fargo Center,Philadelphia,Pennsylvania,2024-09-04,2024-08-10,2024-09-04,1532669,1,18318,185.73,0.8889,Other,Northeast,Sun-Thu
+2024-12-04,Creed,State Farm Arena,Atlanta,Georgia,2024-09-05,2024-09-04,2024-09-02,888035,1,13829,72.53,1.0,Rock,South,Sun-Thu
+2024-12-04,Justin Timberlake,Toyota Center,Houston,Texas,2024-09-05,2024-07-09,2024-08-22,1940839,1,13180,221.01,1.0,Unknown,South,Sun-Thu
+2024-12-05,Andrea Bocelli,Footprint Center,Phoenix,Arizona,2024-09-06,2024-02-20,2024-09-06,2757841,1,15258,194.54,1.0,Other,West,Sun-Thu
+2024-12-05,Creed,Kia Center,Orlando,Florida,2024-09-06,2024-09-06,2024-08-24,1179144,1,17357,72.15,1.0,Rock,South,Sun-Thu
+2024-12-05,Fuerza Regida,Allstate Arena,Rosemont,Illinois,2024-09-06,2024-08-02,2024-07-25,2211721,1,13888,133.49,0.8571,Latin,Midwest,Sun-Thu
+2024-12-05,Jhené Aiko,CFG Bank Arena,Baltimore,Maryland,2024-09-06,2024-06-29,2024-08-01,1099592,1,12341,131.59,1.0,Hip-hop/R&B,South,Sun-Thu
+2024-12-05,Mariah Carey,TD Garden,Boston,Massachusetts,2024-09-06,2024-08-10,2024-08-23,1513611,1,16220,185.73,0.8889,Other,Northeast,Sun-Thu
+2024-12-06,Chayanne,Amalie Arena,Tampa,Florida,2024-09-07,2024-09-06,2024-08-11,1639658,1,17186,123.88,0.4286,Latin,South,Fri/Sat
+2024-12-06,Cody Jinks,Dolby Live,Las Vegas,Nevada,2024-09-07,2024-02-10,2024-04-27,416887,0,5262,69.61,1.0,Country/Folk,West,Fri/Sat
+2024-12-06,Justin Timberlake,American Airlines Center,Dallas,Texas,2024-09-07,2024-07-09,2024-08-24,2272738,1,16608,221.01,1.0,Unknown,South,Fri/Sat
+2024-12-07,Andrea Bocelli,MGM Grand Garden,Las Vegas,Nevada,2024-09-08,2024-02-20,2024-09-08,2629927,1,12465,194.54,1.0,Other,West,Fri/Sat
+2024-12-07,Cody Jinks,Dolby Live,Las Vegas,Nevada,2024-09-08,2024-02-10,2024-04-27,422707,0,5262,69.61,1.0,Country/Folk,West,Fri/Sat
+2024-12-07,George Strait,Allegiant Stadium,Las Vegas,Nevada,2024-09-08,2024-07-20,2024-05-11,23315155,1,44347,258.67,1.0,Country/Folk,West,Fri/Sat
+2024-12-07,Mariah Carey,CFG Bank Arena,Baltimore,Maryland,2024-09-08,2024-08-10,2024-08-01,756546,1,12341,185.73,0.8889,Other,South,Fri/Sat
+2024-12-08,Andrea Bocelli,Forum,Inglewood,California,2024-09-09,2024-02-20,2024-09-06,2531204,1,14779,194.54,1.0,Other,West,Sun-Thu
+2024-12-09,John Legend,Moda Center,Portland,Oregon,2024-09-10,2024-08-25,2024-09-07,369104,0,17455,132.75,0.25,Pop,West,Sun-Thu
+2024-12-10,Billy Strings,BOK Center,Tulsa,Oklahoma,2024-09-11,2024-08-03,2024-06-06,278308,1,12494,63.99,0.7143,Country/Folk,South,Sun-Thu
+2024-12-10,Justin Timberlake,Simmons Bank Arena,North Little Rock,Arkansas,2024-09-11,2024-07-09,2024-08-22,2203561,1,14598,221.01,1.0,Unknown,South,Sun-Thu
+2024-12-11,Andrea Bocelli,Allstate Arena,Rosemont,Illinois,2024-09-12,2024-02-20,2024-09-12,2491665,1,13888,194.54,1.0,Other,Midwest,Sun-Thu
+2024-12-11,Cody Jinks,Ryman Auditorium,Nashville,Tennessee,2024-09-12,2024-02-10,2024-02-27,214599,1,2272,69.61,1.0,Country/Folk,South,Sun-Thu
+2024-12-12,Billy Strings,Dickies Arena,Fort Worth,Texas,2024-09-13,2024-08-03,2024-08-30,419692,0,14736,63.99,0.7143,Country/Folk,South,Sun-Thu
+2024-12-12,Chayanne,Kia Center,Orlando,Florida,2024-09-13,2024-09-12,2024-09-13,1462633,0,17357,128.04,0.5556,Latin,South,Sun-Thu
+2024-12-12,Cody Johnson,MGM Grand Garden,Las Vegas,Nevada,2024-09-13,2024-09-07,2024-09-08,862476,0,12465,65.55,0.75,Country/Folk,West,Sun-Thu
+2024-12-12,Fuerza Regida,Bridgestone Arena,Nashville,Tennessee,2024-09-13,2024-08-02,2024-08-27,1141896,0,26390,133.49,0.8571,Latin,South,Sun-Thu
+2024-12-12,Justin Timberlake,Bridgestone Arena,Nashville,Tennessee,2024-09-13,2024-07-09,2024-08-27,2355069,0,26390,221.01,1.0,Unknown,South,Sun-Thu
+2024-12-13,Cody Johnson,MGM Grand Garden,Las Vegas,Nevada,2024-09-14,2024-09-14,2024-09-08,1043790,0,12465,65.84,0.7619,Country/Folk,West,Fri/Sat
+2024-12-14,Billy Strings,Moody Center,Austin,Texas,2024-09-15,2024-08-03,2024-09-03,485508,1,13784,63.99,0.7143,Country/Folk,South,Fri/Sat
+2024-12-14,Justin Timberlake,PPG Paints Arena,Pittsburgh,Pennsylvania,2024-09-15,2024-07-09,2024-09-06,1845232,1,17927,221.01,1.0,Unknown,Northeast,Fri/Sat
+2024-12-15,Andrea Bocelli,Mohegan Sun Arena,Uncasville,Connecticut,2024-09-16,2024-02-20,2024-08-01,2052440,1,8650,194.54,1.0,Other,Northeast,Sun-Thu
+2024-12-16,Justin Timberlake,Gainbridge Fieldhouse,Indianapolis,Indiana,2024-09-17,2024-07-09,2024-09-07,1642855,0,15388,221.01,1.0,Unknown,Midwest,Sun-Thu
+2024-12-17,Mariah Carey,Barclays Center,New York,New York,2024-09-18,2024-08-10,2024-09-18,1649118,1,15993,185.73,0.8889,Other,Northeast,Sun-Thu
+2024-12-18,Bruno Mars,Dolby Live,Las Vegas,Nevada,2024-09-19,2024-09-01,2024-04-27,2343802,1,5262,378.92,1.0,Unknown,West,Sun-Thu
+2024-12-18,"Earth, Wind & Fire",Mohegan Sun Arena,Uncasville,Connecticut,2024-09-19,2024-09-14,2024-08-01,443332,1,8650,65.11,0.1905,Other,Northeast,Sun-Thu
+2024-12-19,Justin Timberlake,Enterprise Center,St. Louis,Missouri,2024-09-20,2024-07-09,2024-09-13,1369513,0,13782,221.01,1.0,Unknown,Midwest,Sun-Thu
+2024-12-20,Bruno Mars,Dolby Live,Las Vegas,Nevada,2024-09-21,2024-09-01,2024-04-27,2448716,1,5262,378.92,1.0,Unknown,West,Fri/Sat
+2024-12-20,Fuerza Regida,Toyota Arena,Ontario,California,2024-09-21,2024-09-19,2024-09-08,1100340,0,8523,129.83,0.8889,Latin,West,Fri/Sat
+2024-12-20,Justin Timberlake,T-Mobile Center,Kansas City,Missouri,2024-09-21,2024-07-09,2024-08-17,1856743,1,14124,221.01,1.0,Unknown,Midwest,Fri/Sat
+2024-12-21,Bruno Mars,Dolby Live,Las Vegas,Nevada,2024-09-22,2024-09-01,2024-04-27,2624234,1,5262,378.92,1.0,Unknown,West,Fri/Sat
+2024-12-27,Bruno Mars,Dolby Live,Las Vegas,Nevada,2024-09-28,2024-09-01,2024-04-27,2494439,1,5262,378.92,1.0,Unknown,West,Fri/Sat
+2024-12-30,Bruno Mars,Dolby Live,Las Vegas,Nevada,2024-10-01,2024-09-01,2024-04-27,2805568,1,5262,378.92,1.0,Unknown,West,Sun-Thu
+2024-12-31,Billy Joel,UBS Arena,New York,New York,2024-10-02,2024-09-13,2024-09-21,3780358,1,13887,222.17,1.0,Rock,Northeast,Sun-Thu
+2024-12-31,Bruno Mars,Dolby Live,Las Vegas,Nevada,2024-10-02,2024-09-01,2024-04-27,3277669,1,5262,378.92,1.0,Unknown,West,Sun-Thu
+2025-01-13,Justin Timberlake,Moda Center,Portland,Oregon,2024-10-15,2024-10-15,2024-10-14,1465124,0,17455,215.29,0.96,Unknown,West,Sun-Thu
+2025-01-15,Justin Timberlake,Golden 1 Center,Sacramento,California,2024-10-17,2024-10-15,2024-09-09,1569592,1,16462,215.29,0.96,Unknown,West,Sun-Thu
+2025-01-17,Boyz II Men,MGM Music Hall,Boston,Massachusetts,2024-10-19,2024-10-04,2024-09-23,227371,0,9989,100.05,0.0,Hip-hop/R&B,Northeast,Fri/Sat
+2025-01-17,Cody Johnson,Prudential Center,Newark,New Jersey,2024-10-19,2024-10-12,2024-10-18,790020,0,17106,65.88,0.7826,Country/Folk,Northeast,Fri/Sat
+2025-01-18,Cody Johnson,John Paul Jones Arena,Charlottesville,Virginia,2024-10-20,2024-10-12,2024-10-20,834845,1,12482,65.88,0.7826,Country/Folk,South,Fri/Sat
+2025-01-18,Justin Timberlake,Honda Center,Anaheim,California,2024-10-20,2024-10-15,2024-09-27,2029654,1,13023,215.29,0.96,Unknown,West,Fri/Sat
+2025-01-20,Justin Timberlake,Acrisure Arena,Palm Springs,California,2024-10-22,2024-10-21,2024-10-13,1260777,1,9998,213.4,0.9615,Unknown,West,Sun-Thu
+2025-01-23,Justin Timberlake,Footprint Center,Phoenix,Arizona,2024-10-25,2024-10-21,2024-10-19,1388644,0,16290,213.4,0.9615,Unknown,West,Sun-Thu
+2025-01-24,Cody Johnson,Enterprise Center,St. Louis,Missouri,2024-10-26,2024-10-26,2024-10-23,978776,1,14349,65.28,0.7917,Country/Folk,Midwest,Fri/Sat
+2025-01-24,TobyMac,Propst Arena,Huntsville,Alabama,2024-10-26,2024-03-23,2024-04-06,286395,1,6448,36.65,0.3333,Other,South,Fri/Sat
+2025-01-25,Justin Timberlake,Delta Center,Salt Lake City,Utah,2024-10-27,2024-10-21,2024-10-18,1322742,1,15733,213.4,0.9615,Unknown,West,Fri/Sat
+2025-01-25,TobyMac,First Horizon Coliseum,Greensboro,North Carolina,2024-10-27,2024-03-23,2024-09-13,383530,0,6817,36.65,0.3333,Other,South,Fri/Sat
+2025-01-26,TobyMac,Bon Secours Wellness Arena,Greenville,South Carolina,2024-10-28,2024-03-23,2024-07-29,246275,0,14583,36.65,0.3333,Other,South,Sun-Thu
+2025-01-28,Justin Timberlake,Ball Arena,Denver,Colorado,2024-10-30,2024-10-21,2024-10-19,1495491,1,15518,213.4,0.9615,Unknown,West,Sun-Thu
+2025-01-30,TobyMac,Kia Center,Orlando,Florida,2024-11-01,2024-03-23,2024-10-24,294153,0,17357,36.65,0.3333,Other,South,Sun-Thu
+2025-01-31,Cody Johnson,Fiserv Forum,Milwaukee,Wisconsin,2024-11-02,2024-10-26,2024-10-09,934180,1,16829,65.28,0.7917,Country/Folk,Midwest,Fri/Sat
+2025-01-31,Hans Zimmer,Moody Center,Austin,Texas,2024-11-02,2024-09-25,2024-10-28,1198521,1,13784,158.77,1.0,Other,South,Fri/Sat
+2025-01-31,Kelsea Ballerini,Bridgestone Arena,Nashville,Tennessee,2024-11-02,2024-10-29,2024-11-01,1482061,1,26390,104.03,1.0,Country/Folk,South,Fri/Sat
+2025-01-31,Mariah Carey,Dolby Live,Las Vegas,Nevada,2024-11-02,2024-08-10,2024-04-27,847684,0,5262,185.73,0.8889,Other,West,Fri/Sat
+2025-01-31,TobyMac,Amerant Bank Arena,Sunrise,Florida,2024-11-02,2024-03-23,2024-07-25,241358,0,16346,36.65,0.3333,Other,South,Fri/Sat
+2025-02-01,Alan Walker,Echostage,Washington,Washington,2024-11-03,2024-09-14,2024-10-20,174818,1,3000,41.77,0.0,Unknown,West,Fri/Sat
+2025-02-01,Cody Johnson,Ford Center,Evansville,Indiana,2024-11-03,2024-10-26,2024-09-19,763665,1,9003,65.28,0.7917,Country/Folk,Midwest,Fri/Sat
+2025-02-01,Mariah Carey,Dolby Live,Las Vegas,Nevada,2024-11-03,2024-08-10,2024-04-27,936677,1,5262,185.73,0.8889,Other,West,Fri/Sat
+2025-02-01,TobyMac,Hertz Arena,Estero,Florida,2024-11-03,2024-03-23,2024-03-07,207400,1,5912,36.65,0.3333,Other,South,Fri/Sat
+2025-02-02,Hans Zimmer,Bridgestone Arena,Nashville,Tennessee,2024-11-04,2024-09-25,2024-11-01,1411783,1,26390,158.77,1.0,Other,South,Sun-Thu
+2025-02-02,TobyMac,Amalie Arena,Tampa,Florida,2024-11-04,2024-03-23,2024-10-25,272465,0,17186,36.65,0.3333,Other,South,Sun-Thu
+2025-02-03,Chris Botti,Dreyfoos Hall,West Palm Beach,Florida,2024-11-05,2024-02-24,2024-01-14,157627,0,2100,70.17,0.0,Other,South,Sun-Thu
+2025-02-03,Justin Timberlake,Moody Center,Austin,Texas,2024-11-05,2024-10-21,2024-11-03,1151601,0,13784,213.4,0.9615,Unknown,South,Sun-Thu
+2025-02-04,Hans Zimmer,Nationwide Arena,Columbus,Ohio,2024-11-06,2024-09-25,2024-09-20,1410758,1,14830,158.77,1.0,Other,Midwest,Sun-Thu
+2025-02-05,Mariah Carey,Dolby Live,Las Vegas,Nevada,2024-11-07,2024-08-10,2024-04-27,539972,0,5262,185.73,0.8889,Other,West,Sun-Thu
+2025-02-06,Alice Cooper,Hard Rock Live,Orlando,Florida,2024-11-08,2024-09-18,2024-05-11,160765,0,2963,50.1,0.0,Rock,South,Sun-Thu
+2025-02-06,Andrea Bocelli,CHI Health Center,Omaha,Nebraska,2024-11-08,2024-02-20,2024-09-27,1654710,0,14385,194.54,1.0,Other,Midwest,Sun-Thu
+2025-02-06,Hans Zimmer,Barclays Center,New York,New York,2024-11-08,2024-09-25,2024-11-02,1883044,1,15993,158.77,1.0,Other,Northeast,Sun-Thu
+2025-02-06,TobyMac,Simmons Bank Arena,North Little Rock,Arkansas,2024-11-08,2024-03-23,2024-11-03,175842,0,15443,36.65,0.3333,Other,South,Sun-Thu
+2025-02-07,Hans Zimmer,CFG Bank Arena,Baltimore,Maryland,2024-11-09,2024-09-25,2024-11-09,1575205,1,12341,158.77,1.0,Other,South,Fri/Sat
+2025-02-07,Lynyrd Skynyrd,Hard Rock Live,Hollywood,California,2024-11-09,2024-03-10,2024-11-06,261693,1,6745,204.06,0.0,Rock,West,Fri/Sat
+2025-02-07,Mariah Carey,Dolby Live,Las Vegas,Nevada,2024-11-09,2024-11-08,2024-04-27,739429,0,5262,180.52,0.9,Other,West,Fri/Sat
+2025-02-08,Billy Joel & Sting,Lucas Oil Stadium,Indianapolis,Indiana,2024-11-10,2024-11-09,2024-10-12,8173873,1,55436,227.95,1.0,Rock,Midwest,Fri/Sat
+2025-02-08,Mariah Carey,Dolby Live,Las Vegas,Nevada,2024-11-10,2024-11-08,2024-04-27,916163,1,5262,180.52,0.9,Other,West,Fri/Sat
+2025-02-08,Winter Jam,State Farm Arena,Atlanta,Georgia,2024-11-10,2024-03-24,2024-10-26,170000,0,16063,24.16,0.0526,Hip-hop/R&B,South,Fri/Sat
+2025-02-10,Kelsea Ballerini,Wells Fargo Center,Philadelphia,Pennsylvania,2024-11-12,2024-10-29,2024-11-01,1231435,1,18318,104.03,1.0,Country/Folk,Northeast,Sun-Thu
+2025-02-11,Jack White,Kings Theatre,New York,New York,2024-11-13,2024-08-31,2024-08-16,281093,1,2351,102.54,1.0,Rock,Northeast,Sun-Thu
+2025-02-12,Mariah Carey,Dolby Live,Las Vegas,Nevada,2024-11-14,2024-11-13,2024-04-27,525633,0,5262,176.41,0.9091,Other,West,Sun-Thu
+2025-02-14,Justin Timberlake,United Center,Chicago,Illinois,2024-11-16,2024-11-16,2024-10-13,2552969,1,18661,208.91,0.9677,Unknown,Midwest,Fri/Sat
+2025-02-14,Kelsea Ballerini,Mohegan Sun Arena,Uncasville,Connecticut,2024-11-16,2024-10-29,2024-10-12,769289,1,8650,104.03,1.0,Country/Folk,Northeast,Fri/Sat
+2025-02-14,Mariah Carey,Dolby Live,Las Vegas,Nevada,2024-11-16,2024-11-15,2024-04-27,930228,1,5262,170.65,0.9167,Other,West,Fri/Sat
+2025-02-14,TobyMac,VyStar Veterans Mem. Arena,Jacksonville,Florida,2024-11-16,2024-03-23,2024-01-14,258060,1,9500,36.65,0.3333,Other,South,Fri/Sat
+2025-02-15,Cody Johnson,Bridgestone Arena,Nashville,Tennessee,2024-11-17,2024-11-16,2024-11-08,1127490,1,26390,68.38,0.7407,Country/Folk,South,Fri/Sat
+2025-02-15,Mariah Carey,Dolby Live,Las Vegas,Nevada,2024-11-17,2024-11-17,2024-04-27,976928,1,5262,165.29,0.9231,Other,West,Fri/Sat
+2025-02-15,TobyMac,Gas South Arena,Duluth,Minnesota,2024-11-17,2024-03-23,2024-09-10,442402,1,11075,36.65,0.3333,Other,Midwest,Fri/Sat
+2025-02-16,TobyMac,Bridgestone Arena,Nashville,Tennessee,2024-11-18,2024-03-23,2024-11-08,369738,0,26390,36.65,0.3333,Other,South,Sun-Thu
+2025-02-18,Justin Timberlake,Van Andel Arena,Grand Rapids,Michigan,2024-11-20,2024-11-20,2024-11-19,1542514,0,11172,206.22,0.9394,Unknown,Midwest,Sun-Thu
+2025-02-20,Justin Timberlake,Little Caesars Arena,Detroit,Michigan,2024-11-22,2024-11-20,2024-11-20,2143896,1,17654,206.22,0.9394,Unknown,Midwest,Sun-Thu
+2025-02-20,TobyMac,Rupp Arena,Lexington,Kentucky,2024-11-22,2024-03-23,2024-11-08,265945,0,19087,36.65,0.3333,Other,South,Sun-Thu
+2025-02-21,Cody Johnson,KeyBank Center,Buffalo,New York,2024-11-23,2024-11-16,2024-10-21,1040420,1,18264,68.38,0.7407,Country/Folk,Northeast,Fri/Sat
+2025-02-21,Lil Wayne,Amalie Arena,Tampa,Florida,2024-11-23,2024-10-16,2024-11-06,1333419,1,17186,103.81,0.6,Hip-hop/R&B,South,Fri/Sat
+2025-02-22,Billy Joel,Mohegan Sun Arena,Uncasville,Connecticut,2024-11-24,2024-10-12,2024-10-12,3491813,1,8650,224.48,1.0,Rock,Northeast,Fri/Sat
+2025-02-22,Justin Timberlake,Fiserv Forum,Milwaukee,Wisconsin,2024-11-24,2024-11-23,2024-10-09,1449762,1,16829,205.48,0.9412,Unknown,Midwest,Fri/Sat
+2025-02-24,Justin Timberlake,Xcel Energy Center,Saint Paul,Minnesota,2024-11-26,2024-11-25,2024-10-22,1077035,0,14871,203.76,0.9429,Unknown,Midwest,Sun-Thu
+2025-02-26,Kelsea Ballerini,Dickies Arena,Fort Worth,Texas,2024-11-28,2024-10-29,2024-11-22,1325895,1,14736,104.03,1.0,Country/Folk,South,Sun-Thu
+2025-02-26,Rod Stewart,Hard Rock Event Center,Tampa,Florida,2024-11-28,2024-02-17,2024-10-03,454125,1,1934,176.33,1.0,Rock,South,Sun-Thu
+2025-02-27,Blake Shelton,Rupp Arena,Lexington,Kentucky,2024-11-29,2024-03-30,2024-11-08,922997,1,19087,99.03,1.0,Country/Folk,South,Sun-Thu
+2025-02-27,Disturbed,Ball Arena,Denver,Colorado,2024-11-29,2024-03-03,2024-11-01,1165388,0,15518,69.58,0.4545,Rock,West,Sun-Thu
+2025-02-27,TobyMac,Huntington Center,Toledo,Ohio,2024-11-29,2024-03-23,2024-10-18,270574,1,7665,36.65,0.3333,Other,Midwest,Sun-Thu
+2025-02-28,Blake Shelton,Thompson-Boling Arena,Knoxville,Tennessee,2024-11-30,2024-03-30,2024-11-19,1182863,1,16245,99.03,1.0,Country/Folk,South,Fri/Sat
+2025-02-28,Diana Ross,Kings Theatre,New York,New York,2024-11-30,2024-10-27,2024-08-16,386164,0,2351,121.03,0.6667,Other,Northeast,Fri/Sat
+2025-02-28,TobyMac,Gainbridge Fieldhouse,Indianapolis,Indiana,2024-11-30,2024-03-23,2024-11-09,401289,0,15388,36.65,0.3333,Other,Midwest,Fri/Sat
+2025-02-28,Winter Jam,BOK Center,Tulsa,Oklahoma,2024-11-30,2024-03-24,2024-11-23,157935,1,14006,24.16,0.0526,Hip-hop/R&B,South,Fri/Sat
+2025-03-01,Blake Shelton,First Horizon Coliseum,Greensboro,North Carolina,2024-12-01,2024-03-30,2024-09-13,1083649,1,6817,99.03,1.0,Country/Folk,South,Fri/Sat
+2025-03-01,Diana Ross,Kings Theatre,New York,New York,2024-12-01,2024-10-27,2024-08-16,440365,1,2351,121.03,0.6667,Other,Northeast,Fri/Sat
+2025-03-01,TobyMac,NOW Arena,Hoffman Estates,Illinois,2024-12-01,2024-03-23,2024-10-11,382418,1,9002,36.65,0.3333,Other,Midwest,Fri/Sat
+2025-03-02,Disturbed,Enterprise Center,St. Louis,Missouri,2024-12-02,2024-03-03,2024-11-29,999055,1,14349,69.58,0.4545,Rock,Midwest,Sun-Thu
+2025-03-02,TobyMac,Van Andel Arena,Grand Rapids,Michigan,2024-12-02,2024-03-23,2024-11-19,439115,1,11172,36.65,0.3333,Other,Midwest,Sun-Thu
+2025-03-06,Blake Shelton,Prudential Center,Newark,New Jersey,2024-12-06,2024-03-30,2024-11-29,786449,1,17106,99.03,1.0,Country/Folk,Northeast,Sun-Thu
+2025-03-06,Disturbed,Target Center,Minneapolis,Minnesota,2024-12-06,2024-03-03,2024-12-04,1030102,1,17603,69.58,0.4545,Rock,Midwest,Sun-Thu
+2025-03-06,Justice,Moody Center,Austin,Texas,2024-12-06,2024-07-28,2024-12-05,328512,0,13784,58.36,1.0,Other,South,Sun-Thu
+2025-03-07,Blake Shelton,TD Garden,Boston,Massachusetts,2024-12-07,2024-03-30,2024-12-05,1232104,1,16220,99.03,1.0,Country/Folk,Northeast,Fri/Sat
+2025-03-07,Inhaler,The Anthem,Washington,Washington,2024-12-07,2024-11-08,2024-11-15,113920,1,6000,39.96,0.6667,Unknown,West,Fri/Sat
+2025-03-07,Rod Stewart,Moody Center,Austin,Texas,2024-12-07,2024-02-17,2024-12-05,1282560,1,13784,176.33,1.0,Rock,South,Fri/Sat
+2025-03-07,TobyMac,Toyota Center,Houston,Texas,2024-12-07,2024-03-23,2024-12-04,315167,1,14015,36.65,0.3333,Other,South,Fri/Sat
+2025-03-08,Banda MS,Paycom Center,Oklahoma City,Oklahoma,2024-12-08,2024-11-29,2024-11-14,250173,0,13616,108.7,0.0,Latin,South,Fri/Sat
+2025-03-08,Blake Shelton,MVP Arena,Albany,New York,2024-12-08,2024-03-30,2024-10-19,1140553,1,11671,99.03,1.0,Country/Folk,Northeast,Fri/Sat
+2025-03-08,Disturbed,United Center,Chicago,Illinois,2024-12-08,2024-03-03,2024-12-05,1357843,1,18661,69.58,0.4545,Rock,Midwest,Fri/Sat
+2025-03-08,TobyMac,H-E-B Center,Cedar Park,Texas,2024-12-08,2024-03-23,2024-09-01,282357,1,6751,36.65,0.3333,Other,South,Fri/Sat
+2025-03-10,Disturbed,Little Caesars Arena,Detroit,Michigan,2024-12-10,2024-03-03,2024-11-20,1080229,1,17654,69.58,0.4545,Rock,Midwest,Sun-Thu
+2025-03-12,ZZ Top,Hard Rock Event Center,Tampa,Florida,2024-12-12,2024-05-03,2024-10-03,175390,1,1934,93.6,0.0,Rock,South,Sun-Thu
+2025-03-13,Blake Shelton,Bon Secours Wellness Arena,Greenville,South Carolina,2024-12-13,2024-03-30,2024-07-29,1009737,1,14583,99.03,1.0,Country/Folk,South,Sun-Thu
+2025-03-13,Foreigner,Hard Rock Live,Hollywood,California,2024-12-13,2024-10-16,2024-11-06,414753,1,6745,84.43,0.0,Other,West,Sun-Thu
+2025-03-13,Kelsea Ballerini,Climate Pledge Arena,Seattle,Washington,2024-12-13,2024-10-29,2024-12-01,1087324,0,16328,104.03,1.0,Country/Folk,West,Sun-Thu
+2025-03-14,Disturbed,TD Garden,Boston,Massachusetts,2024-12-14,2024-03-03,2024-12-05,1413215,1,16220,69.58,0.4545,Rock,Northeast,Fri/Sat
+2025-03-14,Kane Brown,Toyota Arena,Ontario,California,2024-12-14,2024-04-12,2024-11-14,860563,0,8820,105.45,1.0,Country/Folk,West,Fri/Sat
+2025-03-14,Kelsea Ballerini,Spokane Arena,Spokane,Washington,2024-12-14,2024-10-29,2024-04-06,630943,0,10277,104.03,1.0,Country/Folk,West,Fri/Sat
+2025-03-15,Blake Shelton,State Farm Arena,Atlanta,Georgia,2024-12-15,2024-03-30,2024-12-07,825758,1,17537,99.03,1.0,Country/Folk,South,Fri/Sat
+2025-03-15,Kelsea Ballerini,Moda Center,Portland,Oregon,2024-12-15,2024-10-29,2024-12-09,804804,0,17455,104.03,1.0,Country/Folk,West,Fri/Sat
+2025-03-15,TobyMac,Enterprise Center,St. Louis,Missouri,2024-12-15,2024-03-23,2024-11-29,415882,0,14349,36.65,0.3333,Other,Midwest,Fri/Sat
+2025-03-15,Winter Jam,Paycom Center,Oklahoma City,Oklahoma,2024-12-15,2024-03-24,2024-11-14,205095,1,13616,24.16,0.0526,Hip-hop/R&B,South,Fri/Sat
+2025-03-16,MercyMe,Prudential Center,Newark,New Jersey,2024-12-16,2024-04-28,2024-12-07,199787,0,17106,45.13,0.1818,Other,Northeast,Sun-Thu
+2025-03-16,TobyMac,Nationwide Arena,Columbus,Ohio,2024-12-16,2024-03-23,2024-09-20,333887,1,14830,36.65,0.3333,Other,Midwest,Sun-Thu
+2025-03-17,Disturbed,Capital One Arena,Washington,Washington,2024-12-17,2024-03-03,2024-12-01,1033277,1,18422,69.58,0.4545,Rock,West,Sun-Thu
+2025-03-18,Kelsea Ballerini,Golden 1 Center,Sacramento,California,2024-12-18,2024-10-29,2024-09-09,766272,0,16462,104.03,1.0,Country/Folk,West,Sun-Thu
+2025-03-20,Blake Shelton,CFG Bank Arena,Baltimore,Maryland,2024-12-20,2024-03-30,2024-12-07,752590,1,12341,99.03,1.0,Country/Folk,South,Sun-Thu
+2025-03-20,MercyMe,Petersen Events Center,Pittsburgh,Pennsylvania,2024-12-20,2024-04-28,2024-09-15,164007,0,7899,45.13,0.1818,Other,Northeast,Sun-Thu
+2025-03-21,Blake Shelton,Mohegan Sun Arena,Uncasville,Connecticut,2024-12-21,2024-03-30,2024-12-18,967603,1,8650,99.03,1.0,Country/Folk,Northeast,Fri/Sat
+2025-03-21,Disturbed,Madison Square Garden,New York,New York,2024-12-21,2024-03-03,2024-12-16,1565201,1,18604,69.58,0.4545,Rock,Northeast,Fri/Sat
+2025-03-21,Kelsea Ballerini,Crypto.com Arena,Los Angeles,California,2024-12-21,2024-10-29,2024-11-15,818977,0,15996,104.03,1.0,Country/Folk,West,Fri/Sat
+2025-03-21,MercyMe,Ford Center,Evansville,Indiana,2024-12-21,2024-04-28,2024-11-10,221398,0,9293,45.13,0.1818,Other,Midwest,Fri/Sat
+2025-03-22,Blake Shelton,Bryce Jordan Center,University Park,Florida,2024-12-22,2024-03-30,2024-11-21,1161229,1,16893,99.03,1.0,Country/Folk,South,Fri/Sat
+2025-03-22,Kelsea Ballerini,Pechanga Arena,San Diego,California,2024-12-22,2024-10-29,2024-11-10,577901,0,11260,104.03,1.0,Country/Folk,West,Fri/Sat
+2025-03-23,TobyMac,Frost Bank Center,San Antonio,Texas,2024-12-23,2024-03-23,2024-11-17,300297,1,16632,36.65,0.3333,Other,South,Sun-Thu
+2025-03-26,TobyMac,Tucson Arena,Tucson,Arizona,2024-12-26,2024-03-23,2024-09-28,288895,1,7739,36.65,0.3333,Other,West,Sun-Thu
+2025-03-27,MercyMe,Enmarket Arena,Savannah,Georgia,2024-12-27,2024-04-28,2024-10-19,169968,0,7226,45.13,0.1818,Other,South,Sun-Thu
+2025-03-28,MercyMe,Bojangles Coliseum,Charlotte,North Carolina,2024-12-28,2024-04-28,2024-04-13,207404,0,6884,45.13,0.1818,Other,South,Fri/Sat
+2025-03-28,TobyMac,BOK Center,Tulsa,Oklahoma,2024-12-28,2024-03-23,2024-12-19,306121,0,14006,36.65,0.3333,Other,South,Fri/Sat
+2025-03-29,Kelsea Ballerini,Delta Center,Salt Lake City,Utah,2024-12-29,2024-10-29,2024-11-02,908474,0,15733,104.03,1.0,Country/Folk,West,Fri/Sat
+2025-03-30,Kelsea Ballerini,Ball Arena,Denver,Colorado,2024-12-30,2024-10-29,2024-11-01,946442,0,15518,104.03,1.0,Country/Folk,West,Sun-Thu
+2025-04-01,Kelsea Ballerini,T-Mobile Center,Kansas City,Missouri,2025-01-01,2024-10-29,2024-12-20,700167,0,14124,104.03,1.0,Country/Folk,Midwest,Sun-Thu
+2025-04-02,Disturbed,Wells Fargo Center,Philadelphia,Pennsylvania,2025-01-02,2024-03-03,2024-12-03,920586,1,18318,69.58,0.4545,Rock,Northeast,Sun-Thu
+2025-04-02,ZZ Top,Blue Gate Performing Arts Center,Shipshewana,Indiana,2025-01-02,2024-05-03,2024-03-15,162976,1,1470,93.6,0.0,Rock,Midwest,Sun-Thu
+2025-04-03,Kelsea Ballerini,CHI Health Center,Omaha,Nebraska,2025-01-03,2024-10-29,2024-11-12,954853,1,15088,104.03,1.0,Country/Folk,Midwest,Sun-Thu
+2025-04-03,Tyler Childers,Smoothie King Center,New Orleans,Louisiana,2025-01-03,2024-07-05,2024-11-25,1343836,1,13889,89.64,0.8947,Country/Folk,South,Sun-Thu
+2025-04-04,Disturbed,KeyBank Center,Buffalo,New York,2025-01-04,2024-03-03,2024-12-04,921992,1,18264,69.58,0.4545,Rock,Northeast,Fri/Sat
+2025-04-04,Kelsea Ballerini,Enterprise Center,St. Louis,Missouri,2025-01-04,2024-10-29,2024-12-19,1018044,0,14349,104.03,1.0,Country/Folk,Midwest,Fri/Sat
+2025-04-05,Disturbed,PPG Paints Arena,Pittsburgh,Pennsylvania,2025-01-05,2024-03-03,2024-12-14,989638,1,17927,69.58,0.4545,Rock,Northeast,Fri/Sat
+2025-04-05,Kelsea Ballerini,BOK Center,Tulsa,Oklahoma,2025-01-05,2024-10-29,2024-12-19,963988,0,14006,104.03,1.0,Country/Folk,South,Fri/Sat
+2025-04-05,Machine Head,Fox Theater,Oakland,California,2025-01-05,2024-02-24,2024-11-29,91902,0,2978,38.0,1.0,Rock,West,Fri/Sat
+2025-04-06,ARTMS,Dominion Energy Center,Richmond,Virginia,2025-01-06,2024-09-10,2024-03-03,101480,0,1670,107.63,0.0,Pop,South,Sun-Thu
+2025-04-06,MercyMe,Addition Financial Arena,Orlando,Florida,2025-01-06,2024-04-28,2024-10-24,271894,0,7608,45.13,0.1818,Other,South,Sun-Thu
+2025-04-06,Tyler Childers,Simmons Bank Arena,North Little Rock,Arkansas,2025-01-06,2024-07-05,2024-12-10,1477082,1,15443,89.64,0.8947,Country/Folk,South,Sun-Thu
+2025-04-07,Tyler Childers,Paycom Center,Oklahoma City,Oklahoma,2025-01-07,2024-07-05,2024-11-14,1270103,1,13616,89.64,0.8947,Country/Folk,South,Sun-Thu
+2025-04-08,Kelsea Ballerini,Bon Secours Wellness Arena,Greenville,South Carolina,2025-01-08,2024-10-29,2024-07-29,814290,0,14583,104.03,1.0,Country/Folk,South,Sun-Thu
+2025-04-09,Beabadoobee,Moda Center,Portland,Oregon,2025-01-09,2024-09-13,2024-12-09,356389,1,17455,57.94,1.0,Pop,West,Sun-Thu
+2025-04-09,Tyler Childers,Target Center,Minneapolis,Minnesota,2025-01-09,2024-07-05,2024-12-04,1498022,1,17603,89.64,0.8947,Country/Folk,Midwest,Sun-Thu
+2025-04-11,Beabadoobee,Hard Rock Live,Wheatland,California,2025-01-11,2024-09-13,2024-08-30,169039,1,2810,57.94,1.0,Pop,West,Fri/Sat
+2025-04-11,Illenium,MGM Music Hall,Boston,Massachusetts,2025-01-11,2024-07-27,2024-12-04,351461,0,9989,85.17,0.6667,Other,Northeast,Fri/Sat
+2025-04-11,Kelsea Ballerini,KeyBank Center,Buffalo,New York,2025-01-11,2024-10-29,2024-12-04,891910,0,18264,104.03,1.0,Country/Folk,Northeast,Fri/Sat
+2025-04-11,MercyMe,Rupp Arena,Lexington,Kentucky,2025-01-11,2024-04-28,2024-12-22,218368,0,19087,45.13,0.1818,Other,South,Fri/Sat
+2025-04-12,Kelsea Ballerini,PPG Paints Arena,Pittsburgh,Pennsylvania,2025-01-12,2024-10-29,2024-12-14,1107838,0,17927,104.03,1.0,Country/Folk,Northeast,Fri/Sat
+2025-04-13,MercyMe,Van Andel Arena,Grand Rapids,Michigan,2025-01-13,2024-04-28,2024-11-19,324684,0,11172,45.13,0.1818,Other,Midwest,Sun-Thu
+2025-04-16,Beabadoobee,The Chelsea,Las Vegas,Nevada,2025-01-16,2024-09-13,2024-12-06,276369,1,2980,57.94,1.0,Pop,West,Sun-Thu
+2025-04-16,Disturbed,Legacy Arena,Birmingham,Alabama,2025-01-16,2024-03-03,2024-12-11,515438,1,13220,69.58,0.4545,Rock,South,Sun-Thu
+2025-04-16,G-Eazy,Steelhouse,Omaha,Nebraska,2025-01-16,2024-11-29,2024-11-01,68313,0,2969,67.97,0.0,Unknown,Midwest,Sun-Thu
+2025-04-17,Jon Batiste,Fox Theatre,Atlanta,Georgia,2025-01-17,2024-09-07,2024-07-21,250818,0,4465,77.94,1.0,Unknown,South,Sun-Thu
+2025-04-18,MercyMe,Great Southern Bank Arena,Springfield,Illinois,2025-01-18,2024-04-28,2024-03-15,179439,0,8780,45.13,0.1818,Other,Midwest,Fri/Sat
+2025-04-19,Metallica,JMA Wireless Dome,Syracuse,New York,2025-01-19,2024-09-01,2024-10-06,6542760,1,37268,121.38,0.0,Rock,Northeast,Fri/Sat
+2025-04-20,Wiz Khalifa,Red Rocks Amphitheatre,Morrison,Colorado,2025-01-20,2024-04-24,2024-10-17,680551,0,18568,81.41,0.5,Hip-hop/R&B,West,Sun-Thu
+2025-04-22,MercyMe,Red Rocks Amphitheatre,Morrison,Colorado,2025-01-22,2024-04-28,2024-10-17,334699,0,18568,45.13,0.1818,Other,West,Sun-Thu
+2025-04-23,Tyler Childers,Coastal Credit Union Music Park,Raleigh,North Carolina,2025-01-23,2024-07-05,2024-10-05,1325724,1,20515,89.64,0.8947,Country/Folk,South,Sun-Thu
+2025-04-24,MercyMe,Pinnacle Bank Arena,Lincoln,Nebraska,2025-01-24,2024-04-28,2024-10-11,258175,0,11848,45.13,0.1818,Other,Midwest,Sun-Thu
+2025-04-24,Tyler Childers,PNC Music Pavilion,Charlotte,North Carolina,2025-01-24,2024-07-05,2024-10-07,1295366,1,18886,89.64,0.8947,Country/Folk,South,Sun-Thu
+2025-04-25,Disturbed,Frost Bank Center,San Antonio,Texas,2025-01-25,2024-03-03,2024-11-17,1058023,1,16632,69.58,0.4545,Rock,South,Fri/Sat
+2025-04-25,Machine Head,Santander Arena,Reading,Pennsylvania,2025-01-25,2024-02-24,2024-11-02,87313,0,7976,38.0,1.0,Rock,Northeast,Fri/Sat
+2025-04-25,Zac Brown Band,Hard Rock Live,Atlantic City,New Jersey,2025-01-25,2024-04-06,2024-12-31,970926,0,5201,70.52,1.0,Country/Folk,Northeast,Fri/Sat
+2025-04-26,Alan Jackson,Amalie Arena,Tampa,Florida,2025-01-26,2025-01-18,2024-12-06,3339728,1,17186,190.26,0.5,Country/Folk,South,Fri/Sat
+2025-04-26,Disturbed,Dickies Arena,Fort Worth,Texas,2025-01-26,2024-03-03,2024-12-21,1119104,1,14736,69.58,0.4545,Rock,South,Fri/Sat
+2025-04-26,Ivan Cornejo,United Center,Chicago,Illinois,2025-01-26,2024-10-13,2024-12-05,1339452,1,18661,95.27,0.5,Latin,Midwest,Fri/Sat
+2025-04-26,Machine Head,House of Blues,Boston,Massachusetts,2025-01-26,2024-02-24,2024-12-07,99894,0,2425,38.0,1.0,Rock,Northeast,Fri/Sat
+2025-04-26,Zac Brown Band,Hard Rock Live,Atlantic City,New Jersey,2025-01-26,2024-04-06,2024-12-31,1055832,1,5201,70.52,1.0,Country/Folk,Northeast,Fri/Sat
+2025-04-27,Ivan Cornejo,United Center,Chicago,Illinois,2025-01-27,2024-10-13,2024-12-05,1238082,1,18661,95.27,0.5,Latin,Midwest,Sun-Thu
+2025-04-27,MercyMe,Simmons Bank Arena,North Little Rock,Arkansas,2025-01-27,2024-04-28,2024-12-10,167211,0,15443,45.13,0.1818,Other,South,Sun-Thu
+2025-04-27,Zac Brown Band,Mohegan Sun Arena,Uncasville,Connecticut,2025-01-27,2024-04-06,2024-12-18,1089852,1,8650,70.52,1.0,Country/Folk,Northeast,Sun-Thu
+2025-04-28,Disturbed,Paycom Center,Oklahoma City,Oklahoma,2025-01-28,2024-03-03,2025-01-18,532999,1,13998,69.58,0.4545,Rock,South,Sun-Thu
+2025-05-01,MercyMe,Dickies Arena,Fort Worth,Texas,2025-01-31,2024-04-28,2024-12-21,437914,0,14736,45.13,0.1818,Other,South,Sun-Thu
+2025-05-01,Pitbull,Hard Rock Live,Hollywood,California,2025-01-31,2024-12-31,2024-12-22,1194898,1,6745,175.61,0.6667,Unknown,West,Sun-Thu
+2025-05-02,Cody Johnson,PNC Music Pavilion,Charlotte,North Carolina,2025-02-01,2025-02-01,2024-10-07,982276,0,18886,70.8,0.7143,Country/Folk,South,Fri/Sat
+2025-05-02,Kygo,Hard Rock Live,Hollywood,California,2025-02-01,2024-10-04,2024-12-22,565625,0,6745,86.83,0.6667,Other,West,Fri/Sat
+2025-05-02,Maxwell,Peoria Civic Center,Peoria,Illinois,2025-02-01,2024-10-06,2024-03-14,141519,0,8112,94.21,0.75,Hip-hop/R&B,Midwest,Fri/Sat
+2025-05-03,Cody Johnson,Credit One Stadium,Charleston,South Carolina,2025-02-02,2025-02-01,2024-10-09,729735,0,11407,70.8,0.7143,Country/Folk,South,Fri/Sat
+2025-05-03,Ivan Cornejo,Radio City Music Hall,New York,New York,2025-02-02,2024-10-13,2024-09-24,760959,1,5956,95.27,0.5,Latin,Northeast,Fri/Sat
+2025-05-03,Kane Brown,Mohegan Sun Arena,Uncasville,Connecticut,2025-02-02,2024-04-12,2025-01-31,749470,1,8650,105.45,1.0,Country/Folk,Northeast,Fri/Sat
+2025-05-03,Lil Wayne,Legacy Arena,Birmingham,Alabama,2025-02-02,2024-10-16,2024-12-11,597316,0,13220,103.81,0.6,Hip-hop/R&B,South,Fri/Sat
+2025-05-03,Post Malone,Allegiant Stadium,Las Vegas,Nevada,2025-02-02,2024-10-27,2024-12-07,9310455,1,47554,134.14,1.0,Unknown,West,Fri/Sat
+2025-05-04,Ivan Cornejo,Radio City Music Hall,New York,New York,2025-02-03,2024-10-13,2024-09-24,763784,1,5956,95.27,0.5,Latin,Northeast,Sun-Thu
+2025-05-05,Disturbed,Climate Pledge Arena,Seattle,Washington,2025-02-04,2024-03-03,2024-12-01,1021342,1,16328,69.58,0.4545,Rock,West,Sun-Thu
+2025-05-06,BoA,9:30 Club,Washington,Washington,2025-02-05,2024-09-29,2024-09-21,30000,1,1200,22.0,1.0,Pop,West,Sun-Thu
+2025-05-07,Disturbed,Moda Center,Portland,Oregon,2025-02-06,2024-03-03,2025-01-13,820398,1,17455,69.58,0.4545,Rock,West,Sun-Thu
+2025-05-07,Post Malone,Alamodome,San Antonio,Texas,2025-02-06,2024-10-27,2024-10-25,5741964,1,46244,134.14,1.0,Unknown,South,Sun-Thu
+2025-05-07,TobyMac,Red Rocks Amphitheatre,Morrison,Colorado,2025-02-06,2025-02-06,2024-10-17,298788,0,18568,37.27,0.3,Other,West,Sun-Thu
+2025-05-08,Ivan Cornejo,Kia Center,Orlando,Florida,2025-02-07,2024-10-13,2025-02-06,697172,1,17357,95.27,0.5,Latin,South,Sun-Thu
+2025-05-09,Disturbed,Golden 1 Center,Sacramento,California,2025-02-08,2024-03-03,2025-01-15,822450,1,16462,69.58,0.4545,Rock,West,Fri/Sat
+2025-05-09,Ivan Cornejo,State Farm Arena,Atlanta,Georgia,2025-02-08,2024-10-13,2025-02-08,1194511,1,17537,95.27,0.5,Latin,South,Fri/Sat
+2025-05-09,Kelly Clarkson,Hard Rock Live,Atlantic City,New Jersey,2025-02-08,2024-05-11,2024-12-31,1116274,0,5201,349.5,0.0,Other,Northeast,Fri/Sat
+2025-05-09,Lil Wayne,Adventist Health Arena,Stockton,California,2025-02-08,2024-10-16,2024-03-24,377222,0,6405,103.81,0.6,Hip-hop/R&B,West,Fri/Sat
+2025-05-09,Post Malone,AT&T Stadium,Arlington,Virginia,2025-02-08,2024-10-27,2024-08-17,9524853,1,54710,134.14,1.0,Unknown,South,Fri/Sat
+2025-05-09,Teddy Swims,Hard Rock Live,Hollywood,California,2025-02-08,2024-09-17,2025-02-07,587674,1,6745,56.84,1.0,Unknown,West,Fri/Sat
+2025-05-10,Black Coffee,Echostage,Washington,Washington,2025-02-09,2024-12-07,2025-02-01,171140,0,3000,117.85,1.0,Hip-hop/R&B,West,Fri/Sat
+2025-05-10,Kelly Clarkson,Hard Rock Live,Atlantic City,New Jersey,2025-02-09,2024-05-11,2024-12-31,1174399,0,5201,349.5,0.0,Other,Northeast,Fri/Sat
+2025-05-10,Teddy Swims,Daily's Place,Jacksonville,Florida,2025-02-09,2024-09-17,2024-10-04,522887,1,4176,56.84,1.0,Unknown,South,Fri/Sat
+2025-05-11,Post Malone,Mercedes-Benz Stadium,Atlanta,Georgia,2025-02-10,2024-10-27,2024-06-07,5501373,1,51379,134.14,1.0,Unknown,South,Sun-Thu
+2025-05-12,Wilco,BJCC Concert Hall,Birmingham,Alabama,2025-02-11,2024-06-15,2024-12-26,153673,1,2151,79.87,0.5,Country/Folk,South,Sun-Thu
+2025-05-13,Post Malone,Busch Stadium,St. Louis,Missouri,2025-02-12,2024-10-27,2024-09-29,6371038,1,35649,134.14,1.0,Unknown,Midwest,Sun-Thu
+2025-05-13,Skrillex,Red Rocks Amphitheatre,Morrison,Colorado,2025-02-12,2024-06-01,2024-10-17,953879,1,18568,79.5,1.0,Other,West,Sun-Thu
+2025-05-15,Kane Brown,MVP Arena,Albany,New York,2025-02-14,2024-04-12,2024-10-19,693236,0,11671,105.45,1.0,Country/Folk,Northeast,Sun-Thu
+2025-05-16,Jack White,Fox Theater,Oakland,California,2025-02-15,2025-02-11,2024-11-29,235245,1,2978,92.87,1.0,Rock,West,Fri/Sat
+2025-05-16,Kane Brown,UBS Arena,New York,New York,2025-02-15,2024-04-12,2025-02-14,1032035,1,16597,105.45,1.0,Country/Folk,Northeast,Fri/Sat
+2025-05-17,Disturbed,MGM Grand Garden,Las Vegas,Nevada,2025-02-16,2024-03-03,2024-12-21,801779,0,12465,69.58,0.4545,Rock,West,Fri/Sat
+2025-05-17,Ivan Cornejo,Moody Center,Austin,Texas,2025-02-16,2024-10-13,2025-02-03,1031974,1,13784,95.27,0.5,Latin,South,Fri/Sat
+2025-05-18,Post Malone,Ford Field,Detroit,Michigan,2025-02-17,2024-10-27,2024-08-10,8775771,1,49812,134.14,1.0,Unknown,Midwest,Sun-Thu
+2025-05-20,Post Malone,U.S. Bank Stadium,Minneapolis,Minnesota,2025-02-19,2024-10-27,2024-08-24,7665363,1,50420,134.14,1.0,Unknown,Midwest,Sun-Thu
+2025-05-23,Alice Cooper,Mohegan Sun Arena,Uncasville,Connecticut,2025-02-22,2025-02-06,2025-02-22,320405,0,8675,56.17,0.0,Rock,Northeast,Fri/Sat
+2025-05-23,Barry Manilow,PPG Paints Arena,Pittsburgh,Pennsylvania,2025-02-22,2025-02-22,2024-12-14,1068269,0,17927,122.96,1.0,Rock,Northeast,Fri/Sat
+2025-05-23,HARDY,T-Mobile Arena,Las Vegas,Nevada,2025-02-22,2024-09-13,2024-11-26,561021,0,18092,94.35,0.0,Country/Folk,West,Fri/Sat
+2025-05-23,Leon Bridges,Red Rocks Amphitheatre,Morrison,Colorado,2025-02-22,2024-11-15,2024-10-17,889286,1,18568,107.21,0.8333,Hip-hop/R&B,West,Fri/Sat
+2025-05-24,Alejandro Fernández,Bellco Theatre,Denver,Colorado,2025-02-23,2024-11-02,2024-11-07,505075,1,4400,116.79,0.0,Latin,West,Fri/Sat
+2025-05-24,Barry Manilow,Wells Fargo Center,Philadelphia,Pennsylvania,2025-02-23,2025-02-22,2025-02-10,1174142,0,18318,122.96,1.0,Rock,Northeast,Fri/Sat
+2025-05-24,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-02-23,2024-08-25,2025-01-11,3875032,1,17439,121.41,0.875,Country/Folk,West,Fri/Sat
+2025-05-25,Avril Lavigne,Maine Savings Amphitheater,Bangor,Maine,2025-02-24,2024-09-12,2024-09-16,757857,1,14122,52.36,0.619,Unknown,Northeast,Sun-Thu
+2025-05-25,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-02-24,2024-08-25,2025-01-11,3344053,1,17439,121.41,0.875,Country/Folk,West,Sun-Thu
+2025-05-27,Avril Lavigne,Broadview Stage,Saratoga Springs,New York,2025-02-26,2024-09-12,2024-09-23,690871,1,25030,52.36,0.619,Unknown,Northeast,Sun-Thu
+2025-05-27,Barry Manilow,Amica Mutual Pavilion,Providence,Rhode Island,2025-02-26,2025-02-22,2024-03-22,787885,0,8400,122.96,1.0,Rock,Northeast,Sun-Thu
+2025-05-28,Barry Manilow,TD Garden,Boston,Massachusetts,2025-02-27,2025-02-22,2024-12-05,1106547,0,16220,122.96,1.0,Rock,Northeast,Sun-Thu
+2025-05-28,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-02-27,2024-08-25,2025-02-27,3130398,1,17439,121.41,0.875,Country/Folk,West,Sun-Thu
+2025-05-28,Post Malone,Hersheypark,Hershey,Pennsylvania,2025-02-27,2024-10-27,2024-10-01,4852504,1,30226,134.14,1.0,Unknown,Northeast,Sun-Thu
+2025-05-28,Sting,Hard Rock Live,Wheatland,California,2025-02-27,2024-11-02,2025-02-19,420909,1,2810,156.14,1.0,Rock,West,Sun-Thu
+2025-05-29,Post Malone,PNC Park,Pittsburgh,Pennsylvania,2025-02-28,2024-10-27,2024-09-01,6231078,1,38580,134.14,1.0,Unknown,Northeast,Sun-Thu
+2025-05-29,Tyler Childers,VyStar Veterans Memorial Arena,Jacksonville,Florida,2025-02-28,2024-07-05,2024-11-12,1360753,1,9865,89.64,0.8947,Country/Folk,South,Sun-Thu
+2025-05-30,Avril Lavigne,Madison Square Garden,New York,New York,2025-03-01,2024-09-12,2024-12-16,1429453,1,18604,52.36,0.619,Unknown,Northeast,Fri/Sat
+2025-05-30,Ivan Cornejo,Ball Arena,Denver,Colorado,2025-03-01,2024-10-13,2025-02-27,1251843,1,15518,95.27,0.5,Latin,West,Fri/Sat
+2025-05-30,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-01,2024-08-25,2025-03-01,3349522,1,17439,121.41,0.875,Country/Folk,West,Fri/Sat
+2025-05-30,Sam Hunt,Hard Rock Event Center,Tampa,Florida,2025-03-01,2024-02-24,2025-02-26,331575,1,1934,51.3,1.0,Country/Folk,South,Fri/Sat
+2025-05-31,Dave Matthews Band,Merriweather Post Pavilion,Columbia,South Carolina,2025-03-02,2024-07-20,2024-10-09,1585922,1,15000,85.31,0.1579,Rock,South,Fri/Sat
+2025-05-31,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-02,2024-08-25,2025-03-02,3709638,1,17439,121.41,0.875,Country/Folk,West,Fri/Sat
+2025-05-31,Post Malone,Gillette Stadium,Foxborough,Massachusetts,2025-03-02,2024-10-27,2024-08-21,10819615,1,58925,134.14,1.0,Unknown,Northeast,Fri/Sat
+2025-05-31,Sam Hunt,Hard Rock Live,Hollywood,California,2025-03-02,2024-02-24,2025-02-11,445611,1,6745,51.3,1.0,Country/Folk,West,Fri/Sat
+2025-06-01,Tyler Childers,The Wharf Amphitheater,Orange Beach,Alabama,2025-03-03,2024-07-05,2024-10-17,1156429,1,9143,89.64,0.8947,Country/Folk,South,Sun-Thu
+2025-06-03,Metallica,Mercedes-Benz Stadium,Atlanta,Georgia,2025-03-05,2024-09-01,2024-06-07,7456465,1,51379,121.38,0.0,Rock,South,Sun-Thu
+2025-06-03,Tyler Childers,Cynthia Woods Mitchell Pavilion,Woodlands,Texas,2025-03-05,2024-07-05,2024-10-24,1498103,1,16308,89.64,0.8947,Country/Folk,South,Sun-Thu
+2025-06-04,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-06,2024-08-25,2025-03-02,3204557,1,17439,121.41,0.875,Country/Folk,West,Sun-Thu
+2025-06-04,Post Malone,Citi Field,New York,New York,2025-03-06,2024-10-27,2024-08-03,5871210,1,34279,134.14,1.0,Unknown,Northeast,Sun-Thu
+2025-06-05,Old Dominion,Credit One Stadium,Charleston,South Carolina,2025-03-07,2025-02-06,2024-10-09,697622,1,11407,108.16,1.0,Country/Folk,South,Sun-Thu
+2025-06-05,Tyler Childers,Isleta Amphitheater,Albuquerque,New Mexico,2025-03-07,2024-07-05,2024-10-09,960730,1,15343,89.64,0.8947,Country/Folk,West,Sun-Thu
+2025-06-06,Ivan Cornejo,WAMU Theater,Seattle,Washington,2025-03-08,2024-10-13,2024-09-11,630679,1,3883,95.27,0.5,Latin,West,Fri/Sat
+2025-06-06,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-08,2024-08-25,2025-03-02,3451681,1,17439,121.41,0.875,Country/Folk,West,Fri/Sat
+2025-06-06,Old Dominion,Daily's Place,Jacksonville,Florida,2025-03-08,2025-02-06,2024-10-04,519866,1,4176,108.16,1.0,Country/Folk,South,Fri/Sat
+2025-06-07,Avril Lavigne,Hersheypark,Hershey,Pennsylvania,2025-03-09,2024-09-12,2024-10-01,1121970,1,30226,52.36,0.619,Unknown,Northeast,Fri/Sat
+2025-06-07,Banda MS,Bellco Theatre,Denver,Colorado,2025-03-09,2025-03-08,2024-11-07,333617,0,4400,106.5,0.0,Latin,West,Fri/Sat
+2025-06-07,Ivan Cornejo,Moda Center,Portland,Oregon,2025-03-09,2024-10-13,2025-02-26,1001991,1,17455,95.27,0.5,Latin,West,Fri/Sat
+2025-06-07,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-09,2024-08-25,2025-03-02,3750293,1,17439,121.41,0.875,Country/Folk,West,Fri/Sat
+2025-06-07,Lil Baby,State Farm Arena,Atlanta,Georgia,2025-03-09,2024-12-07,2025-02-08,1293523,1,17537,133.33,1.0,Unknown,South,Fri/Sat
+2025-06-07,Old Dominion,The BayCare Sound,Clearwater,Florida,2025-03-09,2025-02-06,2024-03-23,721651,1,4437,108.16,1.0,Country/Folk,South,Fri/Sat
+2025-06-07,Tyler Childers,MGM Grand Garden,Las Vegas,Nevada,2025-03-09,2024-07-05,2025-03-08,1184122,0,12655,89.64,0.8947,Country/Folk,West,Fri/Sat
+2025-06-08,Avril Lavigne,Riverbend Music Center,Cincinnati,Ohio,2025-03-10,2024-09-12,2024-08-25,780597,1,20399,52.36,0.619,Unknown,Midwest,Sun-Thu
+2025-06-08,Ivan Cornejo,Toyota Center,Houston,Texas,2025-03-10,2024-10-13,2025-03-07,628644,1,14015,95.27,0.5,Latin,South,Sun-Thu
+2025-06-08,Tyler Childers,Talking Stick Resort Amphitheatre,Phoenix,Arizona,2025-03-10,2024-07-05,2024-10-06,1330922,0,19084,89.64,0.8947,Country/Folk,West,Sun-Thu
+2025-06-10,Avril Lavigne,Ruoff Music Center,Noblesville,Indiana,2025-03-12,2024-09-12,2024-09-20,1077725,1,26164,52.36,0.619,Unknown,Midwest,Sun-Thu
+2025-06-10,Post Malone,Camping World Stadium,Orlando,Florida,2025-03-12,2024-10-27,2024-11-18,6137940,1,50093,134.14,1.0,Unknown,South,Sun-Thu
+2025-06-10,Tyler Childers,Hollywood Bowl,Los Angeles,California,2025-03-12,2024-07-05,2024-11-08,1835682,1,16896,89.64,0.8947,Country/Folk,West,Sun-Thu
+2025-06-11,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-13,2024-08-25,2025-03-02,3726643,1,17439,121.41,0.875,Country/Folk,West,Sun-Thu
+2025-06-12,Avril Lavigne,Hollywood Casino Amphitheatre,Maryland Heights,Missouri,2025-03-14,2024-09-12,2024-08-09,1000921,1,20129,52.36,0.619,Unknown,Midwest,Sun-Thu
+2025-06-12,Ivan Cornejo,Michelob Ultra Arena,Las Vegas,Nevada,2025-03-14,2024-10-13,2024-10-05,879744,1,9634,95.27,0.5,Latin,West,Sun-Thu
+2025-06-12,Justice,Merriweather Post Pavilion,Columbia,South Carolina,2025-03-14,2025-03-06,2024-10-09,206255,0,15000,58.89,0.5,Other,South,Sun-Thu
+2025-06-12,Riley Green,Pier Six Pavilion,Baltimore,Maryland,2025-03-14,2024-05-03,2024-10-16,282751,1,3885,46.53,0.5833,Country/Folk,South,Sun-Thu
+2025-06-13,Alejandro Fernández,Santander Arena,Reading,Pennsylvania,2025-03-15,2024-11-02,2024-11-02,358763,0,7976,116.79,0.0,Latin,Northeast,Fri/Sat
+2025-06-13,Andrea Bocelli,Moody Center,Austin,Texas,2025-03-15,2025-02-06,2025-03-14,2085942,1,13784,208.71,0.8889,Other,South,Fri/Sat
+2025-06-13,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-15,2024-08-25,2025-03-02,3606567,1,17439,121.41,0.875,Country/Folk,West,Fri/Sat
+2025-06-13,Post Malone,Thunder Ridge Nature Arena,Ridgedale,Missouri,2025-03-15,2024-10-27,2024-09-08,2651625,1,13920,134.14,1.0,Unknown,Midwest,Fri/Sat
+2025-06-14,Alejandro Fernández,Barclays Center,New York,New York,2025-03-16,2024-11-02,2025-03-09,907284,1,15993,116.79,0.0,Latin,Northeast,Fri/Sat
+2025-06-14,Ivan Cornejo,Pechanga Arena,San Diego,California,2025-03-16,2024-10-13,2024-11-10,719042,0,11260,95.27,0.5,Latin,West,Fri/Sat
+2025-06-14,Metallica,NRG Stadium,Houston,Texas,2025-03-16,2024-09-01,2024-07-27,11823599,1,47903,121.38,0.0,Rock,South,Fri/Sat
+2025-06-14,Riley Green,Coastal Credit Union Music Park,Raleigh,North Carolina,2025-03-16,2024-05-03,2024-10-05,950581,1,20515,46.53,0.5833,Country/Folk,South,Fri/Sat
+2025-06-14,Suzanne Vega,The Town Hall,New York,New York,2025-03-16,2024-09-25,2024-12-16,61452,0,1429,55.0,1.0,Other,Northeast,Fri/Sat
+2025-06-15,Alejandro Fernández,EagleBank Arena,Fairfax,Virginia,2025-03-17,2024-11-02,2025-03-15,411565,0,7503,116.79,0.0,Latin,South,Sun-Thu
+2025-06-15,Post Malone,Empower Field,Denver,Colorado,2025-03-17,2024-10-27,2024-07-27,8527843,1,60529,134.14,1.0,Unknown,West,Sun-Thu
+2025-06-17,Avril Lavigne,Coastal Credit Union Music Park,Raleigh,North Carolina,2025-03-19,2024-09-12,2024-10-05,731979,1,20515,52.36,0.619,Unknown,South,Sun-Thu
+2025-06-17,Lil Baby,CFG Bank Arena,Baltimore,Maryland,2025-03-19,2024-12-07,2025-03-16,620228,0,12341,133.33,1.0,Unknown,South,Sun-Thu
+2025-06-18,Avril Lavigne,Credit One Stadium,Charleston,South Carolina,2025-03-20,2024-09-12,2024-10-09,729465,0,11407,52.36,0.619,Unknown,South,Sun-Thu
+2025-06-18,Glass Animals,Hard Rock Live,Hollywood,California,2025-03-20,2024-09-22,2025-03-13,379795,0,6745,61.21,0.8636,Unknown,West,Sun-Thu
+2025-06-18,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-20,2024-08-25,2025-03-02,3208891,1,17439,121.41,0.875,Country/Folk,West,Sun-Thu
+2025-06-18,Lil Baby,Barclays Center,New York,New York,2025-03-20,2024-12-07,2025-03-09,902810,1,15993,133.33,1.0,Unknown,Northeast,Sun-Thu
+2025-06-19,Post Malone,SoFi Stadium,Inglewood,California,2025-03-21,2024-10-27,2024-09-14,4825988,1,66848,134.14,1.0,Unknown,West,Sun-Thu
+2025-06-20,Avril Lavigne,MidFlorida Credit Union Amphitheatre,Tampa,Florida,2025-03-22,2024-09-12,2024-09-20,1082749,1,18246,52.36,0.619,Unknown,South,Fri/Sat
+2025-06-20,Cody Johnson,Frost Bank Center,San Antonio,Texas,2025-03-22,2025-02-21,2025-03-22,1015520,1,16632,71.29,0.7368,Country/Folk,South,Fri/Sat
+2025-06-20,Fuerza Regida,Madison Square Garden,New York,New York,2025-03-22,2024-12-20,2025-03-21,2037651,1,18604,130.3,0.6923,Latin,Northeast,Fri/Sat
+2025-06-20,Ivan Cornejo,SAP Center,San Jose,California,2025-03-22,2024-10-13,2024-09-20,1589031,0,17006,95.27,0.5,Latin,West,Fri/Sat
+2025-06-20,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-22,2024-08-25,2025-03-02,3341167,1,17439,121.41,0.875,Country/Folk,West,Fri/Sat
+2025-06-20,Riley Green,FirstBank Amphitheater,Franklin,Tennessee,2025-03-22,2024-05-03,2024-10-01,371971,1,7777,46.53,0.5833,Country/Folk,South,Fri/Sat
+2025-06-20,TobyMac,Walmart AMP,Rogers,Arkansas,2025-03-22,2025-03-22,2024-10-13,319486,0,10945,40.35,0.3947,Other,South,Fri/Sat
+2025-06-21,Cody Johnson,Frost Bank Center,San Antonio,Texas,2025-03-23,2025-02-21,2025-03-23,1038135,1,16632,71.29,0.7368,Country/Folk,South,Fri/Sat
+2025-06-21,Kenny Chesney,Sphere,Las Vegas,Nevada,2025-03-23,2024-08-25,2025-03-02,3691386,1,17439,121.41,0.875,Country/Folk,West,Fri/Sat
+2025-06-21,Post Malone,State Farm Stadium,Glendale,California,2025-03-23,2024-10-27,2024-05-07,6194580,1,44783,134.14,1.0,Unknown,West,Fri/Sat
+2025-06-21,Riley Green,Marshall Health Network Arena,Huntington,West Virginia,2025-03-23,2024-05-03,2024-05-04,434604,1,6091,46.53,0.5833,Country/Folk,South,Fri/Sat
+2025-06-21,TobyMac,Brandon Amphitheater,Brandon,Florida,2025-03-23,2025-03-23,2024-04-06,257691,0,7242,40.51,0.4103,Other,South,Fri/Sat
+2025-06-22,Alejandro Fernández,Hertz Arena,Estero,Florida,2025-03-24,2024-11-02,2025-02-01,329205,1,5912,116.79,0.0,Latin,South,Sun-Thu
+2025-06-22,Ivan Cornejo,Golden 1 Center,Sacramento,California,2025-03-24,2024-10-13,2025-03-18,1590833,1,16462,95.27,0.5,Latin,West,Sun-Thu
+2025-06-24,BABYMETAL,The Theater,New York,New York,2025-03-26,2024-11-15,2024-10-12,334694,1,5251,61.33,0.5,Rock,Northeast,Sun-Thu
+2025-06-25,BABYMETAL,MGM Music Hall,Boston,Massachusetts,2025-03-27,2024-11-15,2025-03-20,265282,0,9989,61.33,0.5,Rock,Northeast,Sun-Thu
+2025-06-25,Heart,Hertz Arena,Estero,Florida,2025-03-27,2025-03-11,2025-02-01,311756,0,5912,102.44,0.0,Rock,South,Sun-Thu
+2025-06-26,Avril Lavigne,The Pavilion,Burgettstown,Pennsylvania,2025-03-28,2024-09-12,2024-08-14,800406,1,23394,52.36,0.619,Unknown,Northeast,Sun-Thu
+2025-06-26,Post Malone,T-Mobile Park,Seattle,Washington,2025-03-28,2024-10-27,2024-09-23,7310461,1,43342,134.14,1.0,Unknown,West,Sun-Thu
+2025-06-27,Avril Lavigne,Bethel Woods Center,Bethel,Alaska,2025-03-29,2024-09-12,2024-09-13,532099,1,14819,52.36,0.619,Unknown,West,Fri/Sat
+2025-06-27,BABYMETAL,Mohegan Sun Arena,Uncasville,Connecticut,2025-03-29,2024-11-15,2025-03-28,296269,0,8675,61.33,0.5,Rock,Northeast,Fri/Sat
+2025-06-27,Cody Jinks,Mountain America Center,Idaho Falls,Idaho,2025-03-29,2024-12-11,2024-12-15,253160,0,4287,112.59,0.5,Country/Folk,West,Fri/Sat
+2025-06-27,"Earth, Wind & Fire",Greek Theatre,Berkeley,California,2025-03-29,2024-12-21,2024-10-18,667826,1,8546,66.21,0.2083,Other,West,Fri/Sat
+2025-06-27,"Tyler, The Creator",Heritage Bank Center,Cincinnati,Ohio,2025-03-29,2025-03-29,2024-11-04,1757113,1,13230,160.57,1.0,Unknown,Midwest,Fri/Sat
+2025-06-28,Cody Johnson,Utah First Credit Union Amphitheatre,West Valley City,Utah,2025-03-30,2025-02-21,2024-09-05,1051855,0,19722,71.29,0.7368,Country/Folk,West,Fri/Sat
+2025-06-28,Heart,Hard Rock Live,Hollywood,California,2025-03-30,2025-03-11,2025-03-13,728176,0,6745,102.44,0.0,Rock,West,Fri/Sat
+2025-06-28,Incubus,Mohegan Sun Arena,Uncasville,Connecticut,2025-03-30,2024-09-12,2025-03-28,533880,0,8675,106.34,0.5,Rock,Northeast,Fri/Sat
+2025-06-28,JT,The Rooftop,New York,New York,2025-03-30,2024-10-19,2024-10-18,124250,0,3500,52.15,0.5,Unknown,Northeast,Fri/Sat
+2025-06-28,Post Malone,Providence Park,Portland,Oregon,2025-03-30,2024-10-27,2024-09-25,5333378,1,26824,134.14,1.0,Unknown,West,Fri/Sat
+2025-07-01,Lil Baby,Intuit Dome,Inglewood,California,2025-04-02,2024-12-07,2025-01-30,669076,1,16293,133.33,1.0,Unknown,West,Sun-Thu
+2025-07-01,Post Malone,Oracle Park,San Francisco,California,2025-04-02,2024-10-27,2024-09-20,6087460,1,36074,134.14,1.0,Unknown,West,Sun-Thu
+2025-07-03,Benson Boone,American Family Insurance Amphitheater,Milwaukee,Wisconsin,2025-04-04,2024-10-16,2024-09-09,1759908,0,21643,54.68,0.5714,Unknown,Midwest,Sun-Thu
+2025-07-03,Incubus,Chaifetz Arena,St. Louis,Missouri,2025-04-04,2024-09-12,2024-10-17,388943,0,11727,106.34,0.5,Rock,Midwest,Sun-Thu
+2025-07-03,"Tyler, The Creator",Little Caesars Arena,Detroit,Michigan,2025-04-04,2025-04-01,2025-03-10,2101953,1,17654,160.55,1.0,Unknown,Midwest,Sun-Thu
+2025-07-08,Russ,Red Rocks Amphitheatre,Morrison,Colorado,2025-04-09,2024-06-13,2024-10-17,957955,1,18568,92.72,0.3333,Unknown,West,Sun-Thu
+2025-07-10,Cody Jinks,Hard Rock Live,Wheatland,California,2025-04-11,2024-12-11,2025-04-11,230301,0,2841,112.59,0.5,Country/Folk,West,Sun-Thu
+2025-07-10,Diana Krall,Ryman Auditorium,Nashville,Tennessee,2025-04-11,2024-03-07,2025-03-26,214329,0,2272,116.45,0.1667,Other,South,Sun-Thu
+2025-07-10,Incubus,Red Rocks Amphitheatre,Morrison,Colorado,2025-04-11,2024-09-12,2024-10-17,1070193,1,18568,106.34,0.5,Rock,West,Sun-Thu
+2025-07-11,"Tyler, The Creator",CFG Bank Arena,Baltimore,Maryland,2025-04-12,2025-04-01,2025-03-20,1596430,1,12341,160.55,1.0,Unknown,South,Fri/Sat
+2025-07-12,Barry Manilow,Climate Pledge Arena,Seattle,Washington,2025-04-13,2025-04-13,2025-04-05,635989,0,16328,130.02,0.4,Rock,West,Fri/Sat
+2025-07-12,Cody Jinks,Greek Theatre,Berkeley,California,2025-04-13,2024-12-11,2024-10-18,239948,0,8546,112.59,0.5,Country/Folk,West,Fri/Sat
+2025-07-12,"Tyler, The Creator",Lenovo Center,Raleigh,North Carolina,2025-04-13,2025-04-01,2025-01-31,2017297,1,13366,160.55,1.0,Unknown,South,Fri/Sat
+2025-07-16,Barry Manilow,Moda Center,Portland,Oregon,2025-04-17,2025-04-13,2025-04-09,528815,0,17455,130.02,0.4,Rock,West,Sun-Thu
+2025-07-19,Rod Stewart,Merriweather Post Pavilion,Columbia,South Carolina,2025-04-20,2025-03-07,2024-10-09,1196892,0,15000,157.54,1.0,Rock,South,Fri/Sat
+2025-07-20,Barry Manilow,SAP Center,San Jose,California,2025-04-21,2025-04-13,2024-09-20,500238,0,17006,130.02,0.4,Rock,West,Sun-Thu
+2025-07-24,Riley Green,The Rooftop,New York,New York,2025-04-25,2024-05-03,2024-10-18,252931,1,3500,46.53,0.5833,Country/Folk,Northeast,Sun-Thu
+2025-07-24,Tyler Childers,CHI Health Center,Omaha,Nebraska,2025-04-25,2025-04-24,2025-04-10,1206803,1,15088,92.46,0.9231,Country/Folk,Midwest,Sun-Thu
+2025-07-25,Chicago,NJPAC,Newark,New Jersey,2025-04-26,2024-02-27,2024-06-05,281972,0,2849,84.52,0.0,Rock,Northeast,Fri/Sat
+2025-07-25,Riley Green,MGM Music Hall,Boston,Massachusetts,2025-04-26,2024-05-03,2025-04-11,345583,1,9989,46.53,0.5833,Country/Folk,Northeast,Fri/Sat
+2025-07-25,Rod Stewart,Mohegan Sun Arena,Uncasville,Connecticut,2025-04-26,2025-03-07,2025-04-03,1178835,0,8675,157.54,1.0,Rock,Northeast,Fri/Sat
+2025-07-25,Sam Hunt,Hard Rock Live,Atlantic City,New Jersey,2025-04-26,2024-02-24,2025-04-26,397048,0,5500,51.3,1.0,Country/Folk,Northeast,Fri/Sat
+2025-07-26,Chicago,Hard Rock Live,Atlantic City,New Jersey,2025-04-27,2024-02-27,2025-04-26,494405,0,5500,84.52,0.0,Rock,Northeast,Fri/Sat
+2025-07-26,Cody Jinks,Red Rocks Amphitheatre,Morrison,Colorado,2025-04-27,2024-12-11,2025-04-22,815560,1,18568,112.59,0.5,Country/Folk,West,Fri/Sat
+2025-07-26,Riley Green,BankNH Pavilion,Gilford,New Hampshire,2025-04-27,2024-05-03,2024-08-20,417998,1,7975,46.53,0.5833,Country/Folk,Northeast,Fri/Sat
+2025-07-26,Tyler Childers,Alpine Valley Music Theatre,East Troy,Wisconsin,2025-04-27,2025-04-24,2024-07-13,1647701,1,27636,92.46,0.9231,Country/Folk,Midwest,Fri/Sat
+2025-07-27,Chicago,Hard Rock Live,Atlantic City,New Jersey,2025-04-28,2024-02-27,2025-04-26,408855,0,5500,84.52,0.0,Rock,Northeast,Sun-Thu
+2025-07-31,Davido,Barclays Center,New York,New York,2025-05-02,2024-04-17,2025-04-17,552822,1,15993,79.5,0.0,Hip-hop/R&B,Northeast,Sun-Thu
+2025-08-01,Davido,Agganis Arena,Boston,Massachusetts,2025-05-03,2024-04-17,2025-04-04,364495,0,6326,79.5,0.0,Hip-hop/R&B,Northeast,Fri/Sat
+2025-08-01,The Fray,The Anthem,Washington,Washington,2025-05-03,2025-04-19,2025-04-27,296500,1,6000,49.45,0.5,Unknown,West,Fri/Sat
+2025-08-02,Russ,MGM Grand Garden,Las Vegas,Nevada,2025-05-04,2024-06-13,2025-04-25,639020,0,12655,92.72,0.3333,Unknown,West,Fri/Sat
+2025-08-03,Chris Isaak,Hard Rock Live,Orlando,Florida,2025-05-05,2024-09-04,2025-02-06,73895,0,2963,105.5,0.0,Unknown,South,Sun-Thu
+2025-08-03,The Killers,OLG Stage,Niagara Falls,New York,2025-05-05,2025-02-19,2024-10-03,909672,1,4970,167.41,1.0,Rock,Northeast,Sun-Thu
+2025-08-05,Chris Brown,Hersheypark,Hershey,Pennsylvania,2025-05-07,2024-08-07,2024-10-01,4641187,1,30226,192.1,1.0,Hip-hop/R&B,Northeast,Sun-Thu
+2025-08-05,Davido,Merriweather Post Pavilion,Columbia,South Carolina,2025-05-07,2024-04-17,2024-10-09,695845,0,15000,79.5,0.0,Hip-hop/R&B,South,Sun-Thu
+2025-08-05,Glass Animals,Steelhouse,Omaha,Nebraska,2025-05-07,2024-09-22,2025-04-20,244314,0,2969,61.21,0.8636,Unknown,Midwest,Sun-Thu
+2025-08-05,Royel Otis,Paramount Theatre,Seattle,Washington,2025-05-07,2025-05-06,2025-03-22,84872,0,2872,35.0,1.0,Rock,West,Sun-Thu
+2025-08-05,The Fray,The Rooftop,New York,New York,2025-05-07,2025-04-19,2025-05-07,193919,1,3500,49.45,0.5,Unknown,Northeast,Sun-Thu
+2025-08-06,Chicago,Beacon Theatre,New York,New York,2025-05-08,2024-02-27,2024-10-09,310739,1,2767,84.52,0.0,Rock,Northeast,Sun-Thu
+2025-08-07,Wiz Khalifa,YouTube Theater,Inglewood,California,2025-05-09,2025-04-20,2025-04-13,551693,0,5711,78.63,0.3333,Hip-hop/R&B,West,Sun-Thu
+2025-08-08,Katy Perry,TD Garden,Boston,Massachusetts,2025-05-10,2025-05-10,2025-04-09,1810277,1,16220,109.3,0.0,Pop,Northeast,Fri/Sat
+2025-08-08,Riley Green,VyStar Veterans Memorial Arena,Jacksonville,Florida,2025-05-10,2024-05-03,2024-11-12,884434,1,9865,46.53,0.5833,Country/Folk,South,Fri/Sat
+2025-08-09,ENHYPEN,United Center,Chicago,Illinois,2025-05-11,2024-05-03,2025-04-27,2308207,1,18661,188.39,1.0,Pop,Midwest,Fri/Sat
+2025-08-10,Chris Brown,Nationals Park,Washington,Washington,2025-05-12,2024-08-07,2024-09-07,7312825,1,39765,192.1,1.0,Hip-hop/R&B,West,Sun-Thu
+2025-08-10,Heart,Chase Center,San Francisco,California,2025-05-12,2025-04-16,2025-04-22,415423,0,16377,105.04,0.3333,Rock,West,Sun-Thu
+2025-08-10,Jonas Brothers,MetLife Stadium,East Rutherford,New Jersey,2025-05-12,2024-07-31,2025-05-09,6813616,1,61728,292.28,0.0,Unknown,Northeast,Sun-Thu
+2025-08-10,Wilco,The Salt Shed,Chicago,Illinois,2025-05-12,2025-05-12,2025-05-03,450750,0,5286,75.98,0.5,Country/Folk,Midwest,Sun-Thu
+2025-08-11,Katy Perry,Madison Square Garden,New York,New York,2025-05-13,2025-05-13,2025-05-03,2360864,1,18604,113.43,0.0,Pop,Northeast,Sun-Thu
+2025-08-12,Hozier,Moda Center,Portland,Oregon,2025-05-14,2024-09-26,2025-05-07,1169383,1,17455,60.14,1.0,Unknown,West,Sun-Thu
+2025-08-12,Jonas Brothers,Jiffy Lube Live,Bristow,Oklahoma,2025-05-14,2024-07-31,2024-09-17,1258216,1,23044,292.28,0.0,Unknown,South,Sun-Thu
+2025-08-12,The Fray,Ryman Auditorium,Nashville,Tennessee,2025-05-14,2025-04-19,2025-03-26,111728,1,2272,49.45,0.5,Unknown,South,Sun-Thu
+2025-08-12,The Weeknd,Nissan Stadium,Nashville,Tennessee,2025-05-14,2025-05-09,2024-10-19,5361231,1,57523,149.63,1.0,Unknown,South,Sun-Thu
+2025-08-13,T-Pain,The Pacific Amphitheatre,Costa Mesa,California,2025-05-15,2024-06-12,2024-08-30,759902,1,7599,41.71,1.0,Unknown,West,Sun-Thu
+2025-08-13,Tate McRae,Xcel Energy Center,Saint Paul,Minnesota,2025-05-15,2024-08-07,2025-02-24,1811232,1,14871,61.96,1.0,Unknown,Midwest,Sun-Thu
+2025-08-14,Jonas Brothers,Freedom Mortgage Pavilion,Camden,New Jersey,2025-05-16,2024-07-31,2024-08-29,1504750,1,24241,292.28,0.0,Unknown,Northeast,Sun-Thu
+2025-08-15,Jonas Brothers,Veterans United Home Loans Amphitheater,Virginia Beach,Virginia,2025-05-17,2024-07-31,2025-05-10,767497,1,20035,292.28,0.0,Unknown,South,Fri/Sat
+2025-08-15,Katy Perry,CFG Bank Arena,Baltimore,Maryland,2025-05-17,2025-05-17,2025-03-20,1150845,1,12341,116.31,0.0,Pop,South,Fri/Sat
+2025-08-15,Tate McRae,United Center,Chicago,Illinois,2025-05-17,2024-08-07,2025-04-27,2130435,1,18661,61.96,1.0,Unknown,Midwest,Fri/Sat
+2025-08-15,The Fray,Chicago Theatre,Chicago,Illinois,2025-05-17,2025-04-19,2025-02-16,187846,1,3604,49.45,0.5,Unknown,Midwest,Fri/Sat
+2025-08-16,ENHYPEN,BMO Stadium,Los Angeles,California,2025-05-18,2024-05-03,2024-09-13,4120721,0,22608,188.39,1.0,Pop,West,Fri/Sat
+2025-08-16,Tate McRae,Little Caesars Arena,Detroit,Michigan,2025-05-18,2024-08-07,2025-03-10,1871546,1,17654,61.96,1.0,Unknown,Midwest,Fri/Sat
+2025-08-17,Jonas Brothers,Hersheypark,Hershey,Pennsylvania,2025-05-19,2024-07-31,2024-10-01,2419711,1,30226,292.28,0.0,Unknown,Northeast,Sun-Thu
+2025-08-18,Teddy Swims,The Orion Amphitheater,Huntsville,Alabama,2025-05-20,2025-05-10,2025-04-16,524876,0,6735,82.53,1.0,Unknown,South,Sun-Thu
+2025-08-19,Heart,Red Rocks Amphitheatre,Morrison,Colorado,2025-05-21,2025-04-16,2025-05-13,987657,0,18568,105.04,0.3333,Rock,West,Sun-Thu
+2025-08-19,Katy Perry,Bridgestone Arena,Nashville,Tennessee,2025-05-21,2025-05-20,2025-03-26,879381,0,26390,116.61,0.25,Pop,South,Sun-Thu
+2025-08-20,Katy Perry,State Farm Arena,Atlanta,Georgia,2025-05-22,2025-05-22,2025-05-09,934993,1,17537,113.24,0.4,Pop,South,Sun-Thu
+2025-08-20,The Fray,McMenamins Crystal Ballroom,Portland,Oregon,2025-05-22,2025-04-19,2025-05-04,86999,1,1471,49.45,0.5,Unknown,West,Sun-Thu
+2025-08-21,The Weeknd,Mercedes-Benz Stadium,Atlanta,Georgia,2025-05-23,2025-05-09,2025-05-11,8627253,1,51379,149.63,1.0,Unknown,South,Sun-Thu
+2025-08-22,Riley Green,Mountain America Center,Idaho Falls,Idaho,2025-05-24,2024-05-03,2024-12-15,342971,1,4287,46.53,0.5833,Country/Folk,West,Fri/Sat
+2025-08-22,The Fray,Fox Theater,Oakland,California,2025-05-24,2025-04-19,2025-05-16,158009,1,2978,49.45,0.5,Unknown,West,Fri/Sat
+2025-08-23,Cody Johnson,Thunder Ridge Nature Arena,Ridgedale,Missouri,2025-05-25,2025-05-03,2024-09-08,1165300,0,13920,70.95,0.7073,Country/Folk,Midwest,Fri/Sat
+2025-08-23,Jonas Brothers,Fenway Park,Boston,Massachusetts,2025-05-25,2024-07-31,2024-09-18,3454411,1,35984,292.28,0.0,Unknown,Northeast,Fri/Sat
+2025-08-23,Riley Green,Ford Idaho Center,Nampa,Idaho,2025-05-25,2024-05-03,2024-09-03,601529,1,10546,46.53,0.5833,Country/Folk,West,Fri/Sat
+2025-08-24,The Weeknd,Camping World Stadium,Orlando,Florida,2025-05-26,2025-05-25,2024-11-18,9062680,1,50093,130.94,1.0,Unknown,South,Sun-Thu
+2025-08-25,Chris Brown,Fenway Park,Boston,Massachusetts,2025-05-27,2024-08-07,2024-09-18,5605268,1,35984,192.1,1.0,Hip-hop/R&B,Northeast,Sun-Thu
+2025-08-25,Riley Green,Red Rocks Amphitheatre,Morrison,Colorado,2025-05-27,2024-05-03,2025-05-27,650308,1,18568,46.53,0.5833,Country/Folk,West,Sun-Thu
+2025-08-26,Jonas Brothers,Credit Union 1 Amphitheatre,Tinley Park,Illinois,2025-05-28,2024-07-31,2024-08-18,1470404,1,25332,292.28,0.0,Unknown,Midwest,Sun-Thu
+2025-08-28,Ana Gabriel,Moda Center,Portland,Oregon,2025-05-30,2024-11-07,2025-05-17,778690,0,17455,126.39,0.9091,Latin,West,Sun-Thu
+2025-08-28,Chris Brown,Wrigley Field,Chicago,Illinois,2025-05-30,2024-08-07,2025-05-22,6827316,1,39207,192.1,1.0,Hip-hop/R&B,Midwest,Sun-Thu
+2025-08-28,Jonas Brothers,Little Caesars Arena,Detroit,Michigan,2025-05-30,2024-07-31,2025-05-22,1817016,1,17654,292.28,0.0,Unknown,Midwest,Sun-Thu
+2025-08-29,Lynyrd Skynyrd,Mohegan Sun Arena,Uncasville,Connecticut,2025-05-31,2025-02-07,2025-05-23,608606,1,8675,112.18,0.5,Rock,Northeast,Fri/Sat
+2025-08-29,Pantera,T-Mobile Arena,Las Vegas,Nevada,2025-05-31,2024-02-24,2025-05-23,524317,0,18092,73.56,0.0,Rock,West,Fri/Sat
+2025-08-30,Ana Gabriel,Golden 1 Center,Sacramento,California,2025-06-01,2024-11-07,2025-05-11,723570,0,16462,126.39,0.9091,Latin,West,Fri/Sat
+2025-08-30,Jonas Brothers,Walmart AMP,Rogers,Arkansas,2025-06-01,2024-07-31,2025-04-27,723855,1,10945,292.28,0.0,Unknown,South,Fri/Sat
+2025-08-30,ZZ Top,The Pacific Amphitheatre,Costa Mesa,California,2025-06-01,2025-04-02,2024-08-30,438835,0,7599,92.82,0.2857,Rock,West,Fri/Sat
+2025-08-31,Jonas Brothers,Dos Equis Pavilion,Dallas,Texas,2025-06-02,2024-07-31,2025-05-17,1609090,1,19692,292.28,0.0,Unknown,South,Sun-Thu
+2025-08-31,Tate McRae,CFG Bank Arena,Baltimore,Maryland,2025-06-02,2024-08-07,2025-05-24,1584102,1,12341,61.96,1.0,Unknown,South,Sun-Thu
+2025-09-03,The Weeknd,Alamodome,San Antonio,Texas,2025-06-05,2025-05-31,2025-05-07,8249244,1,46244,148.66,1.0,Unknown,South,Sun-Thu
+2025-09-04,Ana Gabriel,SAP Center,San Jose,California,2025-06-06,2024-11-07,2025-05-10,803990,0,17006,126.39,0.9091,Latin,West,Sun-Thu
+2025-09-04,Jon Batiste,Red Rocks Amphitheatre,Morrison,Colorado,2025-06-06,2025-04-17,2025-05-27,610973,0,18568,73.91,0.8,Unknown,West,Sun-Thu
+2025-09-05,Benson Boone,Madison Square Garden,New York,New York,2025-06-07,2024-10-16,2025-05-30,1825168,1,18604,54.68,0.5714,Unknown,Northeast,Fri/Sat
+2025-09-05,Chris Brown,The Dome,St. Louis,Missouri,2025-06-07,2024-08-07,2025-06-04,7852085,1,51182,192.1,1.0,Hip-hop/R&B,Midwest,Fri/Sat
+2025-09-05,Teddy Swims,Greek Theatre,Berkeley,California,2025-06-07,2025-05-28,2025-06-01,650288,1,8546,93.85,1.0,Unknown,West,Fri/Sat
+2025-09-06,Ana Gabriel,Save Mart Center,Fresno,California,2025-06-08,2024-11-07,2025-04-13,815880,0,14381,126.39,0.9091,Latin,West,Fri/Sat
+2025-09-07,Leon Bridges,Merriweather Post Pavilion,Columbia,South Carolina,2025-06-09,2025-05-23,2025-05-31,368116,0,15000,105.93,0.8571,Hip-hop/R&B,South,Sun-Thu
+2025-09-08,Eric Clapton,Bridgestone Arena,Nashville,Tennessee,2025-06-10,2024-10-10,2025-03-26,2335099,1,26390,145.21,0.3333,Other,South,Sun-Thu
+2025-09-08,Haim,Madison Square Garden,New York,New York,2025-06-10,2025-04-24,2025-05-30,1153841,0,18604,75.0,1.0,Unknown,Northeast,Sun-Thu
+2025-09-09,Maren Morris,The Rooftop,New York,New York,2025-06-11,2024-08-16,2025-05-07,205858,1,3500,61.97,0.0,Country/Folk,Northeast,Sun-Thu
+2025-09-10,Haim,Merriweather Post Pavilion,Columbia,South Carolina,2025-06-12,2025-04-24,2025-06-12,445948,0,15000,75.0,1.0,Unknown,South,Sun-Thu
+2025-09-11,Chris Brown,Chase Field,Phoenix,Arizona,2025-06-13,2024-08-07,2024-09-18,8007329,1,41669,192.1,1.0,Hip-hop/R&B,West,Sun-Thu
+2025-09-11,Eric Clapton,Rocket Arena,Cleveland,Ohio,2025-06-13,2024-10-10,2025-06-05,2515038,1,12076,145.21,0.3333,Other,Midwest,Sun-Thu
+2025-09-12,Ashanti,Total Mortgage Arena,Bridgeport,Connecticut,2025-06-14,2024-03-22,2025-05-16,460700,0,6865,91.16,1.0,Hip-hop/R&B,Northeast,Fri/Sat
+2025-09-12,Banda MS,Michelob Ultra Arena,Las Vegas,Nevada,2025-06-14,2025-06-07,2025-06-12,626417,1,9634,105.69,0.0,Latin,West,Fri/Sat
+2025-09-12,Carín León,MGM Grand Garden,Las Vegas,Nevada,2025-06-14,2024-10-13,2025-06-07,2021352,1,12655,153.59,1.0,Latin,West,Fri/Sat
+2025-09-12,Cody Johnson,Pinnacle Bank Arena,Lincoln,Nebraska,2025-06-14,2025-06-13,2025-04-24,785785,0,11848,70.83,0.6905,Country/Folk,Midwest,Fri/Sat
+2025-09-13,Ashanti,Agganis Arena,Boston,Massachusetts,2025-06-15,2024-03-22,2025-04-04,487113,0,6326,91.16,1.0,Hip-hop/R&B,Northeast,Fri/Sat
+2025-09-14,Royel Otis,The Anthem,Washington,Washington,2025-06-16,2025-06-14,2025-06-05,168765,0,6000,48.4,1.0,Rock,West,Sun-Thu
+2025-09-16,Morrissey,Radio City Music Hall,New York,New York,2025-06-18,2024-11-16,2025-05-04,600146,0,5960,108.44,0.0,Pop,Northeast,Sun-Thu
+2025-09-16,Papa Roach,The Anthem,Washington,Washington,2025-06-18,2025-04-12,2025-06-05,303622,0,6000,56.5,0.0,Rock,West,Sun-Thu
+2025-09-16,TOMORROW X TOGETHER,American Airlines Center,Dallas,Texas,2025-06-18,2024-06-08,2025-05-22,1996552,0,16656,168.33,0.5,Pop,South,Sun-Thu
+2025-09-17,Cage The Elephant,The BayCare Sound,Clearwater,Florida,2025-06-19,2024-09-16,2025-06-07,272054,0,8574,68.56,0.5,Unknown,South,Sun-Thu
+2025-09-17,Chris Brown,PETCO Park,San Diego,California,2025-06-19,2024-08-07,2024-09-11,6159446,1,40228,192.1,1.0,Hip-hop/R&B,West,Sun-Thu
+2025-09-17,Conan Gray,Pine Knob Music Theatre,Clarkston,Michigan,2025-06-19,2024-10-25,2025-06-11,393812,0,15516,64.66,1.0,Unknown,Midwest,Sun-Thu
+2025-09-17,James Taylor,Dickies Arena,Fort Worth,Texas,2025-06-19,2025-06-14,2025-06-13,1243019,0,14736,126.73,0.75,Country/Folk,South,Sun-Thu
+2025-09-17,ZZ Top,Beacon Theatre,New York,New York,2025-06-19,2025-04-02,2025-06-16,201396,0,13859,92.82,0.2857,Rock,Northeast,Sun-Thu
+2025-09-18,Kacey Musgraves,Ryman Auditorium,Nashville,Tennessee,2025-06-20,2024-12-07,2025-03-26,120794,1,2272,117.02,0.4444,Unknown,South,Sun-Thu
+2025-09-19,Eric Clapton,Madison Square Garden,New York,New York,2025-06-21,2024-10-10,2025-06-20,3441313,1,18604,145.21,0.3333,Other,Northeast,Fri/Sat
+2025-09-20,Conan Gray,EagleBank Arena,Fairfax,Virginia,2025-06-22,2024-10-25,2025-06-18,462080,1,7503,64.66,1.0,Unknown,South,Fri/Sat
+2025-09-20,Eric Clapton,Mohegan Sun Arena,Uncasville,Connecticut,2025-06-22,2024-10-10,2025-06-08,2001589,1,8675,145.21,0.3333,Other,Northeast,Fri/Sat
+2025-09-24,Chris Brown,Coors Field,Denver,Colorado,2025-06-26,2024-08-07,2024-09-07,6144585,1,44988,192.1,1.0,Hip-hop/R&B,West,Sun-Thu
+2025-09-24,HARDY,Madison Square Garden,New York,New York,2025-06-26,2025-05-23,2025-06-20,707472,0,18604,89.09,0.0,Country/Folk,Northeast,Sun-Thu
+2025-09-25,Empire Of The Sun,Grand Theatre,Reno,Nevada,2025-06-27,2025-05-04,2025-05-22,189579,0,2798,65.52,1.0,Unknown,West,Sun-Thu
+2025-09-25,TOMORROW X TOGETHER,State Farm Arena,Atlanta,Georgia,2025-06-27,2024-06-08,2025-06-11,1577310,0,17537,168.33,0.5,Pop,South,Sun-Thu
+2025-09-25,TobyMac,Legacy Arena,Birmingham,Alabama,2025-06-27,2025-06-22,2025-05-03,280643,0,13220,40.97,0.3778,Other,South,Sun-Thu
+2025-09-26,TobyMac,Mississippi Coast Coliseum,Biloxi,Mississippi,2025-06-28,2025-06-22,2024-11-09,363329,0,10136,40.97,0.3778,Other,South,Fri/Sat
+2025-09-27,Bring Me The Horizon,American Airlines Center,Dallas,Texas,2025-06-29,2024-01-12,2025-05-22,1058490,1,16656,59.34,0.0,Rock,South,Fri/Sat
+2025-09-27,David Archuleta,The Independent,San Francisco,California,2025-06-29,2025-05-03,2025-06-25,16500,1,550,34.86,0.0,Unknown,West,Fri/Sat
+2025-09-27,TobyMac,Smoothie King Center,New Orleans,Louisiana,2025-06-29,2025-06-22,2025-04-03,210705,0,13889,40.97,0.3778,Other,South,Fri/Sat
+2025-09-30,Chris Brown,Camping World Stadium,Orlando,Florida,2025-07-02,2024-08-07,2025-06-14,7274889,1,50093,192.1,1.0,Hip-hop/R&B,South,Sun-Thu
+2025-10-02,Brandon Lake,Amerant Bank Arena,Sunrise,Florida,2025-07-04,2024-10-20,2025-01-31,809817,1,16346,49.89,0.3529,Other,South,Sun-Thu
+2025-10-02,TobyMac,First National Bank Arena,Jonesboro,Arkansas,2025-07-04,2025-06-22,2024-01-26,189847,0,5407,40.97,0.3778,Other,South,Sun-Thu
+2025-10-03,Brandon Lake,Kia Center,Orlando,Florida,2025-07-05,2024-10-20,2025-05-08,789119,1,17357,49.89,0.3529,Other,South,Fri/Sat
+2025-10-03,Breaking Benjamin,Save Mart Center,Fresno,California,2025-07-05,2024-10-24,2025-04-13,705896,0,14381,67.11,1.0,Rock,West,Fri/Sat
+2025-10-03,Bring Me The Horizon,Intuit Dome,Inglewood,California,2025-07-05,2024-01-12,2025-07-01,1061643,1,16293,59.34,0.0,Rock,West,Fri/Sat
+2025-10-04,Brandon Lake,Gas South Arena,Duluth,Minnesota,2025-07-06,2024-10-20,2025-02-15,726795,1,11075,49.89,0.3529,Other,Midwest,Fri/Sat
+2025-10-04,Ice Cube,Paycom Center,Oklahoma City,Oklahoma,2025-07-06,2024-10-19,2025-04-28,175748,0,13998,73.56,1.0,Hip-hop/R&B,South,Fri/Sat
+2025-10-04,TobyMac,John Paul Jones Arena,Charlottesville,Virginia,2025-07-06,2025-06-22,2025-01-18,377655,0,12482,40.97,0.3778,Other,South,Fri/Sat
+2025-10-05,Brandon Lake,Gas South Arena,Duluth,Minnesota,2025-07-07,2024-10-20,2025-02-15,811657,1,11075,49.89,0.3529,Other,Midwest,Sun-Thu
+2025-10-05,TobyMac,GIANT Center,Hershey,Pennsylvania,2025-07-07,2025-06-22,2024-02-22,519013,1,9024,40.97,0.3778,Other,Northeast,Sun-Thu
+2025-10-06,Breaking Benjamin,Toyota Arena,Ontario,California,2025-07-08,2024-10-24,2025-05-08,673076,1,8820,67.11,1.0,Rock,West,Sun-Thu
+2025-10-07,Haim,Bill Graham Civic Auditorium,San Francisco,California,2025-07-09,2025-04-24,2025-06-17,440836,0,8805,75.0,1.0,Unknown,West,Sun-Thu
+2025-10-08,Jon Batiste,Ruth Eckerd Hall,Clearwater,Florida,2025-07-10,2025-04-17,2024-02-18,227360,1,2078,73.91,0.8,Unknown,South,Sun-Thu
+2025-10-10,Brandon Lake,Fiserv Forum,Milwaukee,Wisconsin,2025-07-12,2024-10-20,2025-02-22,727798,1,16829,49.89,0.3529,Other,Midwest,Fri/Sat
+2025-10-10,Jon Batiste,Dr. Phillips Center,Orlando,Florida,2025-07-12,2025-04-17,2024-02-17,256710,0,2537,73.91,0.8,Unknown,South,Fri/Sat
+2025-10-11,All Time Low,Steelhouse,Omaha,Nebraska,2025-07-13,2024-07-26,2025-04-20,110055,0,2969,57.29,0.5,Rock,Midwest,Fri/Sat
+2025-10-11,Brandon Lake,Van Andel Arena,Grand Rapids,Michigan,2025-07-13,2024-10-20,2025-04-13,682375,1,11198,49.89,0.3529,Other,Midwest,Fri/Sat
+2025-10-11,Jon Batiste,The St. Augustine Amphitheatre,Saint Augustine,Florida,2025-07-13,2025-04-17,2025-05-29,233694,0,4648,73.91,0.8,Unknown,South,Fri/Sat
+2025-10-11,Morrissey,Greek Theatre,Berkeley,California,2025-07-13,2024-11-16,2025-07-12,552920,0,8546,108.44,0.0,Pop,West,Fri/Sat
+2025-10-12,Andrea Bocelli,First Horizon Coliseum,Greensboro,North Carolina,2025-07-14,2025-06-13,2025-03-23,2219664,0,13051,206.5,0.9,Other,South,Sun-Thu
+2025-10-12,Brandon Lake,Schottenstein Center,Columbus,Ohio,2025-07-14,2024-10-20,2024-10-09,841899,1,17755,49.89,0.3529,Other,Midwest,Sun-Thu
+2025-10-17,Alejandro Fernández,Wagner Noël Performing Arts Center,Midland,Texas,2025-07-19,2025-06-22,2024-02-14,299331,1,1775,109.05,0.4286,Latin,South,Fri/Sat
+2025-10-17,MercyMe,Resch Center,Green Bay,Wisconsin,2025-07-19,2025-05-04,2025-04-12,165286,0,7095,45.45,0.0571,Other,Midwest,Fri/Sat
+2025-10-21,Diana Ross,DPAC,Durham,North Carolina,2025-07-23,2025-03-01,2025-01-04,410373,1,2391,127.29,0.6,Other,South,Sun-Thu
+2025-10-22,All Time Low,YouTube Theater,Inglewood,California,2025-07-24,2024-07-26,2025-06-24,252162,0,5711,57.29,0.5,Rock,West,Sun-Thu
+2025-10-24,Jon Batiste,Fox Theatre,Detroit,Michigan,2025-07-26,2025-04-17,2024-11-11,339106,0,4829,73.91,0.8,Unknown,Midwest,Fri/Sat
+2025-10-25,MercyMe,Summit Arena,Rapid City,South Dakota,2025-07-27,2025-05-04,2024-09-28,141588,0,7085,45.45,0.0571,Other,Midwest,Fri/Sat
+2025-10-25,Morrissey,Intuit Dome,Inglewood,California,2025-07-27,2024-11-16,2025-07-01,1332744,1,16293,108.44,0.0,Pop,West,Fri/Sat
+2025-10-26,Cage The Elephant,The Anthem,Washington,Washington,2025-07-28,2024-09-16,2025-06-05,351200,1,6000,68.56,0.5,Unknown,West,Sun-Thu
+2025-10-30,Bryan Adams,Madison Square Garden,New York,New York,2025-08-01,2024-03-16,2025-07-30,1411453,1,18604,88.96,0.0,Unknown,Northeast,Sun-Thu
+2025-10-30,Cage The Elephant,MGM Music Hall,Boston,Massachusetts,2025-08-01,2024-09-16,2025-07-25,280756,1,9989,68.56,0.5,Unknown,Northeast,Sun-Thu
+2025-10-30,MercyMe,Alerus Center,Grand Forks,North Dakota,2025-08-01,2025-05-04,2024-04-04,112098,0,14151,45.45,0.0571,Other,Midwest,Sun-Thu
+2025-10-31,Denzel Curry,Red Rocks Amphitheatre,Morrison,Colorado,2025-08-02,2025-05-07,2025-07-30,608192,1,18568,43.75,0.3333,Unknown,West,Fri/Sat
+2025-10-31,Jon Batiste,The Anthem,Washington,Washington,2025-08-02,2025-04-17,2025-08-01,291199,1,6000,73.91,0.8,Unknown,West,Fri/Sat
+2025-10-31,TobyMac,Southern Kentucky Performing Arts Center,Bowling Green,Kentucky,2025-08-02,2025-06-22,2025-01-04,76997,0,1737,40.97,0.3778,Other,South,Fri/Sat
+2025-11-01,Bryan Adams,Rocket Arena,Cleveland,Ohio,2025-08-03,2024-03-16,2025-06-28,836229,1,15181,88.96,0.0,Unknown,Midwest,Fri/Sat
+2025-11-02,MercyMe,ExtraMile Arena,Boise,Idaho,2025-08-04,2025-05-04,2024-11-21,136815,0,8379,45.45,0.0571,Other,West,Sun-Thu
+2025-11-03,Bryan Adams,Allstate Arena,Rosemont,Illinois,2025-08-05,2024-03-16,2025-08-01,789938,0,16574,88.96,0.0,Unknown,Midwest,Sun-Thu
+2025-11-09,Goo Goo Dolls,Beacon Theatre,New York,New York,2025-08-11,2025-08-09,2025-08-06,650127,1,13859,65.39,0.6667,Unknown,Northeast,Sun-Thu

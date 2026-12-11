@@ -1,0 +1,1006 @@
+"model","method","setting","term","value","valid"
+"Linear","Ridge",0,0,1505541.08,TRUE
+"Linear","Ridge",0,1,1641963.0413201,TRUE
+"Linear","Ridge",0.001,0,1505541.08,TRUE
+"Linear","Ridge",0.001,1,1640319.20912052,TRUE
+"Linear","Ridge",0.01,0,1505541.08,TRUE
+"Linear","Ridge",0.01,1,1625673.46154917,TRUE
+"Linear","Ridge",0.05,0,1505541.08,TRUE
+"Linear","Ridge",0.05,1,1563624.83967114,TRUE
+"Linear","Ridge",0.1,0,1505541.08,TRUE
+"Linear","Ridge",0.1,1,1492421.52649257,TRUE
+"Linear","Ridge",0.5,0,1505541.08,TRUE
+"Linear","Ridge",0.5,1,1093911.13957696,TRUE
+"Linear","Ridge",1,0,1505541.08,TRUE
+"Linear","Ridge",1,1,820159.606275565,TRUE
+"Linear","Lasso",0,0,1505541.08,TRUE
+"Linear","Lasso",0,1,1641963.0413201,TRUE
+"Linear","Lasso",0.001,0,1505541.08,TRUE
+"Linear","Lasso",0.001,1,1640960.80750087,TRUE
+"Linear","Lasso",0.01,0,1505541.08,TRUE
+"Linear","Lasso",0.01,1,1631942.76312442,TRUE
+"Linear","Lasso",0.05,0,1505541.08,TRUE
+"Linear","Lasso",0.05,1,1591862.56292974,TRUE
+"Linear","Lasso",0.1,0,1505541.08,TRUE
+"Linear","Lasso",0.1,1,1541762.38696945,TRUE
+"Linear","Lasso",0.5,0,1505541.08,TRUE
+"Linear","Lasso",0.5,1,1140960.70351042,TRUE
+"Linear","Lasso",1,0,1505541.08,TRUE
+"Linear","Lasso",1,1,639958.701323723,TRUE
+"Quadratic","Ridge",0,0,1285978.52950484,TRUE
+"Quadratic","Ridge",0,1,1175354.32461088,TRUE
+"Quadratic","Ridge",0,2,220002.555606377,TRUE
+"Quadratic","Ridge",0.001,0,1285752.53753306,TRUE
+"Quadratic","Ridge",0.001,1,1173697.44579582,TRUE
+"Quadratic","Ridge",0.001,2,220229.000467879,TRUE
+"Quadratic","Ridge",0.01,0,1283861.34900561,TRUE
+"Quadratic","Ridge",0.01,1,1159238.76662651,TRUE
+"Quadratic","Ridge",0.01,2,222123.978952293,TRUE
+"Quadratic","Ridge",0.05,0,1277873.42486919,TRUE
+"Quadratic","Ridge",0.05,1,1102874.76464238,TRUE
+"Quadratic","Ridge",0.05,2,228123.902936685,TRUE
+"Quadratic","Ridge",0.1,0,1274231.17265874,TRUE
+"Quadratic","Ridge",0.1,1,1045617.30268636,TRUE
+"Quadratic","Ridge",0.1,2,231773.454249758,TRUE
+"Quadratic","Ridge",0.5,0,1289902.08570415,TRUE
+"Quadratic","Ridge",0.5,1,788601.241233601,TRUE
+"Quadratic","Ridge",0.5,2,216071.136568989,TRUE
+"Quadratic","Ridge",1,0,1321896.67613481,TRUE
+"Quadratic","Ridge",1,1,625216.5826163,TRUE
+"Quadratic","Ridge",1,2,184012.428722634,TRUE
+"Quadratic","Lasso",0,0,1285978.52950484,TRUE
+"Quadratic","Lasso",0,1,1175354.32461088,TRUE
+"Quadratic","Lasso",0,2,220002.555606377,TRUE
+"Quadratic","Lasso",0.001,0,1286180.75411649,TRUE
+"Quadratic","Lasso",0.001,1,1174781.52200429,TRUE
+"Quadratic","Lasso",0.001,2,219799.925734981,TRUE
+"Quadratic","Lasso",0.01,0,1288008.13868706,TRUE
+"Quadratic","Lasso",0.01,1,1169646.98675069,TRUE
+"Quadratic","Lasso",0.01,2,217968.879071077,TRUE
+"Quadratic","Lasso",0.05,0,1296129.91631154,TRUE
+"Quadratic","Lasso",0.05,1,1146827.02231492,TRUE
+"Quadratic","Lasso",0.05,2,209830.825339142,TRUE
+"Quadratic","Lasso",0.1,0,1306282.12125431,TRUE
+"Quadratic","Lasso",0.1,1,1118302.01875811,TRUE
+"Quadratic","Lasso",0.1,2,199658.275296282,TRUE
+"Quadratic","Lasso",0.5,0,1387499.83132237,TRUE
+"Quadratic","Lasso",0.5,1,890102.18846207,TRUE
+"Quadratic","Lasso",0.5,2,118277.8042862,TRUE
+"Quadratic","Lasso",1,0,1489021.9226065,TRUE
+"Quadratic","Lasso",1,1,604852.270498983,TRUE
+"Quadratic","Lasso",1,2,16552.2619173373,TRUE
+"Cubic","Ridge",0,0,1099204.14378076,TRUE
+"Cubic","Ridge",0,1,1410953.40494121,TRUE
+"Cubic","Ridge",0,2,714653.903964354,TRUE
+"Cubic","Ridge",0,3,-144985.230219841,TRUE
+"Cubic","Ridge",0.001,0,1106249.78523777,TRUE
+"Cubic","Ridge",0.001,1,1403184.31934912,TRUE
+"Cubic","Ridge",0.001,2,697221.549873647,TRUE
+"Cubic","Ridge",0.001,3,-140094.629356357,TRUE
+"Cubic","Ridge",0.01,0,1154671.52529713,TRUE
+"Cubic","Ridge",0.01,1,1344400.6791056,TRUE
+"Cubic","Ridge",0.01,2,575963.495229735,TRUE
+"Cubic","Ridge",0.01,3,-105798.598728655,TRUE
+"Cubic","Ridge",0.05,0,1237789.20680451,TRUE
+"Cubic","Ridge",0.05,1,1189643.10298036,TRUE
+"Cubic","Ridge",0.05,2,353997.022082028,TRUE
+"Cubic","Ridge",0.05,3,-40410.9571877547,TRUE
+"Cubic","Ridge",0.1,0,1264759.58650318,TRUE
+"Cubic","Ridge",0.1,1,1076175.27154244,TRUE
+"Cubic","Ridge",0.1,2,267393.657314653,TRUE
+"Cubic","Ridge",0.1,3,-12319.9298291135,TRUE
+"Cubic","Ridge",0.5,0,1287401.20824965,TRUE
+"Cubic","Ridge",0.5,1,715601.421849191,TRUE
+"Cubic","Ridge",0.5,2,167891.822774459,TRUE
+"Cubic","Ridge",0.5,3,23897.6980029825,TRUE
+"Cubic","Ridge",1,0,1306574.47735029,TRUE
+"Cubic","Ridge",1,1,550588.242560198,TRUE
+"Cubic","Ridge",1,2,142561.572957802,TRUE
+"Cubic","Ridge",1,3,26782.5524886593,TRUE
+"Cubic","Lasso",0,0,1099204.14378076,TRUE
+"Cubic","Lasso",0,1,1410953.40494121,TRUE
+"Cubic","Lasso",0,2,714653.903964354,TRUE
+"Cubic","Lasso",0,3,-144985.230219841,TRUE
+"Cubic","Lasso",0.001,0,1103066.72341479,TRUE
+"Cubic","Lasso",0.001,1,1405768.56551709,TRUE
+"Cubic","Lasso",0.001,2,704759.506297765,TRUE
+"Cubic","Lasso",0.001,3,-142144.922325982,TRUE
+"Cubic","Lasso",0.01,0,1137801.25595417,TRUE
+"Cubic","Lasso",0.01,1,1359124.68712719,TRUE
+"Cubic","Lasso",0.01,2,615777.535499426,TRUE
+"Cubic","Lasso",0.01,3,-116600.476572207,TRUE
+"Cubic","Lasso",0.05,0,1292176.94363747,TRUE
+"Cubic","Lasso",0.05,1,1151818.56951879,TRUE
+"Cubic","Lasso",0.05,2,220302.13917188,TRUE
+"Cubic","Lasso",0.05,3,-3069.61453595432,TRUE
+"Cubic","Lasso",0.1,0,1306281.82741085,TRUE
+"Cubic","Lasso",0.1,1,1118301.19313815,TRUE
+"Cubic","Lasso",0.1,2,199658.56972861,TRUE
+"Cubic","Lasso",0.1,3,0,TRUE
+"Cubic","Lasso",0.5,0,1387499.54268614,TRUE
+"Cubic","Lasso",0.5,1,890101.377473012,TRUE
+"Cubic","Lasso",0.5,2,118278.09350086,TRUE
+"Cubic","Lasso",0.5,3,0,TRUE
+"Cubic","Lasso",1,0,1489021.64996813,TRUE
+"Cubic","Lasso",1,1,604851.504459569,TRUE
+"Cubic","Lasso",1,2,16552.5351020693,TRUE
+"Cubic","Lasso",1,3,0,TRUE
+"Quartic","Ridge",0,0,1150648.66455447,TRUE
+"Quartic","Ridge",0,1,698975.009297568,TRUE
+"Quartic","Ridge",0,2,421636.953098546,TRUE
+"Quartic","Ridge",0,3,261728.049768234,TRUE
+"Quartic","Ridge",0,4,-70097.8722375984,TRUE
+"Quartic","Ridge",0.001,0,1132787.8145016,FALSE
+"Quartic","Ridge",0.001,1,892718.025897489,FALSE
+"Quartic","Ridge",0.001,2,510953.798283847,FALSE
+"Quartic","Ridge",0.001,3,151014.132827519,FALSE
+"Quartic","Ridge",0.001,4,-51658.0527964611,FALSE
+"Quartic","Ridge",0.01,0,1143780.87799243,FALSE
+"Quartic","Ridge",0.01,1,1067993.54460487,FALSE
+"Quartic","Ridge",0.01,2,534472.877905357,FALSE
+"Quartic","Ridge",0.01,3,52658.5526986998,FALSE
+"Quartic","Ridge",0.01,4,-32013.5261769314,FALSE
+"Quartic","Ridge",0.05,0,1210075.29074328,TRUE
+"Quartic","Ridge",0.05,1,1107668.7136316,TRUE
+"Quartic","Ridge",0.05,2,405137.997268375,TRUE
+"Quartic","Ridge",0.05,3,16468.5937678006,TRUE
+"Quartic","Ridge",0.05,4,-16251.9358031494,TRUE
+"Quartic","Ridge",0.1,0,1246236.05854002,TRUE
+"Quartic","Ridge",0.1,1,1051644.4516927,TRUE
+"Quartic","Ridge",0.1,2,314648.663570984,TRUE
+"Quartic","Ridge",0.1,3,16235.886600653,TRUE
+"Quartic","Ridge",0.1,4,-10073.2280154862,TRUE
+"Quartic","Ridge",0.5,0,1287341.01976104,TRUE
+"Quartic","Ridge",0.5,1,713305.998465356,TRUE
+"Quartic","Ridge",0.5,2,165146.47321922,TRUE
+"Quartic","Ridge",0.5,3,23007.0707173358,TRUE
+"Quartic","Ridge",0.5,4,529.804862296871,TRUE
+"Quartic","Ridge",1,0,1302132.37220461,TRUE
+"Quartic","Ridge",1,1,535356.835351394,TRUE
+"Quartic","Ridge",1,2,130789.337627983,TRUE
+"Quartic","Ridge",1,3,23318.7359102214,TRUE
+"Quartic","Ridge",1,4,2659.93466849382,TRUE
+"Quartic","Lasso",0,0,1150648.66455447,TRUE
+"Quartic","Lasso",0,1,698975.009297568,TRUE
+"Quartic","Lasso",0,2,421636.953098546,TRUE
+"Quartic","Lasso",0,3,261728.049768234,TRUE
+"Quartic","Lasso",0,4,-70097.8722375984,TRUE
+"Quartic","Lasso",0.001,0,1132791.07705073,FALSE
+"Quartic","Lasso",0.001,1,874007.248344583,FALSE
+"Quartic","Lasso",0.001,2,506012.656356929,FALSE
+"Quartic","Lasso",0.001,3,161063.05252783,FALSE
+"Quartic","Lasso",0.001,4,-53506.0480344511,FALSE
+"Quartic","Lasso",0.01,0,1120219.3095609,FALSE
+"Quartic","Lasso",0.01,1,1137478.78311155,FALSE
+"Quartic","Lasso",0.01,2,603251.191297554,FALSE
+"Quartic","Lasso",0.01,3,7952.75698646027,FALSE
+"Quartic","Lasso",0.01,4,-26410.5514998684,FALSE
+"Quartic","Lasso",0.05,0,1210807.332794,TRUE
+"Quartic","Lasso",0.05,1,1137608.29590325,TRUE
+"Quartic","Lasso",0.05,2,407490.968568087,TRUE
+"Quartic","Lasso",0.05,3,0,TRUE
+"Quartic","Lasso",0.05,4,-12658.4266576563,TRUE
+"Quartic","Lasso",0.1,0,1306281.54134321,TRUE
+"Quartic","Lasso",0.1,1,1118300.38936614,TRUE
+"Quartic","Lasso",0.1,2,199658.856369527,TRUE
+"Quartic","Lasso",0.1,3,0,TRUE
+"Quartic","Lasso",0.1,4,0,TRUE
+"Quartic","Lasso",0.5,0,1387499.2183206,TRUE
+"Quartic","Lasso",0.5,1,890100.466094349,TRUE
+"Quartic","Lasso",0.5,2,118278.418516429,TRUE
+"Quartic","Lasso",0.5,3,0,TRUE
+"Quartic","Lasso",0.5,4,0,TRUE
+"Quartic","Lasso",1,0,1489021.3602958,TRUE
+"Quartic","Lasso",1,1,604850.690559333,TRUE
+"Quartic","Lasso",1,2,16552.8253549124,TRUE
+"Quartic","Lasso",1,3,0,TRUE
+"Quartic","Lasso",1,4,0,TRUE
+"Multiple linear","Ridge",0,0,1926824.45271786,TRUE
+"Multiple linear","Ridge",0,1,1503271.07977977,TRUE
+"Multiple linear","Ridge",0,2,445957.269047557,TRUE
+"Multiple linear","Ridge",0,3,179327.126629174,TRUE
+"Multiple linear","Ridge",0,4,-234426.588074411,TRUE
+"Multiple linear","Ridge",0,5,-454059.752276307,TRUE
+"Multiple linear","Ridge",0,6,-267048.785403745,TRUE
+"Multiple linear","Ridge",0,7,-205731.956270295,TRUE
+"Multiple linear","Ridge",0,8,-121721.31691942,TRUE
+"Multiple linear","Ridge",0,9,-343496.626632915,TRUE
+"Multiple linear","Ridge",0,10,-23911.5867632123,TRUE
+"Multiple linear","Ridge",0,11,-120959.789906437,TRUE
+"Multiple linear","Ridge",0,12,41172.1924936258,TRUE
+"Multiple linear","Ridge",0,13,-303461.262956082,TRUE
+"Multiple linear","Ridge",0.001,0,1925479.18839572,TRUE
+"Multiple linear","Ridge",0.001,1,1501705.51275577,TRUE
+"Multiple linear","Ridge",0.001,2,445788.700481814,TRUE
+"Multiple linear","Ridge",0.001,3,179529.592248795,TRUE
+"Multiple linear","Ridge",0.001,4,-232893.541764474,TRUE
+"Multiple linear","Ridge",0.001,5,-452747.973631896,TRUE
+"Multiple linear","Ridge",0.001,6,-266250.675455113,TRUE
+"Multiple linear","Ridge",0.001,7,-204740.122256066,TRUE
+"Multiple linear","Ridge",0.001,8,-120702.125086203,TRUE
+"Multiple linear","Ridge",0.001,9,-341884.908487096,TRUE
+"Multiple linear","Ridge",0.001,10,-23793.9335321094,TRUE
+"Multiple linear","Ridge",0.001,11,-120647.216956704,TRUE
+"Multiple linear","Ridge",0.001,12,41166.5992886293,TRUE
+"Multiple linear","Ridge",0.001,13,-303143.809784158,TRUE
+"Multiple linear","Ridge",0.01,0,1914123.3258071,TRUE
+"Multiple linear","Ridge",0.01,1,1487767.85582989,TRUE
+"Multiple linear","Ridge",0.01,2,444318.11759852,TRUE
+"Multiple linear","Ridge",0.01,3,181212.167965477,TRUE
+"Multiple linear","Ridge",0.01,4,-220018.270125474,TRUE
+"Multiple linear","Ridge",0.01,5,-441748.898235034,TRUE
+"Multiple linear","Ridge",0.01,6,-259814.135635018,TRUE
+"Multiple linear","Ridge",0.01,7,-196628.394017349,TRUE
+"Multiple linear","Ridge",0.01,8,-112280.387502152,TRUE
+"Multiple linear","Ridge",0.01,9,-328165.936813723,TRUE
+"Multiple linear","Ridge",0.01,10,-22881.4571772929,TRUE
+"Multiple linear","Ridge",0.01,11,-118028.40122354,TRUE
+"Multiple linear","Ridge",0.01,12,40992.9804162901,TRUE
+"Multiple linear","Ridge",0.01,13,-300245.156676018,TRUE
+"Multiple linear","Ridge",0.05,0,1871766.51374745,TRUE
+"Multiple linear","Ridge",0.05,1,1429065.88497653,TRUE
+"Multiple linear","Ridge",0.05,2,438039.774550326,TRUE
+"Multiple linear","Ridge",0.05,3,186989.232434575,TRUE
+"Multiple linear","Ridge",0.05,4,-173510.809472384,TRUE
+"Multiple linear","Ridge",0.05,5,-401865.746542004,TRUE
+"Multiple linear","Ridge",0.05,6,-238828.778139866,TRUE
+"Multiple linear","Ridge",0.05,7,-169258.396028349,TRUE
+"Multiple linear","Ridge",0.05,8,-83153.166256565,TRUE
+"Multiple linear","Ridge",0.05,9,-276476.010388448,TRUE
+"Multiple linear","Ridge",0.05,10,-19713.4448207033,TRUE
+"Multiple linear","Ridge",0.05,11,-108104.753019675,TRUE
+"Multiple linear","Ridge",0.05,12,39737.1827467496,TRUE
+"Multiple linear","Ridge",0.05,13,-287327.132812151,TRUE
+"Multiple linear","Ridge",0.1,0,1831637.7079514,TRUE
+"Multiple linear","Ridge",0.1,1,1362378.12918519,TRUE
+"Multiple linear","Ridge",0.1,2,430439.62334626,TRUE
+"Multiple linear","Ridge",0.1,3,191461.721152218,TRUE
+"Multiple linear","Ridge",0.1,4,-132264.936599382,TRUE
+"Multiple linear","Ridge",0.1,5,-365897.366075186,TRUE
+"Multiple linear","Ridge",0.1,6,-223680.279473735,TRUE
+"Multiple linear","Ridge",0.1,7,-147962.529080469,TRUE
+"Multiple linear","Ridge",0.1,8,-59415.6603346162,TRUE
+"Multiple linear","Ridge",0.1,9,-226847.587455812,TRUE
+"Multiple linear","Ridge",0.1,10,-16997.4774341758,TRUE
+"Multiple linear","Ridge",0.1,11,-98445.7235351839,TRUE
+"Multiple linear","Ridge",0.1,12,37710.2561431747,TRUE
+"Multiple linear","Ridge",0.1,13,-271636.297226392,TRUE
+"Multiple linear","Ridge",0.5,0,1684416.18191491,TRUE
+"Multiple linear","Ridge",0.5,1,999772.185858395,TRUE
+"Multiple linear","Ridge",0.5,2,371373.016157659,TRUE
+"Multiple linear","Ridge",0.5,3,190078.570520309,TRUE
+"Multiple linear","Ridge",0.5,4,-18361.8956266771,TRUE
+"Multiple linear","Ridge",0.5,5,-246737.933111281,TRUE
+"Multiple linear","Ridge",0.5,6,-203018.252194571,TRUE
+"Multiple linear","Ridge",0.5,7,-108835.356507185,TRUE
+"Multiple linear","Ridge",0.5,8,-12110.144707636,TRUE
+"Multiple linear","Ridge",0.5,9,-45450.5457525308,TRUE
+"Multiple linear","Ridge",0.5,10,-8416.68875141702,TRUE
+"Multiple linear","Ridge",0.5,11,-61455.8075518464,TRUE
+"Multiple linear","Ridge",0.5,12,25576.080483305,TRUE
+"Multiple linear","Ridge",0.5,13,-179835.6691587,TRUE
+"Multiple linear","Ridge",1,0,1617811.99380991,TRUE
+"Multiple linear","Ridge",1,1,756520.479065418,TRUE
+"Multiple linear","Ridge",1,2,310403.244799018,TRUE
+"Multiple linear","Ridge",1,3,169788.830743369,TRUE
+"Multiple linear","Ridge",1,4,6305.87713173828,TRUE
+"Multiple linear","Ridge",1,5,-191221.875052928,TRUE
+"Multiple linear","Ridge",1,6,-194933.973910735,TRUE
+"Multiple linear","Ridge",1,7,-101336.2947088,TRUE
+"Multiple linear","Ridge",1,8,-10706.868615363,TRUE
+"Multiple linear","Ridge",1,9,26233.723741302,TRUE
+"Multiple linear","Ridge",1,10,-5227.46296650098,TRUE
+"Multiple linear","Ridge",1,11,-44613.5706121239,TRUE
+"Multiple linear","Ridge",1,12,19396.9937448413,TRUE
+"Multiple linear","Ridge",1,13,-120353.129438054,TRUE
+"Multiple linear","Lasso",0,0,1926824.45271786,TRUE
+"Multiple linear","Lasso",0,1,1503271.07977977,TRUE
+"Multiple linear","Lasso",0,2,445957.269047557,TRUE
+"Multiple linear","Lasso",0,3,179327.126629174,TRUE
+"Multiple linear","Lasso",0,4,-234426.588074411,TRUE
+"Multiple linear","Lasso",0,5,-454059.752276307,TRUE
+"Multiple linear","Lasso",0,6,-267048.785403745,TRUE
+"Multiple linear","Lasso",0,7,-205731.956270295,TRUE
+"Multiple linear","Lasso",0,8,-121721.31691942,TRUE
+"Multiple linear","Lasso",0,9,-343496.626632915,TRUE
+"Multiple linear","Lasso",0,10,-23911.5867632123,TRUE
+"Multiple linear","Lasso",0,11,-120959.789906437,TRUE
+"Multiple linear","Lasso",0,12,41172.1924936258,TRUE
+"Multiple linear","Lasso",0,13,-303461.262956082,TRUE
+"Multiple linear","Lasso",0.001,0,1912414.69674028,TRUE
+"Multiple linear","Lasso",0.001,1,1502593.64056902,TRUE
+"Multiple linear","Lasso",0.001,2,444344.84243242,TRUE
+"Multiple linear","Lasso",0.001,3,180221.544612078,TRUE
+"Multiple linear","Lasso",0.001,4,-220096.766108973,TRUE
+"Multiple linear","Lasso",0.001,5,-439160.900106557,TRUE
+"Multiple linear","Lasso",0.001,6,-254200.909300275,TRUE
+"Multiple linear","Lasso",0.001,7,-189043.530467719,TRUE
+"Multiple linear","Lasso",0.001,8,-108921.552272262,TRUE
+"Multiple linear","Lasso",0.001,9,-330865.056961022,TRUE
+"Multiple linear","Lasso",0.001,10,-18798.1103355014,TRUE
+"Multiple linear","Lasso",0.001,11,-116224.16113453,TRUE
+"Multiple linear","Lasso",0.001,12,42759.6807773635,TRUE
+"Multiple linear","Lasso",0.001,13,-302383.988299487,TRUE
+"Multiple linear","Lasso",0.01,0,1802481.38879486,TRUE
+"Multiple linear","Lasso",0.01,1,1496026.60187932,TRUE
+"Multiple linear","Lasso",0.01,2,430842.923235933,TRUE
+"Multiple linear","Lasso",0.01,3,187457.911438421,TRUE
+"Multiple linear","Lasso",0.01,4,-94448.2810983564,TRUE
+"Multiple linear","Lasso",0.01,5,-308177.264498365,TRUE
+"Multiple linear","Lasso",0.01,6,-144351.999909181,TRUE
+"Multiple linear","Lasso",0.01,7,-42915.5377108622,TRUE
+"Multiple linear","Lasso",0.01,8,0,TRUE
+"Multiple linear","Lasso",0.01,9,-222578.335518219,TRUE
+"Multiple linear","Lasso",0.01,10,0,TRUE
+"Multiple linear","Lasso",0.01,11,-89032.4390742791,TRUE
+"Multiple linear","Lasso",0.01,12,41439.0698368412,TRUE
+"Multiple linear","Lasso",0.01,13,-293128.756886392,TRUE
+"Multiple linear","Lasso",0.05,0,1648046.956192,TRUE
+"Multiple linear","Lasso",0.05,1,1462969.25937721,TRUE
+"Multiple linear","Lasso",0.05,2,392080.215998719,TRUE
+"Multiple linear","Lasso",0.05,3,166264.827099654,TRUE
+"Multiple linear","Lasso",0.05,4,0,TRUE
+"Multiple linear","Lasso",0.05,5,-40723.4217083524,TRUE
+"Multiple linear","Lasso",0.05,6,0,TRUE
+"Multiple linear","Lasso",0.05,7,0,TRUE
+"Multiple linear","Lasso",0.05,8,0,TRUE
+"Multiple linear","Lasso",0.05,9,-36199.9170331468,TRUE
+"Multiple linear","Lasso",0.05,10,0,TRUE
+"Multiple linear","Lasso",0.05,11,-36674.7071590182,TRUE
+"Multiple linear","Lasso",0.05,12,0,TRUE
+"Multiple linear","Lasso",0.05,13,-219390.352062289,TRUE
+"Multiple linear","Lasso",0.1,0,1564662.100318,TRUE
+"Multiple linear","Lasso",0.1,1,1423937.42546782,TRUE
+"Multiple linear","Lasso",0.1,2,356961.151317196,TRUE
+"Multiple linear","Lasso",0.1,3,126545.268135456,TRUE
+"Multiple linear","Lasso",0.1,4,0,TRUE
+"Multiple linear","Lasso",0.1,5,0,TRUE
+"Multiple linear","Lasso",0.1,6,0,TRUE
+"Multiple linear","Lasso",0.1,7,0,TRUE
+"Multiple linear","Lasso",0.1,8,0,TRUE
+"Multiple linear","Lasso",0.1,9,0,TRUE
+"Multiple linear","Lasso",0.1,10,0,TRUE
+"Multiple linear","Lasso",0.1,11,0,TRUE
+"Multiple linear","Lasso",0.1,12,0,TRUE
+"Multiple linear","Lasso",0.1,13,-111971.629390151,TRUE
+"Multiple linear","Lasso",0.5,0,1505541.08,TRUE
+"Multiple linear","Lasso",0.5,1,1123718.80378884,TRUE
+"Multiple linear","Lasso",0.5,2,63259.8597798573,TRUE
+"Multiple linear","Lasso",0.5,3,0,TRUE
+"Multiple linear","Lasso",0.5,4,0,TRUE
+"Multiple linear","Lasso",0.5,5,0,TRUE
+"Multiple linear","Lasso",0.5,6,0,TRUE
+"Multiple linear","Lasso",0.5,7,0,TRUE
+"Multiple linear","Lasso",0.5,8,0,TRUE
+"Multiple linear","Lasso",0.5,9,0,TRUE
+"Multiple linear","Lasso",0.5,10,0,TRUE
+"Multiple linear","Lasso",0.5,11,0,TRUE
+"Multiple linear","Lasso",0.5,12,0,TRUE
+"Multiple linear","Lasso",0.5,13,0,TRUE
+"Multiple linear","Lasso",1,0,1505541.08,TRUE
+"Multiple linear","Lasso",1,1,639956.295552646,TRUE
+"Multiple linear","Lasso",1,2,0,TRUE
+"Multiple linear","Lasso",1,3,0,TRUE
+"Multiple linear","Lasso",1,4,0,TRUE
+"Multiple linear","Lasso",1,5,0,TRUE
+"Multiple linear","Lasso",1,6,0,TRUE
+"Multiple linear","Lasso",1,7,0,TRUE
+"Multiple linear","Lasso",1,8,0,TRUE
+"Multiple linear","Lasso",1,9,0,TRUE
+"Multiple linear","Lasso",1,10,0,TRUE
+"Multiple linear","Lasso",1,11,0,TRUE
+"Multiple linear","Lasso",1,12,0,TRUE
+"Multiple linear","Lasso",1,13,0,TRUE
+"Linear probability","Ridge",0,0,0.701406283159117,TRUE
+"Linear probability","Ridge",0,1,0.079359181465765,TRUE
+"Linear probability","Ridge",0,2,0.0543591683688821,TRUE
+"Linear probability","Ridge",0,3,0.0360270005608698,TRUE
+"Linear probability","Ridge",0,4,-0.0913367053435139,TRUE
+"Linear probability","Ridge",0,5,-0.060979563833585,TRUE
+"Linear probability","Ridge",0,6,-0.120881985232581,TRUE
+"Linear probability","Ridge",0,7,-0.0665812975077434,TRUE
+"Linear probability","Ridge",0,8,-0.0202667791303864,TRUE
+"Linear probability","Ridge",0,9,0.0170221973212922,TRUE
+"Linear probability","Ridge",0,10,0.035391616687411,TRUE
+"Linear probability","Ridge",0,11,0.0587493380501792,TRUE
+"Linear probability","Ridge",0,12,-0.0408023029572918,TRUE
+"Linear probability","Ridge",0,13,-0.0627675344535514,TRUE
+"Linear probability","Ridge",0.001,0,0.701256847121513,TRUE
+"Linear probability","Ridge",0.001,1,0.079293685263234,TRUE
+"Linear probability","Ridge",0.001,2,0.0543110737905153,TRUE
+"Linear probability","Ridge",0.001,3,0.0360395015840005,TRUE
+"Linear probability","Ridge",0.001,4,-0.0910540802621082,TRUE
+"Linear probability","Ridge",0.001,5,-0.0607283608215137,TRUE
+"Linear probability","Ridge",0.001,6,-0.120617551824949,TRUE
+"Linear probability","Ridge",0.001,7,-0.0663476970333243,TRUE
+"Linear probability","Ridge",0.001,8,-0.0200762646642163,TRUE
+"Linear probability","Ridge",0.001,9,0.0172065362660035,TRUE
+"Linear probability","Ridge",0.001,10,0.0353074602711306,TRUE
+"Linear probability","Ridge",0.001,11,0.0586515133936719,TRUE
+"Linear probability","Ridge",0.001,12,-0.0408299013335192,TRUE
+"Linear probability","Ridge",0.001,13,-0.0627114935834658,TRUE
+"Linear probability","Ridge",0.01,0,0.700167240195014,TRUE
+"Linear probability","Ridge",0.01,1,0.0787073846692727,TRUE
+"Linear probability","Ridge",0.01,2,0.0539109070439787,TRUE
+"Linear probability","Ridge",0.01,3,0.0360948455943077,TRUE
+"Linear probability","Ridge",0.01,4,-0.088929727490843,TRUE
+"Linear probability","Ridge",0.01,5,-0.0588596106359701,TRUE
+"Linear probability","Ridge",0.01,6,-0.11861390960397,TRUE
+"Linear probability","Ridge",0.01,7,-0.0646565805089139,TRUE
+"Linear probability","Ridge",0.01,8,-0.0187184916018317,TRUE
+"Linear probability","Ridge",0.01,9,0.0185345866801715,TRUE
+"Linear probability","Ridge",0.01,10,0.0345807389631038,TRUE
+"Linear probability","Ridge",0.01,11,0.0577879981962421,TRUE
+"Linear probability","Ridge",0.01,12,-0.041050904073142,TRUE
+"Linear probability","Ridge",0.01,13,-0.0621719736820451,TRUE
+"Linear probability","Ridge",0.05,0,0.696060534820109,TRUE
+"Linear probability","Ridge",0.05,1,0.0762150977625942,TRUE
+"Linear probability","Ridge",0.05,2,0.0522679542720686,TRUE
+"Linear probability","Ridge",0.05,3,0.0361442165947343,TRUE
+"Linear probability","Ridge",0.05,4,-0.0811030563375439,TRUE
+"Linear probability","Ridge",0.05,5,-0.0520653151334485,TRUE
+"Linear probability","Ridge",0.05,6,-0.11111555277935,TRUE
+"Linear probability","Ridge",0.05,7,-0.0586299316779939,TRUE
+"Linear probability","Ridge",0.05,8,-0.0139804727991027,TRUE
+"Linear probability","Ridge",0.05,9,0.0232198582907047,TRUE
+"Linear probability","Ridge",0.05,10,0.0318204255000023,TRUE
+"Linear probability","Ridge",0.05,11,0.0543866081029475,TRUE
+"Linear probability","Ridge",0.05,12,-0.0416413091366439,TRUE
+"Linear probability","Ridge",0.05,13,-0.059777555656694,TRUE
+"Linear probability","Ridge",0.1,0,0.692085302942521,TRUE
+"Linear probability","Ridge",0.1,1,0.0733370915049035,TRUE
+"Linear probability","Ridge",0.1,2,0.0504456401972591,TRUE
+"Linear probability","Ridge",0.1,3,0.0359138035997723,TRUE
+"Linear probability","Ridge",0.1,4,-0.073857367021186,TRUE
+"Linear probability","Ridge",0.1,5,-0.0459394748449544,TRUE
+"Linear probability","Ridge",0.1,6,-0.103955717135719,TRUE
+"Linear probability","Ridge",0.1,7,-0.0533773787997944,TRUE
+"Linear probability","Ridge",0.1,8,-0.0100480359131843,TRUE
+"Linear probability","Ridge",0.1,9,0.0271778163513998,TRUE
+"Linear probability","Ridge",0.1,10,0.0291508268053746,TRUE
+"Linear probability","Ridge",0.1,11,0.0508887618167775,TRUE
+"Linear probability","Ridge",0.1,12,-0.0417629432167574,TRUE
+"Linear probability","Ridge",0.1,13,-0.0568782324033109,TRUE
+"Linear probability","Ridge",0.5,0,0.676309080479328,TRUE
+"Linear probability","Ridge",0.5,1,0.0567134950175572,TRUE
+"Linear probability","Ridge",0.5,2,0.0401696526923721,TRUE
+"Linear probability","Ridge",0.5,3,0.0314528881097182,TRUE
+"Linear probability","Ridge",0.5,4,-0.0485103571724496,TRUE
+"Linear probability","Ridge",0.5,5,-0.0267018025727493,TRUE
+"Linear probability","Ridge",0.5,6,-0.0757269412606156,TRUE
+"Linear probability","Ridge",0.5,7,-0.0376497808134856,TRUE
+"Linear probability","Ridge",0.5,8,-0.00143170380563979,TRUE
+"Linear probability","Ridge",0.5,9,0.0353967925381431,TRUE
+"Linear probability","Ridge",0.5,10,0.0190103668727368,TRUE
+"Linear probability","Ridge",0.5,11,0.0352908190775581,TRUE
+"Linear probability","Ridge",0.5,12,-0.0363427221234112,TRUE
+"Linear probability","Ridge",0.5,13,-0.0397553019121352,TRUE
+"Linear probability","Ridge",1,0,0.668293712442673,TRUE
+"Linear probability","Ridge",1,1,0.0445124701770132,TRUE
+"Linear probability","Ridge",1,2,0.0322835483271176,TRUE
+"Linear probability","Ridge",1,3,0.0263326788098231,TRUE
+"Linear probability","Ridge",1,4,-0.0365031443338318,TRUE
+"Linear probability","Ridge",1,5,-0.0192952580875071,TRUE
+"Linear probability","Ridge",1,6,-0.0595475609153386,TRUE
+"Linear probability","Ridge",1,7,-0.0306247907574223,TRUE
+"Linear probability","Ridge",1,8,-0.000552418630805915,TRUE
+"Linear probability","Ridge",1,9,0.0337705379203722,TRUE
+"Linear probability","Ridge",1,10,0.0138883330485269,TRUE
+"Linear probability","Ridge",1,11,0.0261440066943494,TRUE
+"Linear probability","Ridge",1,12,-0.0293640468330719,TRUE
+"Linear probability","Ridge",1,13,-0.0282451982716403,TRUE
+"Linear probability","Lasso",0,0,0.701406283159117,TRUE
+"Linear probability","Lasso",0,1,0.079359181465765,TRUE
+"Linear probability","Lasso",0,2,0.0543591683688821,TRUE
+"Linear probability","Lasso",0,3,0.0360270005608698,TRUE
+"Linear probability","Lasso",0,4,-0.0913367053435139,TRUE
+"Linear probability","Lasso",0,5,-0.060979563833585,TRUE
+"Linear probability","Lasso",0,6,-0.120881985232581,TRUE
+"Linear probability","Lasso",0,7,-0.0665812975077434,TRUE
+"Linear probability","Lasso",0,8,-0.0202667791303864,TRUE
+"Linear probability","Lasso",0,9,0.0170221973212922,TRUE
+"Linear probability","Lasso",0,10,0.035391616687411,TRUE
+"Linear probability","Lasso",0,11,0.0587493380501792,TRUE
+"Linear probability","Lasso",0,12,-0.0408023029572918,TRUE
+"Linear probability","Lasso",0,13,-0.0627675344535514,TRUE
+"Linear probability","Lasso",0.001,0,0.698075915630733,TRUE
+"Linear probability","Lasso",0.001,1,0.0788437300513657,TRUE
+"Linear probability","Lasso",0.001,2,0.0533790723750718,TRUE
+"Linear probability","Lasso",0.001,3,0.0363069756543336,TRUE
+"Linear probability","Lasso",0.001,4,-0.0828271838127658,TRUE
+"Linear probability","Lasso",0.001,5,-0.0514833155854771,TRUE
+"Linear probability","Lasso",0.001,6,-0.113549051570864,TRUE
+"Linear probability","Lasso",0.001,7,-0.0562757203872476,TRUE
+"Linear probability","Lasso",0.001,8,-0.0125230298013654,TRUE
+"Linear probability","Lasso",0.001,9,0.0205787800964212,TRUE
+"Linear probability","Lasso",0.001,10,0.0304374180100633,TRUE
+"Linear probability","Lasso",0.001,11,0.0546167914047631,TRUE
+"Linear probability","Lasso",0.001,12,-0.0421045949245048,TRUE
+"Linear probability","Lasso",0.001,13,-0.0609227763222346,TRUE
+"Linear probability","Lasso",0.01,0,0.687141316896866,TRUE
+"Linear probability","Lasso",0.01,1,0.074013719321432,TRUE
+"Linear probability","Lasso",0.01,2,0.0453763349189102,TRUE
+"Linear probability","Lasso",0.01,3,0.0355147943877166,TRUE
+"Linear probability","Lasso",0.01,4,-0.0361589573329569,TRUE
+"Linear probability","Lasso",0.01,5,0,TRUE
+"Linear probability","Lasso",0.01,6,-0.0745668589153597,TRUE
+"Linear probability","Lasso",0.01,7,0,TRUE
+"Linear probability","Lasso",0.01,8,0,TRUE
+"Linear probability","Lasso",0.01,9,0.0272681608887801,TRUE
+"Linear probability","Lasso",0.01,10,0,TRUE
+"Linear probability","Lasso",0.01,11,0.0213808118181727,TRUE
+"Linear probability","Lasso",0.01,12,-0.0471119088253944,TRUE
+"Linear probability","Lasso",0.01,13,-0.0417189769966952,TRUE
+"Linear probability","Lasso",0.05,0,0.652,TRUE
+"Linear probability","Lasso",0.05,1,0.0512079490363059,TRUE
+"Linear probability","Lasso",0.05,2,0.0178957872319851,TRUE
+"Linear probability","Lasso",0.05,3,0.0127020729195933,TRUE
+"Linear probability","Lasso",0.05,4,0,TRUE
+"Linear probability","Lasso",0.05,5,0,TRUE
+"Linear probability","Lasso",0.05,6,0,TRUE
+"Linear probability","Lasso",0.05,7,0,TRUE
+"Linear probability","Lasso",0.05,8,0,TRUE
+"Linear probability","Lasso",0.05,9,0,TRUE
+"Linear probability","Lasso",0.05,10,0,TRUE
+"Linear probability","Lasso",0.05,11,0,TRUE
+"Linear probability","Lasso",0.05,12,0,TRUE
+"Linear probability","Lasso",0.05,13,0,TRUE
+"Linear probability","Lasso",0.1,0,0.652,TRUE
+"Linear probability","Lasso",0.1,1,0.00838911526660269,TRUE
+"Linear probability","Lasso",0.1,2,0,TRUE
+"Linear probability","Lasso",0.1,3,0,TRUE
+"Linear probability","Lasso",0.1,4,0,TRUE
+"Linear probability","Lasso",0.1,5,0,TRUE
+"Linear probability","Lasso",0.1,6,0,TRUE
+"Linear probability","Lasso",0.1,7,0,TRUE
+"Linear probability","Lasso",0.1,8,0,TRUE
+"Linear probability","Lasso",0.1,9,0,TRUE
+"Linear probability","Lasso",0.1,10,0,TRUE
+"Linear probability","Lasso",0.1,11,0,TRUE
+"Linear probability","Lasso",0.1,12,0,TRUE
+"Linear probability","Lasso",0.1,13,0,TRUE
+"Linear probability","Lasso",0.5,0,0.652,TRUE
+"Linear probability","Lasso",0.5,1,0,TRUE
+"Linear probability","Lasso",0.5,2,0,TRUE
+"Linear probability","Lasso",0.5,3,0,TRUE
+"Linear probability","Lasso",0.5,4,0,TRUE
+"Linear probability","Lasso",0.5,5,0,TRUE
+"Linear probability","Lasso",0.5,6,0,TRUE
+"Linear probability","Lasso",0.5,7,0,TRUE
+"Linear probability","Lasso",0.5,8,0,TRUE
+"Linear probability","Lasso",0.5,9,0,TRUE
+"Linear probability","Lasso",0.5,10,0,TRUE
+"Linear probability","Lasso",0.5,11,0,TRUE
+"Linear probability","Lasso",0.5,12,0,TRUE
+"Linear probability","Lasso",0.5,13,0,TRUE
+"Linear probability","Lasso",1,0,0.652,TRUE
+"Linear probability","Lasso",1,1,0,TRUE
+"Linear probability","Lasso",1,2,0,TRUE
+"Linear probability","Lasso",1,3,0,TRUE
+"Linear probability","Lasso",1,4,0,TRUE
+"Linear probability","Lasso",1,5,0,TRUE
+"Linear probability","Lasso",1,6,0,TRUE
+"Linear probability","Lasso",1,7,0,TRUE
+"Linear probability","Lasso",1,8,0,TRUE
+"Linear probability","Lasso",1,9,0,TRUE
+"Linear probability","Lasso",1,10,0,TRUE
+"Linear probability","Lasso",1,11,0,TRUE
+"Linear probability","Lasso",1,12,0,TRUE
+"Linear probability","Lasso",1,13,0,TRUE
+"Logit","Ridge",0,0,0.961852613441684,TRUE
+"Logit","Ridge",0,1,0.567996360347118,TRUE
+"Logit","Ridge",0,2,0.273314472835504,TRUE
+"Logit","Ridge",0,3,0.15728606770923,TRUE
+"Logit","Ridge",0,4,-0.439982996517555,TRUE
+"Logit","Ridge",0,5,-0.327230960233919,TRUE
+"Logit","Ridge",0,6,-0.531496262215372,TRUE
+"Logit","Ridge",0,7,-0.304934107717602,TRUE
+"Logit","Ridge",0,8,-0.093399993917932,TRUE
+"Logit","Ridge",0,9,0.113057319245134,TRUE
+"Logit","Ridge",0,10,0.167445584795611,TRUE
+"Logit","Ridge",0,11,0.314814240351565,TRUE
+"Logit","Ridge",0,12,-0.179232052880123,TRUE
+"Logit","Ridge",0,13,-0.322426659333774,TRUE
+"Logit","Ridge",0.001,0,0.95785914798988,FALSE
+"Logit","Ridge",0.001,1,0.562066717711764,FALSE
+"Logit","Ridge",0.001,2,0.272157444818796,FALSE
+"Logit","Ridge",0.001,3,0.157699613963552,FALSE
+"Logit","Ridge",0.001,4,-0.433584324721886,FALSE
+"Logit","Ridge",0.001,5,-0.321439144067727,FALSE
+"Logit","Ridge",0.001,6,-0.526482439824815,FALSE
+"Logit","Ridge",0.001,7,-0.30013338104548,FALSE
+"Logit","Ridge",0.001,8,-0.0897243109851154,FALSE
+"Logit","Ridge",0.001,9,0.116298069122489,FALSE
+"Logit","Ridge",0.001,10,0.164781691113062,FALSE
+"Logit","Ridge",0.001,11,0.311262439165466,FALSE
+"Logit","Ridge",0.001,12,-0.180671769628979,FALSE
+"Logit","Ridge",0.001,13,-0.320326998719269,FALSE
+"Logit","Ridge",0.01,0,0.927984690365945,FALSE
+"Logit","Ridge",0.01,1,0.515707461189537,FALSE
+"Logit","Ridge",0.01,2,0.26258327806077,FALSE
+"Logit","Ridge",0.01,3,0.159526960815008,FALSE
+"Logit","Ridge",0.01,4,-0.389303584095571,FALSE
+"Logit","Ridge",0.01,5,-0.281563909301499,FALSE
+"Logit","Ridge",0.01,6,-0.491406415013509,FALSE
+"Logit","Ridge",0.01,7,-0.268894735840068,FALSE
+"Logit","Ridge",0.01,8,-0.0665777860680921,FALSE
+"Logit","Ridge",0.01,9,0.136546140871925,FALSE
+"Logit","Ridge",0.01,10,0.146303934402203,FALSE
+"Logit","Ridge",0.01,11,0.285024477300769,FALSE
+"Logit","Ridge",0.01,12,-0.188541263881076,FALSE
+"Logit","Ridge",0.01,13,-0.302250133443376,FALSE
+"Logit","Ridge",0.05,0,0.846114934839793,TRUE
+"Logit","Ridge",0.05,1,0.391705130546786,TRUE
+"Logit","Ridge",0.05,2,0.22822262764493,TRUE
+"Logit","Ridge",0.05,3,0.155374796275439,TRUE
+"Logit","Ridge",0.05,4,-0.286878625807713,TRUE
+"Logit","Ridge",0.05,5,-0.191078421558364,TRUE
+"Logit","Ridge",0.05,6,-0.402984436711386,TRUE
+"Logit","Ridge",0.05,7,-0.205312940326872,TRUE
+"Logit","Ridge",0.05,8,-0.025161740204086,TRUE
+"Logit","Ridge",0.05,9,0.169907481317678,TRUE
+"Logit","Ridge",0.05,10,0.10629330035833,TRUE
+"Logit","Ridge",0.05,11,0.218030365316906,TRUE
+"Logit","Ridge",0.05,12,-0.188333448409879,TRUE
+"Logit","Ridge",0.05,13,-0.241462791457471,TRUE
+"Logit","Ridge",0.1,0,0.791704832226994,TRUE
+"Logit","Ridge",0.1,1,0.311812045907887,TRUE
+"Logit","Ridge",0.1,2,0.197293231499815,TRUE
+"Logit","Ridge",0.1,3,0.143778977749547,TRUE
+"Logit","Ridge",0.1,4,-0.229211757873076,TRUE
+"Logit","Ridge",0.1,5,-0.142929092288425,TRUE
+"Logit","Ridge",0.1,6,-0.343984433440893,TRUE
+"Logit","Ridge",0.1,7,-0.173962659676089,TRUE
+"Logit","Ridge",0.1,8,-0.0117228284408461,TRUE
+"Logit","Ridge",0.1,9,0.174308871621735,TRUE
+"Logit","Ridge",0.1,10,0.0848105062336043,TRUE
+"Logit","Ridge",0.1,11,0.174618024133361,TRUE
+"Logit","Ridge",0.1,12,-0.171191013690526,TRUE
+"Logit","Ridge",0.1,13,-0.192693632210527,TRUE
+"Logit","Ridge",0.5,0,0.678445467582737,TRUE
+"Logit","Ridge",0.5,1,0.134885713472472,TRUE
+"Logit","Ridge",0.5,2,0.0988502940518052,TRUE
+"Logit","Ridge",0.5,3,0.0826691192275203,TRUE
+"Logit","Ridge",0.5,4,-0.105485294796403,TRUE
+"Logit","Ridge",0.5,5,-0.0574674992494157,TRUE
+"Logit","Ridge",0.5,6,-0.17721851047451,TRUE
+"Logit","Ridge",0.5,7,-0.0968133626760212,TRUE
+"Logit","Ridge",0.5,8,-0.00478707154904094,TRUE
+"Logit","Ridge",0.5,9,0.120332807865457,TRUE
+"Logit","Ridge",0.5,10,0.0371386443366402,TRUE
+"Logit","Ridge",0.5,11,0.0727328847538806,TRUE
+"Logit","Ridge",0.5,12,-0.0871427812123039,TRUE
+"Logit","Ridge",0.5,13,-0.071618811738331,TRUE
+"Logit","Ridge",1,0,0.652859999550611,TRUE
+"Logit","Ridge",1,1,0.0820607926703265,TRUE
+"Logit","Ridge",1,2,0.0619535152582151,TRUE
+"Logit","Ridge",1,3,0.0535972546018192,TRUE
+"Logit","Ridge",1,4,-0.0656613984369613,TRUE
+"Logit","Ridge",1,5,-0.0353233182054205,TRUE
+"Logit","Ridge",1,6,-0.112675263430408,TRUE
+"Logit","Ridge",1,7,-0.0635925724474144,TRUE
+"Logit","Ridge",1,8,-0.00437466663580541,TRUE
+"Logit","Ridge",1,9,0.0820179509717515,TRUE
+"Logit","Ridge",1,10,0.022041021097586,TRUE
+"Logit","Ridge",1,11,0.0426345813906798,TRUE
+"Logit","Ridge",1,12,-0.0533115271922421,TRUE
+"Logit","Ridge",1,13,-0.0391898653583587,TRUE
+"Logit","Lasso",0,0,0.961852613441684,TRUE
+"Logit","Lasso",0,1,0.567996360347118,TRUE
+"Logit","Lasso",0,2,0.273314472835504,TRUE
+"Logit","Lasso",0,3,0.15728606770923,TRUE
+"Logit","Lasso",0,4,-0.439982996517555,TRUE
+"Logit","Lasso",0,5,-0.327230960233919,TRUE
+"Logit","Lasso",0,6,-0.531496262215372,TRUE
+"Logit","Lasso",0,7,-0.304934107717602,TRUE
+"Logit","Lasso",0,8,-0.093399993917932,TRUE
+"Logit","Lasso",0,9,0.113057319245134,TRUE
+"Logit","Lasso",0,10,0.167445584795611,TRUE
+"Logit","Lasso",0,11,0.314814240351565,TRUE
+"Logit","Lasso",0,12,-0.179232052880123,TRUE
+"Logit","Lasso",0,13,-0.322426659333774,TRUE
+"Logit","Lasso",0.001,0,0.941300519519144,FALSE
+"Logit","Lasso",0.001,1,0.55874138084346,FALSE
+"Logit","Lasso",0.001,2,0.266678512259795,FALSE
+"Logit","Lasso",0.001,3,0.159196221874593,FALSE
+"Logit","Lasso",0.001,4,-0.396204794165303,FALSE
+"Logit","Lasso",0.001,5,-0.279661324664916,FALSE
+"Logit","Lasso",0.001,6,-0.495407471317005,FALSE
+"Logit","Lasso",0.001,7,-0.254478223954244,FALSE
+"Logit","Lasso",0.001,8,-0.0557583150196943,FALSE
+"Logit","Lasso",0.001,9,0.129043574621311,FALSE
+"Logit","Lasso",0.001,10,0.142768613630077,FALSE
+"Logit","Lasso",0.001,11,0.29217160084775,FALSE
+"Logit","Lasso",0.001,12,-0.185951173634352,FALSE
+"Logit","Lasso",0.001,13,-0.31145108219444,FALSE
+"Logit","Lasso",0.01,0,0.853276768966613,FALSE
+"Logit","Lasso",0.01,1,0.484405272152958,FALSE
+"Logit","Lasso",0.01,2,0.215255481669417,FALSE
+"Logit","Lasso",0.01,3,0.159115446712861,FALSE
+"Logit","Lasso",0.01,4,-0.160631290354991,FALSE
+"Logit","Lasso",0.01,5,0,FALSE
+"Logit","Lasso",0.01,6,-0.309136859843773,FALSE
+"Logit","Lasso",0.01,7,0,FALSE
+"Logit","Lasso",0.01,8,0,FALSE
+"Logit","Lasso",0.01,9,0.150064585598797,FALSE
+"Logit","Lasso",0.01,10,0,FALSE
+"Logit","Lasso",0.01,11,0.119367167804048,FALSE
+"Logit","Lasso",0.01,12,-0.208084847669371,FALSE
+"Logit","Lasso",0.01,13,-0.204260473319886,FALSE
+"Logit","Lasso",0.05,0,0.644584722185299,TRUE
+"Logit","Lasso",0.05,1,0.26336879829256,TRUE
+"Logit","Lasso",0.05,2,0.0788056465027488,TRUE
+"Logit","Lasso",0.05,3,0.0565478826522574,TRUE
+"Logit","Lasso",0.05,4,0,TRUE
+"Logit","Lasso",0.05,5,0,TRUE
+"Logit","Lasso",0.05,6,0,TRUE
+"Logit","Lasso",0.05,7,0,TRUE
+"Logit","Lasso",0.05,8,0,TRUE
+"Logit","Lasso",0.05,9,0,TRUE
+"Logit","Lasso",0.05,10,0,TRUE
+"Logit","Lasso",0.05,11,0,TRUE
+"Logit","Lasso",0.05,12,0,TRUE
+"Logit","Lasso",0.05,13,0,TRUE
+"Logit","Lasso",0.1,0,0.628067152165016,TRUE
+"Logit","Lasso",0.1,1,0.0374542702718612,TRUE
+"Logit","Lasso",0.1,2,0,TRUE
+"Logit","Lasso",0.1,3,0,TRUE
+"Logit","Lasso",0.1,4,0,TRUE
+"Logit","Lasso",0.1,5,0,TRUE
+"Logit","Lasso",0.1,6,0,TRUE
+"Logit","Lasso",0.1,7,0,TRUE
+"Logit","Lasso",0.1,8,0,TRUE
+"Logit","Lasso",0.1,9,0,TRUE
+"Logit","Lasso",0.1,10,0,TRUE
+"Logit","Lasso",0.1,11,0,TRUE
+"Logit","Lasso",0.1,12,0,TRUE
+"Logit","Lasso",0.1,13,0,TRUE
+"Logit","Lasso",0.5,0,0.627854493495055,TRUE
+"Logit","Lasso",0.5,1,0,TRUE
+"Logit","Lasso",0.5,2,0,TRUE
+"Logit","Lasso",0.5,3,0,TRUE
+"Logit","Lasso",0.5,4,0,TRUE
+"Logit","Lasso",0.5,5,0,TRUE
+"Logit","Lasso",0.5,6,0,TRUE
+"Logit","Lasso",0.5,7,0,TRUE
+"Logit","Lasso",0.5,8,0,TRUE
+"Logit","Lasso",0.5,9,0,TRUE
+"Logit","Lasso",0.5,10,0,TRUE
+"Logit","Lasso",0.5,11,0,TRUE
+"Logit","Lasso",0.5,12,0,TRUE
+"Logit","Lasso",0.5,13,0,TRUE
+"Logit","Lasso",1,0,0.627854759340321,TRUE
+"Logit","Lasso",1,1,0,TRUE
+"Logit","Lasso",1,2,0,TRUE
+"Logit","Lasso",1,3,0,TRUE
+"Logit","Lasso",1,4,0,TRUE
+"Logit","Lasso",1,5,0,TRUE
+"Logit","Lasso",1,6,0,TRUE
+"Logit","Lasso",1,7,0,TRUE
+"Logit","Lasso",1,8,0,TRUE
+"Logit","Lasso",1,9,0,TRUE
+"Logit","Lasso",1,10,0,TRUE
+"Logit","Lasso",1,11,0,TRUE
+"Logit","Lasso",1,12,0,TRUE
+"Logit","Lasso",1,13,0,TRUE
+"Probit","Ridge",0,0,0.594814167893581,TRUE
+"Probit","Ridge",0,1,0.34147907458168,TRUE
+"Probit","Ridge",0,2,0.167925804503983,TRUE
+"Probit","Ridge",0,3,0.0936012978048978,TRUE
+"Probit","Ridge",0,4,-0.274410774707657,TRUE
+"Probit","Ridge",0,5,-0.205788202674168,TRUE
+"Probit","Ridge",0,6,-0.322731059553577,TRUE
+"Probit","Ridge",0,7,-0.203652908333825,TRUE
+"Probit","Ridge",0,8,-0.0535791952514035,TRUE
+"Probit","Ridge",0,9,0.0627486979120749,TRUE
+"Probit","Ridge",0,10,0.092869010929253,TRUE
+"Probit","Ridge",0,11,0.184883321410586,TRUE
+"Probit","Ridge",0,12,-0.112140109377953,TRUE
+"Probit","Ridge",0,13,-0.197018289721337,TRUE
+"Probit","Ridge",0.001,0,0.593914008698752,TRUE
+"Probit","Ridge",0.001,1,0.340275356096294,TRUE
+"Probit","Ridge",0.001,2,0.16766725951405,TRUE
+"Probit","Ridge",0.001,3,0.0937153217890065,TRUE
+"Probit","Ridge",0.001,4,-0.272906153039203,TRUE
+"Probit","Ridge",0.001,5,-0.204484413597463,TRUE
+"Probit","Ridge",0.001,6,-0.321604278136722,TRUE
+"Probit","Ridge",0.001,7,-0.202525693241018,TRUE
+"Probit","Ridge",0.001,8,-0.052748463939983,TRUE
+"Probit","Ridge",0.001,9,0.063525063650872,TRUE
+"Probit","Ridge",0.001,10,0.0923863118916348,TRUE
+"Probit","Ridge",0.001,11,0.184201094764282,TRUE
+"Probit","Ridge",0.001,12,-0.11239622049256,TRUE
+"Probit","Ridge",0.001,13,-0.196582286777073,TRUE
+"Probit","Ridge",0.01,0,0.586577592669906,TRUE
+"Probit","Ridge",0.01,1,0.329957004973964,TRUE
+"Probit","Ridge",0.01,2,0.165448840458586,TRUE
+"Probit","Ridge",0.01,3,0.094516922237628,TRUE
+"Probit","Ridge",0.01,4,-0.260905138510209,TRUE
+"Probit","Ridge",0.01,5,-0.194120704305541,TRUE
+"Probit","Ridge",0.01,6,-0.312645812168118,TRUE
+"Probit","Ridge",0.01,7,-0.193736353114288,TRUE
+"Probit","Ridge",0.01,8,-0.0464362087088698,TRUE
+"Probit","Ridge",0.01,9,0.0694408968545954,TRUE
+"Probit","Ridge",0.01,10,0.0884316652120646,TRUE
+"Probit","Ridge",0.01,11,0.178469793465991,TRUE
+"Probit","Ridge",0.01,12,-0.114318741757482,TRUE
+"Probit","Ridge",0.01,13,-0.192662332021162,TRUE
+"Probit","Ridge",0.05,0,0.560724807010608,TRUE
+"Probit","Ridge",0.05,1,0.292876899377586,TRUE
+"Probit","Ridge",0.05,2,0.156509700106545,TRUE
+"Probit","Ridge",0.05,3,0.095981633444607,TRUE
+"Probit","Ridge",0.05,4,-0.221966263467199,TRUE
+"Probit","Ridge",0.05,5,-0.160559856182299,TRUE
+"Probit","Ridge",0.05,6,-0.282763737369434,TRUE
+"Probit","Ridge",0.05,7,-0.166340643207698,TRUE
+"Probit","Ridge",0.05,8,-0.0280406286369161,TRUE
+"Probit","Ridge",0.05,9,0.0867878134282344,TRUE
+"Probit","Ridge",0.05,10,0.0758535683052088,TRUE
+"Probit","Ridge",0.05,11,0.158612469974029,TRUE
+"Probit","Ridge",0.05,12,-0.118130087025111,TRUE
+"Probit","Ridge",0.05,13,-0.17661631246671,TRUE
+"Probit","Ridge",0.1,0,0.537839187365911,TRUE
+"Probit","Ridge",0.1,1,0.259525378732659,TRUE
+"Probit","Ridge",0.1,2,0.146864080704843,TRUE
+"Probit","Ridge",0.1,3,0.0952967431481793,TRUE
+"Probit","Ridge",0.1,4,-0.191528116224226,TRUE
+"Probit","Ridge",0.1,5,-0.134464831935399,TRUE
+"Probit","Ridge",0.1,6,-0.257816014143261,TRUE
+"Probit","Ridge",0.1,7,-0.14621428835636,TRUE
+"Probit","Ridge",0.1,8,-0.0164653697171973,TRUE
+"Probit","Ridge",0.1,9,0.0975424571961953,TRUE
+"Probit","Ridge",0.1,10,0.0662549208954402,TRUE
+"Probit","Ridge",0.1,11,0.141266612916853,TRUE
+"Probit","Ridge",0.1,12,-0.117489337832496,TRUE
+"Probit","Ridge",0.1,13,-0.159570945373411,TRUE
+"Probit","Ridge",0.5,0,0.463388094727922,TRUE
+"Probit","Ridge",0.5,1,0.148392825650801,TRUE
+"Probit","Ridge",0.5,2,0.0999520363538727,TRUE
+"Probit","Ridge",0.5,3,0.0762352853623031,TRUE
+"Probit","Ridge",0.5,4,-0.10868751327488,TRUE
+"Probit","Ridge",0.5,5,-0.06699821667886,TRUE
+"Probit","Ridge",0.5,6,-0.171656541366872,TRUE
+"Probit","Ridge",0.5,7,-0.0941322780550996,TRUE
+"Probit","Ridge",0.5,8,-0.00207323438193486,TRUE
+"Probit","Ridge",0.5,9,0.10033773039835,TRUE
+"Probit","Ridge",0.5,10,0.0390569388310363,TRUE
+"Probit","Ridge",0.5,11,0.0816689244049884,TRUE
+"Probit","Ridge",0.5,12,-0.088041554137551,TRUE
+"Probit","Ridge",0.5,13,-0.0881234991978394,TRUE
+"Probit","Ridge",1,0,0.434696423936401,TRUE
+"Probit","Ridge",1,1,0.101266888299578,TRUE
+"Probit","Ridge",1,2,0.0723529527608439,TRUE
+"Probit","Ridge",1,3,0.0586145762881682,TRUE
+"Probit","Ridge",1,4,-0.0764076633799487,TRUE
+"Probit","Ridge",1,5,-0.0445177700612885,TRUE
+"Probit","Ridge",1,6,-0.126440548489508,TRUE
+"Probit","Ridge",1,7,-0.070755205279186,TRUE
+"Probit","Ridge",1,8,-0.00226953236389455,TRUE
+"Probit","Ridge",1,9,0.0834518034200166,TRUE
+"Probit","Ridge",1,10,0.0270483996801559,TRUE
+"Probit","Ridge",1,11,0.0547996162336642,TRUE
+"Probit","Ridge",1,12,-0.0638495293856497,TRUE
+"Probit","Ridge",1,13,-0.0554171480178818,TRUE
+"Probit","Lasso",0,0,0.594814167893581,TRUE
+"Probit","Lasso",0,1,0.34147907458168,TRUE
+"Probit","Lasso",0,2,0.167925804503983,TRUE
+"Probit","Lasso",0,3,0.0936012978048978,TRUE
+"Probit","Lasso",0,4,-0.274410774707657,TRUE
+"Probit","Lasso",0,5,-0.205788202674168,TRUE
+"Probit","Lasso",0,6,-0.322731059553577,TRUE
+"Probit","Lasso",0,7,-0.203652908333825,TRUE
+"Probit","Lasso",0,8,-0.0535791952514035,TRUE
+"Probit","Lasso",0,9,0.0627486979120749,TRUE
+"Probit","Lasso",0,10,0.092869010929253,TRUE
+"Probit","Lasso",0,11,0.184883321410586,TRUE
+"Probit","Lasso",0,12,-0.112140109377953,TRUE
+"Probit","Lasso",0,13,-0.197018289721337,TRUE
+"Probit","Lasso",0.001,0,0.587765338784435,TRUE
+"Probit","Lasso",0.001,1,0.338459058456988,TRUE
+"Probit","Lasso",0.001,2,0.165649831862104,TRUE
+"Probit","Lasso",0.001,3,0.0943009496257444,TRUE
+"Probit","Lasso",0.001,4,-0.258367620652809,TRUE
+"Probit","Lasso",0.001,5,-0.188682330418813,TRUE
+"Probit","Lasso",0.001,6,-0.309662360409306,TRUE
+"Probit","Lasso",0.001,7,-0.185725677564098,TRUE
+"Probit","Lasso",0.001,8,-0.0396798596782698,TRUE
+"Probit","Lasso",0.001,9,0.0687846540878643,TRUE
+"Probit","Lasso",0.001,10,0.0840147403315538,TRUE
+"Probit","Lasso",0.001,11,0.176731580915631,TRUE
+"Probit","Lasso",0.001,12,-0.114745282339855,TRUE
+"Probit","Lasso",0.001,13,-0.193205061671984,TRUE
+"Probit","Lasso",0.01,0,0.560908627824697,TRUE
+"Probit","Lasso",0.01,1,0.312355835607247,TRUE
+"Probit","Lasso",0.01,2,0.147307248125474,TRUE
+"Probit","Lasso",0.01,3,0.0959232295205005,TRUE
+"Probit","Lasso",0.01,4,-0.157208734585018,TRUE
+"Probit","Lasso",0.01,5,-0.0749184625277476,TRUE
+"Probit","Lasso",0.01,6,-0.231609180450647,TRUE
+"Probit","Lasso",0.01,7,-0.0648755411802207,TRUE
+"Probit","Lasso",0.01,8,0,TRUE
+"Probit","Lasso",0.01,9,0.0864170078066922,TRUE
+"Probit","Lasso",0.01,10,0.0100366807584492,TRUE
+"Probit","Lasso",0.01,11,0.101470868991122,TRUE
+"Probit","Lasso",0.01,12,-0.137171589720437,TRUE
+"Probit","Lasso",0.01,13,-0.156162446801506,TRUE
+"Probit","Lasso",0.05,0,0.418627349123628,TRUE
+"Probit","Lasso",0.05,1,0.224676751161235,TRUE
+"Probit","Lasso",0.05,2,0.0859069883693167,TRUE
+"Probit","Lasso",0.05,3,0.0670307378688741,TRUE
+"Probit","Lasso",0.05,4,0,TRUE
+"Probit","Lasso",0.05,5,0,TRUE
+"Probit","Lasso",0.05,6,-0.0534831352823581,TRUE
+"Probit","Lasso",0.05,7,0,TRUE
+"Probit","Lasso",0.05,8,0,TRUE
+"Probit","Lasso",0.05,9,0.0316866037761686,TRUE
+"Probit","Lasso",0.05,10,0,TRUE
+"Probit","Lasso",0.05,11,0,TRUE
+"Probit","Lasso",0.05,12,-0.0156977852163003,TRUE
+"Probit","Lasso",0.05,13,0,TRUE
+"Probit","Lasso",0.1,0,0.399800798131349,TRUE
+"Probit","Lasso",0.1,1,0.137511719102524,TRUE
+"Probit","Lasso",0.1,2,0.0291501776323201,TRUE
+"Probit","Lasso",0.1,3,0.0115125086336943,TRUE
+"Probit","Lasso",0.1,4,0,TRUE
+"Probit","Lasso",0.1,5,0,TRUE
+"Probit","Lasso",0.1,6,0,TRUE
+"Probit","Lasso",0.1,7,0,TRUE
+"Probit","Lasso",0.1,8,0,TRUE
+"Probit","Lasso",0.1,9,0,TRUE
+"Probit","Lasso",0.1,10,0,TRUE
+"Probit","Lasso",0.1,11,0,TRUE
+"Probit","Lasso",0.1,12,0,TRUE
+"Probit","Lasso",0.1,13,0,TRUE
+"Probit","Lasso",0.5,0,0.390730416830441,TRUE
+"Probit","Lasso",0.5,1,0,TRUE
+"Probit","Lasso",0.5,2,0,TRUE
+"Probit","Lasso",0.5,3,0,TRUE
+"Probit","Lasso",0.5,4,0,TRUE
+"Probit","Lasso",0.5,5,0,TRUE
+"Probit","Lasso",0.5,6,0,TRUE
+"Probit","Lasso",0.5,7,0,TRUE
+"Probit","Lasso",0.5,8,0,TRUE
+"Probit","Lasso",0.5,9,0,TRUE
+"Probit","Lasso",0.5,10,0,TRUE
+"Probit","Lasso",0.5,11,0,TRUE
+"Probit","Lasso",0.5,12,0,TRUE
+"Probit","Lasso",0.5,13,0,TRUE
+"Probit","Lasso",1,0,0.390730525288753,TRUE
+"Probit","Lasso",1,1,0,TRUE
+"Probit","Lasso",1,2,0,TRUE
+"Probit","Lasso",1,3,0,TRUE
+"Probit","Lasso",1,4,0,TRUE
+"Probit","Lasso",1,5,0,TRUE
+"Probit","Lasso",1,6,0,TRUE
+"Probit","Lasso",1,7,0,TRUE
+"Probit","Lasso",1,8,0,TRUE
+"Probit","Lasso",1,9,0,TRUE
+"Probit","Lasso",1,10,0,TRUE
+"Probit","Lasso",1,11,0,TRUE
+"Probit","Lasso",1,12,0,TRUE
+"Probit","Lasso",1,13,0,TRUE
+"Natural spline","knots",1,0,984451.426859233,TRUE
+"Natural spline","knots",1,1,575681.900653336,TRUE
+"Natural spline","knots",1,2,552223.025907631,TRUE
+"Natural spline","knots",2,0,443323.163683744,TRUE
+"Natural spline","knots",2,1,-1192.84532896557,TRUE
+"Natural spline","knots",2,2,1716840.66210113,TRUE
+"Natural spline","knots",2,3,-4101333.04869419,TRUE
+"Natural spline","knots",3,0,2215026.3941747,TRUE
+"Natural spline","knots",3,1,1601235.19417038,TRUE
+"Natural spline","knots",3,2,-4627626.92646717,TRUE
+"Natural spline","knots",3,3,21188138.9472112,TRUE
+"Natural spline","knots",3,4,-33033607.2526124,TRUE
+"Natural spline","knots",4,0,1155235.49823641,TRUE
+"Natural spline","knots",4,1,695780.466740869,TRUE
+"Natural spline","knots",4,2,1211834.43686917,TRUE
+"Natural spline","knots",4,3,-11949257.7921425,TRUE
+"Natural spline","knots",4,4,70704598.1421225,TRUE
+"Natural spline","knots",4,5,-107292267.386138,TRUE
+"Natural spline","knots",5,0,2278864.84773965,TRUE
+"Natural spline","knots",5,1,1632678.37079913,TRUE
+"Natural spline","knots",5,2,-6841956.17967564,TRUE
+"Natural spline","knots",5,3,27048050.1584985,TRUE
+"Natural spline","knots",5,4,-116495528.705819,TRUE
+"Natural spline","knots",5,5,252129391.173149,TRUE
+"Natural spline","knots",5,6,-248634211.424592,TRUE

@@ -1,0 +1,46 @@
+"model","split","metric","value"
+"Linear","train","RMSE",1289746.29303679
+"Linear","cv","RMSE",1339575.08290117
+"Linear","holdout","RMSE",1052148.83295117
+"Quadratic","train","RMSE",1225118.72599274
+"Quadratic","cv","RMSE",1281489.3686388
+"Quadratic","holdout","RMSE",986013.64060827
+"Cubic","train","RMSE",1155434.28606769
+"Cubic","cv","RMSE",1209954.77345072
+"Cubic","holdout","RMSE",969119.446110142
+"Quartic","train","RMSE",1110150.83861763
+"Quartic","cv","RMSE",1159769.92538228
+"Quartic","holdout","RMSE",928318.944644061
+"Natural spline","train","RMSE",1193952.98029567
+"Natural spline","cv","RMSE",1247393.15032347
+"Natural spline","holdout","RMSE",981687.663171893
+"Multiple linear","train","RMSE",1176348.3034317
+"Multiple linear","cv","RMSE",1255529.74778228
+"Multiple linear","holdout","RMSE",882966.205932398
+"KNN","train","RMSE",900899.907665181
+"KNN","cv","RMSE",1087470.82103725
+"KNN","holdout","RMSE",722023.728184421
+"Linear probability","train","AUC",0.690977364078697
+"Linear probability","train","accuracy",0.672
+"Linear probability","cv","AUC",0.640293350257387
+"Linear probability","cv","accuracy",0.632
+"Linear probability","holdout","AUC",0.660421434019832
+"Linear probability","holdout","accuracy",0.654205607476635
+"Logit","train","AUC",0.691964600521825
+"Logit","train","accuracy",0.672
+"Logit","cv","AUC",0.644824060362457
+"Logit","cv","accuracy",0.638
+"Logit","holdout","AUC",0.66413996948894
+"Logit","holdout","accuracy",0.663551401869159
+"Probit","train","AUC",0.691841195966434
+"Probit","train","accuracy",0.668
+"Probit","cv","AUC",0.644841689584655
+"Probit","cv","accuracy",0.632
+"Probit","holdout","AUC",0.664426010678871
+"Probit","holdout","accuracy",0.663551401869159
+"Classification tree","train","AUC",0.71057224455257
+"Classification tree","train","accuracy",0.688
+"Classification tree","cv","AUC",0.614889641069036
+"Classification tree","cv","accuracy",0.628
+"Classification tree","holdout","AUC",0.649647215865751
+"Classification tree","holdout","accuracy",0.691588785046729

@@ -1,0 +1,2 @@
+# Keep files byte-for-byte: the cleaning script checks hashes and exact output.
+* -text
